@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T20:19:40Z",
+ "generated_at": "2026-11-29T07:47:11Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 858,
+ "count": 857,
  "jobs": [
   {
    "id": "oracle:cva.fa.us1.oraclecloud.com:10806",
@@ -9588,29 +9588,6 @@
    ],
    "source": "smartrecruiters",
    "h1b_approvals": 246,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "smartrecruiters:RESPECInc:744000155538719",
-   "company": "RESPEC",
-   "title": "Student Engineering Intern (Structural)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Structures & FEA",
-   "location": "Anchorage, AK, United States",
-   "url": "https://jobs.smartrecruiters.com/RESPECInc/744000155538719",
-   "posted_at": "2026-10-14T14:47:11.581Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-14T17:27:25Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "AutoCAD"
-   ],
-   "source": "smartrecruiters",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },
