@@ -28,6 +28,19 @@
     }
    }
   },
+  "abbvie": {
+   "name": "AbbVie",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-30",
+     "role_ids": [
+      "smartrecruiters:AbbVie:3743990017139457",
+      "smartrecruiters:AbbVie:3743990017140551"
+     ],
+     "count": 2
+    }
+   }
+  },
   "adient": {
    "name": "Adient",
    "cycles": {
@@ -2607,9 +2620,10 @@
      "role_ids": [
       "oracle:ibwujb.fa.ocs.oraclecloud.com:10680",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:10681",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11169"
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11169",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11308"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -3733,5 +3747,5 @@
    }
   }
  },
- "updated_at": "2026-11-30T08:42:17Z"
+ "updated_at": "2026-12-01T02:34:28Z"
 }

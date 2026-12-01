@@ -5,15 +5,63 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-11-30T08:42:20Z</updated>
+  <updated>2026-12-01T02:34:32Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:ashby:xona-space:4bf79312-d4c4-4ae2-bdfc-85c9e63937ad</id>
-    <title>Xona Space Systems: Mechanical Engineering Co-op 🇺🇸</title>
-    <link href="https://jobs.ashbyhq.com/xona-space/4bf79312-d4c4-4ae2-bdfc-85c9e63937ad"/>
-    <updated>2026-11-26T21:44:36Z</updated>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
+    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017139457</id>
+    <title>AbbVie: 2027 Tissue Materials Science Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017139457"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2030</id>
+    <title>Legrand: Quality Engineering Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2030"/>
+    <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Burlingame, California · $30 – $45 per hour · SolidWorks, CAD, GD&amp;T, FEA, DFM/DFA · sponsorship: citizens-only</summary>
+    <summary>Not stated · Manufacturing &amp; Quality · Canonsburg, PA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Quality-Engineering-Intern_R004266</id>
+    <title>ODL: Quality Engineering Intern</title>
+    <link href="https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Quality-Engineering-Intern_R004266"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11308</id>
+    <title>Ralliant: Process &amp; Manufacturing Engineering Intern (Summer 2027)</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Springfield, VA, United States · CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000164380730</id>
+    <title>Veolia: Mechanical Engineer Intern 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Beaumont, TX, United States · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Wabtec:3743990017128376</id>
+    <title>Wabtec: Welding Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Wabtec/3743990017128376"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Duquesne, PA, United States · $20/hr · H-1B track record: ~47 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:cva.fa.us1.oraclecloud.com:10806</id>
@@ -529,7 +577,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:pacificfusion:4505980009</id>
-    <title>Pacific Fusion: Summer 2027 Structural Analysis Engineer Internship 🇺🇸</title>
+    <title>Pacific Fusion: Summer 2027 Structures &amp; Tooling Engineering Internship 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009"/>
     <updated>2026-11-16T22:28:12Z</updated>
     <category term="Summer 2027"/>
@@ -758,53 +806,5 @@
     <updated>2026-11-13T07:03:32Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Aerospace &amp; Flight Sciences · United States-California-Sunnyvale · $21.5–$39/hr · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Wabtec:3743990016822316</id>
-    <title>Wabtec: Transducer Manufacturing Engineering Co-Op</title>
-    <link href="https://jobs.smartrecruiters.com/Wabtec/3743990016822316"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Waltham, MA, United States · $24–$26/hr · CAD, PLM, Lean Manufacturing · H-1B track record: ~47 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:entegris:/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1</id>
-    <title>Entegris: Manufacturing Engineering Intern - Summer 2027</title>
-    <link href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Aurora, IL · $20–$30/hr · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:entegris:/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875</id>
-    <title>Entegris: Product Development Engineering Intern</title>
-    <link href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Chaska, MN · $20–$30/hr · CAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:entegris:/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878</id>
-    <title>Entegris: Quality Engineering Intern</title>
-    <link href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Chaska, MN · $20–$30/hr · FMEA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:entegris:/job/Colorado-Springs-CO/Manufacturing-Engineer-Intern_REQ-15871</id>
-    <title>Entegris: Manufacturing Engineer Intern</title>
-    <link href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Colorado-Springs-CO/Manufacturing-Engineer-Intern_REQ-15871"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Colorado Springs, CO · $20–$30/hr · CAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:entegris:/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867</id>
-    <title>Entegris: Quality Engineering Intern</title>
-    <link href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867"/>
-    <updated>2026-11-12T20:13:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Colorado Springs, CO · $20–$30/hr · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
