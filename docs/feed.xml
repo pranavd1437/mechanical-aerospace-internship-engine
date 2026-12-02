@@ -5,23 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-01T02:34:32Z</updated>
+  <updated>2026-12-02T03:07:51Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
-    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
-    <updated>2026-12-01T02:34:28Z</updated>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017174936</id>
+    <title>AbbVie: 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017174936"/>
+    <updated>2026-12-02T03:07:47Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017139457</id>
-    <title>AbbVie: 2027 Tissue Materials Science Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017139457"/>
-    <updated>2026-12-01T02:34:28Z</updated>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164669499</id>
+    <title>Intuitive Surgical: Manufacturing &amp; Label Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164669499"/>
+    <updated>2026-12-02T03:07:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Sunnyvale, CA, United States · Six Sigma · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:rebuildmanufacturing:4759158005</id>
+    <title>Re:Build Manufacturing: Mechanical Engineering Co-op (Summer-Fall 2027) 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005"/>
+    <updated>2026-12-02T03:07:47Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Mechanical Design · Rochester, NY · MATLAB, Simulink, SolidWorks, CAD, ANSYS · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:shield:ae99a34d-b5cc-44de-88ce-2aebe6874d0b</id>
+    <title>Shield AI: 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426</title>
+    <link href="https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b"/>
+    <updated>2026-12-02T03:07:47Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Seattle, WA, US · $35 – $75 per hour · SolidWorks, Siemens NX, CATIA, CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2030</id>
@@ -32,20 +48,28 @@
     <summary>Not stated · Manufacturing &amp; Quality · Canonsburg, PA, United States</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Quality-Engineering-Intern_R004266</id>
-    <title>ODL: Quality Engineering Intern</title>
-    <link href="https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Quality-Engineering-Intern_R004266"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11308</id>
     <title>Ralliant: Process &amp; Manufacturing Engineering Intern (Summer 2027)</title>
     <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308"/>
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Springfield, VA, United States · CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017139457</id>
+    <title>AbbVie: 2027 Tissue Materials Science Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017139457"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
+    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000164380730</id>
@@ -62,6 +86,14 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Duquesne, PA, United States · $20/hr · H-1B track record: ~47 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Quality-Engineering-Intern_R004266</id>
+    <title>ODL: Quality Engineering Intern</title>
+    <link href="https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Quality-Engineering-Intern_R004266"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:cva.fa.us1.oraclecloud.com:10806</id>
@@ -128,14 +160,6 @@
     <summary>Summer 2027 · Mechanical Design · Universal City, CALIFORNIA, United States · $22–$25/hr · SolidWorks, AutoCAD, CAD, AWS · H-1B track record: ~105 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:shield:d5931c9e-b020-46f1-9344-9ea17768fad8</id>
-    <title>Shield AI: 2027 Summer Intern - Mechanical Engineering - 6436</title>
-    <link href="https://jobs.ashbyhq.com/shield/d5931c9e-b020-46f1-9344-9ea17768fad8"/>
-    <updated>2026-11-24T22:42:25Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Dallas, TX, US · $35 – $75 per hour · SolidWorks, Siemens NX, CATIA, CAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:1903</id>
     <title>Legrand: Manufacturing Engineering Intern</title>
     <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1903"/>
@@ -174,14 +198,6 @@
     <updated>2026-11-24T00:03:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Fairburn, GA, United States · CAD, Six Sigma</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:1983</id>
-    <title>Legrand: Mechanical Engineering Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1983"/>
-    <updated>2026-11-24T00:03:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Canonsburg, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AECOM2:744000163324070</id>
@@ -256,14 +272,6 @@
     <summary>Not stated · Mechanical Design · San Jose, California, United States · Python, MATLAB, Verilog</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11169</id>
-    <title>Ralliant: Electrical Design Engineer Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169"/>
-    <updated>2026-11-20T07:42:01Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Beaverton, OR, United States · Python, C++, MATLAB</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:LLNL:3743990016985026</id>
     <title>Lawrence Livermore National Laboratory (LLNL): Materials Engineering Division (MED): Undergraduate Intern - Summer 2027 🇺🇸</title>
     <link href="https://jobs.smartrecruiters.com/LLNL/3743990016985026"/>
@@ -281,14 +289,6 @@
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:13a615e3-acc0-4e5e-a829-51a54dde80ed</id>
-    <title>Shield AI: 2027 Summer Intern - Aerostructures Intern - 6472 - 6427 - 6415</title>
-    <link href="https://jobs.ashbyhq.com/shield/13a615e3-acc0-4e5e-a829-51a54dde80ed"/>
-    <updated>2026-11-19T20:52:54Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Seattle, WA, US · $35 – $75 per hour · SolidWorks, Siemens NX, CATIA, Creo, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:shield:13a615e3-acc0-4e5e-a829-51a54dde80ed</id>
     <title>Shield AI: 2027 Summer Intern - Aerostructures Intern - 6472 - 6427 - 6415</title>
     <link href="https://jobs.ashbyhq.com/shield/13a615e3-acc0-4e5e-a829-51a54dde80ed"/>
     <updated>2026-11-19T20:52:54Z</updated>
@@ -430,14 +430,6 @@
     <updated>2026-11-17T21:14:38Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Torrance, CA · SolidWorks, Siemens NX, CAD, Teamcenter · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:dlrgroup:5441008008</id>
-    <title>DLR Group: Mechanical Engineering Intern | Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5441008008"/>
-    <updated>2026-11-17T21:14:38Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Portland, Oregon, United States; Seattle, Washington, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:dlrgroup:5441148008</id>
@@ -806,5 +798,13 @@
     <updated>2026-11-13T07:03:32Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Aerospace &amp; Flight Sciences · United States-California-Sunnyvale · $21.5–$39/hr · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Wabtec:3743990016822316</id>
+    <title>Wabtec: Transducer Manufacturing Engineering Co-Op</title>
+    <link href="https://jobs.smartrecruiters.com/Wabtec/3743990016822316"/>
+    <updated>2026-11-12T20:13:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Waltham, MA, United States · $24–$26/hr · CAD, PLM, Lean Manufacturing · H-1B track record: ~47 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
