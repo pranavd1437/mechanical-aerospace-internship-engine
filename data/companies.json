@@ -3457,6 +3457,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Beamery",
+    "slug": "beamery",
+    "ats": "ashby"
+  },
+  {
     "name": "Beauhurst",
     "slug": "beauhurst",
     "ats": "greenhouse"
@@ -3854,6 +3859,11 @@
     "name": "BlackSky",
     "slug": "blacksky",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Blacksmith",
+    "slug": "blacksmith",
+    "ats": "ashby"
   },
   {
     "name": "Blackstar",
@@ -4389,6 +4399,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Breeze Airways",
+    "slug": "flybreeze",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "breeze_airways"
+  },
+  {
     "name": "Breeze.cash",
     "slug": "breezecash",
     "ats": "greenhouse"
@@ -4625,6 +4642,13 @@
     "name": "Browserbase",
     "slug": "browserbase",
     "ats": "ashby"
+  },
+  {
+    "name": "Bruce Power",
+    "slug": "brucepower",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "BrucePower"
   },
   {
     "name": "Brunswick",
@@ -6405,6 +6429,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Coco Robotics",
+    "slug": "cocodelivery",
+    "ats": "ashby"
+  },
+  {
     "name": "Codal",
     "slug": "codalinc",
     "ats": "greenhouse"
@@ -6605,6 +6634,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "mines_careers"
+  },
+  {
+    "name": "Colorado State University",
+    "slug": "csusystem",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "fortcollins_careers"
   },
   {
     "name": "Columbia Helicopters",
@@ -9193,6 +9229,11 @@
     "name": "ENFOS",
     "slug": "enfos-inc",
     "ats": "workable"
+  },
+  {
+    "name": "Engelhart",
+    "slug": "engelhart",
+    "ats": "greenhouse"
   },
   {
     "name": "Engine",
@@ -13790,6 +13831,11 @@
     "site": "ISC"
   },
   {
+    "name": "Informed Solutions",
+    "slug": "informed-solutions",
+    "ats": "workable"
+  },
+  {
     "name": "Infoways",
     "slug": "Info-Ways",
     "ats": "smartrecruiters"
@@ -15043,6 +15089,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Kin Insurance",
+    "slug": "kin",
+    "ats": "ashby"
+  },
+  {
     "name": "Kinetic Systems",
     "slug": "kineticsystems",
     "ats": "ashby"
@@ -15141,6 +15192,11 @@
     "name": "Kled AI",
     "slug": "kled-ai",
     "ats": "ashby"
+  },
+  {
+    "name": "Klick",
+    "slug": "Klick1",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Klue",
@@ -24824,6 +24880,13 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Somnigroup",
+    "slug": "tempurpedic",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Tempur-Sealy-Careers"
+  },
+  {
     "name": "Sompo International Holdings",
     "slug": "endurance",
     "ats": "workday",
@@ -25107,6 +25170,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "SpinMaster_Careers"
+  },
+  {
+    "name": "SPLC",
+    "slug": "southernpovertylawcenter",
+    "ats": "greenhouse"
   },
   {
     "name": "Sportradar",
@@ -25661,6 +25729,11 @@
   {
     "name": "Substack",
     "slug": "substack",
+    "ats": "ashby"
+  },
+  {
+    "name": "Substrate Bio",
+    "slug": "ai-bio",
     "ats": "ashby"
   },
   {
@@ -26378,6 +26451,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Tensordyne",
+    "slug": "tensordyne",
+    "ats": "greenhouse"
+  },
+  {
     "name": "TensorWave",
     "slug": "tensorwave",
     "ats": "ashby"
@@ -26897,6 +26975,13 @@
     "ats": "workable"
   },
   {
+    "name": "Thornton Tomasetti",
+    "slug": "tt",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "thorntontomasetti"
+  },
+  {
     "name": "Thought Forge",
     "slug": "ThoughtForge",
     "ats": "smartrecruiters"
@@ -27101,6 +27186,13 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "tmk_careers"
+  },
+  {
+    "name": "Tokio Marine North America Services",
+    "slug": "tmnas",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "externalcareerstmnas"
   },
   {
     "name": "Tokyo Electron",
@@ -28583,6 +28675,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Veradigm",
+    "slug": "veradigm",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "VR"
+  },
+  {
     "name": "Veralto",
     "slug": "veralto",
     "ats": "workday",
@@ -29252,6 +29351,11 @@
     "name": "Wayve",
     "slug": "wayve",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Wayve",
+    "slug": "wayve",
+    "ats": "ashby"
   },
   {
     "name": "We Are Social",
@@ -30335,5 +30439,10 @@
     "name": "Zus Health",
     "slug": "zus-health",
     "ats": "ashby"
+  },
+  {
+    "name": "Zynga",
+    "slug": "zyngaearlycareers",
+    "ats": "greenhouse"
   }
 ]
