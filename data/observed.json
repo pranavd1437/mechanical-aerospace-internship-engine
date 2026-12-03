@@ -36,9 +36,10 @@
      "role_ids": [
       "smartrecruiters:AbbVie:3743990017139457",
       "smartrecruiters:AbbVie:3743990017140551",
-      "smartrecruiters:AbbVie:3743990017174936"
+      "smartrecruiters:AbbVie:3743990017174936",
+      "smartrecruiters:AbbVie:3743990017196926"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -70,9 +71,10 @@
       "smartrecruiters:AECOM2:744000155595277",
       "smartrecruiters:AECOM2:744000155595329",
       "smartrecruiters:AECOM2:744000160245149",
-      "smartrecruiters:AECOM2:744000163324070"
+      "smartrecruiters:AECOM2:744000163324070",
+      "smartrecruiters:AECOM2:744000164877759"
      ],
-     "count": 10
+     "count": 11
     }
    }
   },
@@ -3647,9 +3649,10 @@
       "oracle:emit.fa.ca3.oraclecloud.com:98213",
       "oracle:emit.fa.ca3.oraclecloud.com:98294",
       "oracle:emit.fa.ca3.oraclecloud.com:98372",
-      "oracle:emit.fa.ca3.oraclecloud.com:99351"
+      "oracle:emit.fa.ca3.oraclecloud.com:99351",
+      "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 44
+     "count": 45
     }
    }
   },
@@ -3756,5 +3759,5 @@
    }
   }
  },
- "updated_at": "2026-12-02T03:07:47Z"
+ "updated_at": "2026-12-03T07:55:59Z"
 }
