@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-04T08:04:41Z</updated>
+  <updated>2026-12-04T21:00:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017253486</id>
+    <title>AbbVie: 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017253486"/>
+    <updated>2026-12-04T21:00:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d</id>
+    <title>Starfish Space: Mechanical Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d"/>
+    <updated>2026-12-04T21:00:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Tukwila, Washington · CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:starfish-space-inc:0ec96f1b-710f-4109-b08a-028defb755fe</id>
+    <title>Starfish Space: Guidance, Navigation and Control (GNC) Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe"/>
+    <updated>2026-12-04T21:00:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Tukwila, Washington · Python, C++, Computer Vision</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:castelioncorporation:4386032009</id>
     <title>Castelion: Mechanical Engineer Intern (Spring/Summer 2027) 🇺🇸</title>
@@ -14,6 +38,14 @@
     <updated>2026-12-04T08:04:37Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Torrance, CA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016016</id>
+    <title>Texas Instruments: Product/Test Engineer Intern - ATD 🛂</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016016"/>
+    <updated>2026-12-04T08:04:37Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Dallas, TX, United States · Python, Java, C++, MATLAB, LabVIEW · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:120897</id>
@@ -32,22 +64,6 @@
     <summary>Not stated · Test &amp; Validation · Baton Rouge, LA, United States · CAD</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016016</id>
-    <title>Texas Instruments: Product/Test Engineer Intern - ATD 🛂</title>
-    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016016"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Dallas, TX, United States · Python, Java, C++, MATLAB, LabVIEW · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tt:/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489</id>
-    <title>Thornton Tomasetti: Structural Engineer Intern</title>
-    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · Los Angeles, CA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:tt:/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623</id>
     <title>Thornton Tomasetti: Structural Engineer Intern</title>
     <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623"/>
@@ -56,12 +72,12 @@
     <summary>Summer 2027 · Structures &amp; FEA · Fort Lauderdale, FL, USA · AutoCAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:99759</id>
-    <title>WSP: Structural Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99759"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Arlington, VA, United States</summary>
+    <id>urn:intern-engine:workday:tt:/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489</id>
+    <title>Thornton Tomasetti: Structural Engineer Intern</title>
+    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489"/>
+    <updated>2026-12-04T08:04:37Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · Los Angeles, CA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26014893</id>
@@ -86,14 +102,6 @@
     <updated>2026-12-03T07:55:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000164946949</id>
-    <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
-    <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000164946949"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Baton Rouge, LA, United States · CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:vishay:/job/Yankton-SD/Quality-Engineering-Intern_JR-21905</id>
@@ -174,14 +182,6 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Beaumont, TX, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Wabtec:3743990017128376</id>
-    <title>Wabtec: Welding Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Wabtec/3743990017128376"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Duquesne, PA, United States · $20/hr · H-1B track record: ~47 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Quality-Engineering-Intern_R004266</id>

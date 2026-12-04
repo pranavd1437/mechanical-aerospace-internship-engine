@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:04:41Z",
+ "generated_at": "2026-12-04T21:00:48Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -378,7 +378,7 @@
    "expected": "2026-08-31",
    "days_until": -95,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/olsson/jobs/5396073008",
+   "url": "https://job-boards.greenhouse.io/olsson/jobs/5465496008",
    "note": ""
   },
   {
@@ -616,7 +616,7 @@
    "expected": "2026-09-07",
    "days_until": -88,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4468205009",
+   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4386032009",
    "note": ""
   },
   {
@@ -1274,7 +1274,7 @@
    "expected": "2026-10-01",
    "days_until": -64,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7865601003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
    "note": ""
   },
   {
@@ -1919,6 +1919,20 @@
    "days_until": -3,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005",
+   "note": ""
+  },
+  {
+   "company": "Starfish Space",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d",
    "note": ""
   },
   {
@@ -3056,5 +3070,5 @@
    "note": ""
   }
  ],
- "count": 218
+ "count": 219
 }
