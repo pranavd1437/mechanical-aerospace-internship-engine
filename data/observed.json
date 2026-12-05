@@ -793,6 +793,18 @@
     }
    }
   },
+  "digital control": {
+   "name": "Digital Control",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-05",
+     "role_ids": [
+      "workable:digital-control:2A497E0393"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dlr group": {
    "name": "DLR Group",
    "cycles": {
@@ -1258,6 +1270,18 @@
      "first_posted": "2026-10-14",
      "role_ids": [
       "workday:gsknch:/job/USA---New-York---Oak-Hill/XMLNAME-2027-Co-Op--Oak-Hill-Manufacturing-Program--6-months--Jan-start-_548918"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "heartflow": {
+   "name": "HeartFlow",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-04",
+     "role_ids": [
+      "greenhouse:heartflowinc:6279613004"
      ],
      "count": 1
     }
@@ -3786,5 +3810,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T21:00:45Z"
+ "updated_at": "2026-12-05T08:08:23Z"
 }

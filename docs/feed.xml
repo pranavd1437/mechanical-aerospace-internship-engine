@@ -5,23 +5,31 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-04T21:00:48Z</updated>
+  <updated>2026-12-05T08:08:27Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017253486</id>
-    <title>AbbVie: 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017253486"/>
-    <updated>2026-12-04T21:00:45Z</updated>
+    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
+    <title>Digital Control: Manufacturing Engineering Intern</title>
+    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
+    <updated>2026-12-05T08:08:23Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Kent, Washington, United States · $27/hr · SolidWorks</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d</id>
-    <title>Starfish Space: Mechanical Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d"/>
-    <updated>2026-12-04T21:00:45Z</updated>
+    <id>urn:intern-engine:greenhouse:heartflowinc:6279613004</id>
+    <title>HeartFlow: System Test Intern (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/heartflowinc/jobs/6279613004"/>
+    <updated>2026-12-05T08:08:23Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Tukwila, Washington · CAD</summary>
+    <summary>Summer 2027 · Test &amp; Validation · San Francisco, California · Python, Java, TypeScript, JavaScript, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:son:/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931</id>
+    <title>State of Nebraska: Roadway Design Engineering Intern</title>
+    <link href="https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931"/>
+    <updated>2026-12-05T08:08:23Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Lincoln, NE · HTML/CSS</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:0ec96f1b-710f-4109-b08a-028defb755fe</id>
@@ -29,7 +37,23 @@
     <link href="https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe"/>
     <updated>2026-12-04T21:00:45Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Controls &amp; Mechatronics · Tukwila, Washington · Python, C++, Computer Vision</summary>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · Python, C++, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d</id>
+    <title>Starfish Space: Mechanical Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d"/>
+    <updated>2026-12-04T21:00:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017253486</id>
+    <title>AbbVie: 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017253486"/>
+    <updated>2026-12-04T21:00:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:castelioncorporation:4386032009</id>
@@ -472,14 +496,6 @@
     <summary>Not stated · Controls &amp; Mechatronics · Grand Rapids, MI, United States · H-1B track record: ~59 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:maticrobots:2f93fe19-0d71-4972-98da-8baf9d4ab05e</id>
-    <title>Matic: Electrical Design Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/MaticRobots/2f93fe19-0d71-4972-98da-8baf9d4ab05e"/>
-    <updated>2026-11-17T21:14:38Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Menlo Park, CA · $25–$35/hr</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:castelioncorporation:4509752009</id>
     <title>Castelion: Intern, PCBA Manufacturing 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4509752009"/>
@@ -544,14 +560,6 @@
     <summary>Summer 2027 · Structures &amp; FEA · Dallas, Texas, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:dlrgroup:5441813008</id>
-    <title>DLR Group: Mechanical Engineering Intern | Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5441813008"/>
-    <updated>2026-11-17T21:14:38Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Charlotte, North Carolina, United States; Durham, North Carolina, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:dlrgroup:5441865008</id>
     <title>DLR Group: Mechanical Engineering Intern | Summer 2027 🛂</title>
     <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008"/>
@@ -566,14 +574,6 @@
     <updated>2026-11-17T21:14:38Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Structures &amp; FEA · Charlotte, North Carolina, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:dlrgroup:5441879008</id>
-    <title>DLR Group: Mechanical Engineering Intern | Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5441879008"/>
-    <updated>2026-11-17T21:14:38Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Washington, D.C. · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:lightmatter:5474690008</id>
@@ -598,14 +598,6 @@
     <updated>2026-11-17T08:16:41Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Clarksburg, MD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:nwis:/job/Springfield-VA/Mechanical-Engineer-Intern_JR102272</id>
-    <title>Nightwing Intelligence Solutions: Mechanical Engineer Intern</title>
-    <link href="https://nwis.wd12.myworkdayjobs.com/NW/job/Springfield-VA/Mechanical-Engineer-Intern_JR102272"/>
-    <updated>2026-11-17T08:16:41Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Springfield, VA</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:astronicscorporation:4508864009</id>
@@ -806,5 +798,13 @@
     <updated>2026-11-13T19:59:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Fond du Lac, WI · $18–$27.5/hr · H-1B track record: ~54 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:dtna:/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682</id>
+    <title>Daimler Truck: Manufacturing Engineering Intern - Thomas Built Bus</title>
+    <link href="https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682"/>
+    <updated>2026-11-13T19:59:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · High Point, NC US · $21–$29/hr · SolidWorks, Creo, AutoCAD, CAD · H-1B track record: ~50 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
