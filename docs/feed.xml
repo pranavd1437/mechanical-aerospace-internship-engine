@@ -5,15 +5,31 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-05T08:08:27Z</updated>
+  <updated>2026-12-05T20:42:50Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
-    <title>Digital Control: Manufacturing Engineering Intern</title>
-    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
-    <updated>2026-12-05T08:08:23Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Kent, Washington, United States · $27/hr · SolidWorks</summary>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
+    <title>Tactile Medical: Industrial Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009"/>
+    <updated>2026-12-05T20:42:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota · CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4522789009</id>
+    <title>Tactile Medical: Quality Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009"/>
+    <updated>2026-12-05T20:42:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535607009</id>
+    <title>TerraPower: Reactor Computational Fluid Dynamics Intern</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009"/>
+    <updated>2026-12-05T20:42:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Bellevue, WA · CFD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:heartflowinc:6279613004</id>
@@ -22,6 +38,14 @@
     <updated>2026-12-05T08:08:23Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Test &amp; Validation · San Francisco, California · Python, Java, TypeScript, JavaScript, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
+    <title>Digital Control: Manufacturing Engineering Intern</title>
+    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
+    <updated>2026-12-05T08:08:23Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Kent, Washington, United States · $27/hr · SolidWorks</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:son:/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931</id>
@@ -102,14 +126,6 @@
     <updated>2026-12-04T08:04:37Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Structures &amp; FEA · Los Angeles, CA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26014893</id>
-    <title>Emerson Electric: Mechanical Engineering Intern</title>
-    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Pittsburgh, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AECOM2:744000164877759</id>
@@ -790,21 +806,5 @@
     <updated>2026-11-13T19:59:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Victor, NY, United States · $25/hr · SolidWorks</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Manufacturing-Engineering-Co-op_JR-051444</id>
-    <title>Brunswick: Mercury Marine: Manufacturing Engineering Co-op</title>
-    <link href="https://brunswick.wd1.myworkdayjobs.com/search/job/Fond-du-Lac-WI/Mercury-Marine--Manufacturing-Engineering-Co-op_JR-051444"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Fond du Lac, WI · $18–$27.5/hr · H-1B track record: ~54 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:dtna:/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682</id>
-    <title>Daimler Truck: Manufacturing Engineering Intern - Thomas Built Bus</title>
-    <link href="https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · High Point, NC US · $21–$29/hr · SolidWorks, Creo, AutoCAD, CAD · H-1B track record: ~50 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

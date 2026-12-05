@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:08:27Z",
+ "generated_at": "2026-12-05T20:42:50Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
  "count": 849,
@@ -23,6 +23,29 @@
     "SolidWorks"
    ],
    "source": "workable",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:terrapowerllc:4535607009",
+   "company": "TerraPower",
+   "title": "Reactor Computational Fluid Dynamics Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Thermal, Fluids & Propulsion",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009",
+   "posted_at": "2026-12-04T19:58:09-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-05T20:42:47Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "CFD"
+   ],
+   "source": "greenhouse",
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false
@@ -226,23 +249,46 @@
    "remote": false
   },
   {
-   "id": "oracle:hdjq.fa.us2.oraclecloud.com:26014893",
-   "company": "Emerson Electric",
-   "title": "Mechanical Engineering Intern",
+   "id": "greenhouse:tactilemedical:4523831009",
+   "company": "Tactile Medical",
+   "title": "Industrial Engineer Intern",
    "season": "Not stated",
    "seasons": null,
    "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "Pittsburgh, PA, United States",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893",
-   "posted_at": "2026-12-02",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-03T07:55:59Z",
+   "category": "Manufacturing & Quality",
+   "location": "New Brighton, Minnesota",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009",
+   "posted_at": "2026-12-02T16:03:01-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-05T20:42:47Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "CAD"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:tactilemedical:4522789009",
+   "company": "Tactile Medical",
+   "title": "Quality Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Manufacturing & Quality",
+   "location": "New Brighton, Minnesota",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009",
+   "posted_at": "2026-12-02T15:23:11-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-05T20:42:47Z",
    "sponsorship": "unknown",
    "salary": null,
    "skills": [],
-   "source": "oracle",
-   "h1b_approvals": 8,
+   "source": "greenhouse",
+   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },
@@ -11924,31 +11970,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:vardaspace:8010168003",
-   "company": "Varda Space",
-   "title": "Mechanisms & Payload Internship - Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Mechanical Design",
-   "location": "El Segundo, California, United States",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010168003",
-   "posted_at": "2026-10-01T01:58:11-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-01T06:14:20Z",
-   "sponsorship": "citizens-only",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Siemens NX",
-    "CAD"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "greenhouse:vardaspace:8010170003",
    "company": "Varda Space",
    "title": "Vehicle Integration & Test Internship - Summer 2027",
@@ -12186,31 +12207,6 @@
    "skills": [
     "CAD",
     "Lean Manufacturing"
-   ],
-   "source": "workday",
-   "h1b_approvals": 4,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:zekelman:/job/Rochelle-IL/Intern--Manufacturing-Engineer_JR002824",
-   "company": "Zekelman Industries",
-   "title": "Intern, Manufacturing Engineer",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Manufacturing & Quality",
-   "location": "Rochelle, IL",
-   "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Rochelle-IL/Intern--Manufacturing-Engineer_JR002824",
-   "posted_at": "2026-09-30T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-09-30T22:29:39Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "SolidWorks",
-    "AutoCAD",
-    "CAD"
    ],
    "source": "workday",
    "h1b_approvals": 4,
