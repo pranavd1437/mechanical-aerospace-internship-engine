@@ -8,7 +8,7 @@
 
 ### 849 open roles (466 listed below) · 28 new this week
 
-5,191 employers tracked · updated Dec 05, 2026 at 20:42 UTC
+5,191 employers tracked · updated Dec 06, 2026 at 07:49 UTC
 
 _592 have a cycle the employer stated · 257 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -414,8 +414,8 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Texas Instruments ✓ | Product/Test Engineer Intern - ATD 🛂 🆕 | Test & Validation | Dallas, TX, United States | Python, Java, C++, MATLAB | Dec 03, 2026 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016016) |
 | Howmet Aerospace | Manufacturing Engineering Intern 🛂 🆕 | Manufacturing & Quality | Del Rio, TX, United States | Six Sigma, Lean Manufacturing | Dec 03, 2026 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897) |
 | Smiths Detection Group | Customer Reliability Engineer Intern (PT) 🆕 | Test & Validation | Baton Rouge, LA, United States | CAD | Dec 03, 2026 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000165099369) |
-| Tactile Medical | Industrial Engineer Intern 🆕 | Manufacturing & Quality | New Brighton, Minnesota | CAD | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) |
 | Tactile Medical | Quality Engineer Intern 🆕 | Manufacturing & Quality | New Brighton, Minnesota | No skills listed | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009) |
+| Tactile Medical | Industrial Engineer Intern 🆕 | Manufacturing & Quality | New Brighton, Minnesota | CAD | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) |
 | Intuitive Surgical ✓ | Manufacturing & Label Engineering Intern | Manufacturing & Quality | Sunnyvale, CA, United States | Six Sigma | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164669499) |
 | Legrand | Quality Engineering Intern | Manufacturing & Quality | Canonsburg, PA, United States | No skills listed | Nov 30, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2030) |
 | Veolia | Mechanical Engineer Intern 🛂 | Mechanical Design | Beaumont, TX, United States | No skills listed | Nov 30, 2026 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730) |
@@ -661,7 +661,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,358 of 5,375 registered boards returned successfully across 12 ATS platforms (97% of boards attempted, 62% of the full registry) · completed in 137.0s · 32 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,315 of 5,375 registered boards returned successfully across 12 ATS platforms (96% of boards attempted, 61% of the full registry) · completed in 126.7s · 32 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

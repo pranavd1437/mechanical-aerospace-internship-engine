@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-05T20:42:50Z</updated>
+  <updated>2026-12-06T07:49:14Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
-    <title>Tactile Medical: Industrial Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009"/>
-    <updated>2026-12-05T20:42:47Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota · CAD</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tactilemedical:4522789009</id>
     <title>Tactile Medical: Quality Engineer Intern</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-05T20:42:47Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
+    <title>Tactile Medical: Industrial Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009"/>
+    <updated>2026-12-05T20:42:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota · CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535607009</id>

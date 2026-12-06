@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:42:50Z",
+ "generated_at": "2026-12-06T07:49:14Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
  "count": 849,
@@ -249,6 +249,27 @@
    "remote": false
   },
   {
+   "id": "greenhouse:tactilemedical:4522789009",
+   "company": "Tactile Medical",
+   "title": "Quality Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Manufacturing & Quality",
+   "location": "New Brighton, Minnesota",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009",
+   "posted_at": "2026-12-02T15:23:11-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-05T20:42:47Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [],
+   "source": "greenhouse",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "greenhouse:tactilemedical:4523831009",
    "company": "Tactile Medical",
    "title": "Industrial Engineer Intern",
@@ -266,27 +287,6 @@
    "skills": [
     "CAD"
    ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:tactilemedical:4522789009",
-   "company": "Tactile Medical",
-   "title": "Quality Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Manufacturing & Quality",
-   "location": "New Brighton, Minnesota",
-   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009",
-   "posted_at": "2026-12-02T15:23:11-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-05T20:42:47Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
    "source": "greenhouse",
    "h1b_approvals": null,
    "program": "Internship",
