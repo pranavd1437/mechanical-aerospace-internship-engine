@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-06T07:49:14Z</updated>
+  <updated>2026-12-06T20:50:59Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127</id>
+    <title>Dairyland Power Cooperative: Intern, Reliability Engineering (On-Site - La Crosse, WI)</title>
+    <link href="https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · La Crosse, Wisconsin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Transmission-Design-Engineer--On-Site---La-Crosse--WI-_JR101130</id>
+    <title>Dairyland Power Cooperative: Intern, Transmission Design Engineer (On-Site - La Crosse, WI)</title>
+    <link href="https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Transmission-Design-Engineer--On-Site---La-Crosse--WI-_JR101130"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · La Crosse, Wisconsin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:hp:/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1</id>
+    <title>Hewlett Packard (HP): Engineering Modeling &amp; Analysis Group Intern: Thermal Fluidics Modeling</title>
+    <link href="https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Corvallis, Oregon, United States of America</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529</id>
+    <title>Tranetechnologies: Manufacturing Engineering Intern</title>
+    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Grand Rapids, Michigan · SolidWorks, Creo, AutoCAD, CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158</id>
+    <title>Trimble: Mechanical Engineering Intern</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:verdantas:/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374</id>
+    <title>Verdantas: Mechanical Design Engineer Intern</title>
+    <link href="https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374"/>
+    <updated>2026-12-06T20:50:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · New York, NY (En-Power) · AutoCAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tactilemedical:4522789009</id>
     <title>Tactile Medical: Quality Engineer Intern</title>
@@ -758,53 +806,5 @@
     <updated>2026-11-13T19:59:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Test &amp; Validation · Mountain View, CA · $105K · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:4aa17839-d94c-478f-9ce9-9974df00314b</id>
-    <title>Reliable Robotics: Mechanical Engineering Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/4aa17839-d94c-478f-9ce9-9974df00314b"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Mountain View, CA · $105K · Siemens NX, CAD, FEA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:5f247482-543f-4b65-8b22-7b4f3a31776c</id>
-    <title>Reliable Robotics: Flight Control Law Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Controls &amp; Mechatronics · Mountain View, CA · $128K · Python, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:b5068379-a36c-4b10-ab38-1c0282f24a69</id>
-    <title>Reliable Robotics: Electrical Systems Integration Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Systems Engineering · Mountain View, CA · $105K</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:f4324206-46a8-460d-b674-53d6e0c4423a</id>
-    <title>Reliable Robotics: System Integration &amp; Test Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/f4324206-46a8-460d-b674-53d6e0c4423a"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Mountain View, CA · $105K • 3k Housing Stipend For Qualified Applicants · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:sharkninjaoperatingllc:4719580006</id>
-    <title>SharkNinja: Summer 2027: Mechanical Engineering Intern, Ninja (May to August)</title>
-    <link href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Needham, MA, United States · $30/hr · Python, SolidWorks, Creo, CAD · H-1B track record: ~23 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hcjy.fa.us2.oraclecloud.com:13160</id>
-    <title>Cooper Companies: Packaging Engineering Co-Op</title>
-    <link href="https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13160"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Victor, NY, United States · $25/hr · SolidWorks</summary>
   </entry>
 </feed>
