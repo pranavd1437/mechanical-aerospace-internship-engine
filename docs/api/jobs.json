@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T20:50:59Z",
+ "generated_at": "2026-12-07T08:34:28Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 848,
+ "count": 845,
  "jobs": [
   {
    "id": "workable:digital-control:2A497E0393",
@@ -4307,30 +4307,6 @@
    "remote": false
   },
   {
-   "id": "workday:tranetechnologies:/job/La-Crosse-Wisconsin/Mechanical-Engineering-Co-op_JR-8684",
-   "company": "Tranetechnologies",
-   "title": "Mechanical Engineering Co-op",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "La Crosse, Wisconsin",
-   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Mechanical-Engineering-Co-op_JR-8684",
-   "posted_at": "2026-11-05T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-06T07:04:52Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Creo",
-    "CAD"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
-   "program": "Co-op",
-   "remote": false
-  },
-  {
    "id": "ashby:metalenz:ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
    "company": "Metalenz",
    "title": "Optical Metrology Intern Summer 2027",
@@ -4765,31 +4741,6 @@
    "skills": [],
    "source": "workday",
    "h1b_approvals": 6,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-MES-Intern_JR-19264",
-   "company": "Tranetechnologies",
-   "title": "Manufacturing Engineering MES Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Manufacturing & Quality",
-   "location": "Grand Rapids, Michigan",
-   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-MES-Intern_JR-19264",
-   "posted_at": "2026-11-03T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-03T19:44:34Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
-    "Lean Manufacturing"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },
@@ -7618,30 +7569,6 @@
    "remote": false
   },
   {
-   "id": "workday:verdantas:/job/Holden-MA/Mechanical-Engineer-Summer-Intern_R-101230",
-   "company": "Verdantas",
-   "title": "Mechanical Engineer Summer Intern",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Mechanical Design",
-   "location": "Holden MA",
-   "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Holden-MA/Mechanical-Engineer-Summer-Intern_R-101230",
-   "posted_at": "2026-10-23T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-23T17:22:19Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "SolidWorks",
-    "AutoCAD"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20619",
    "company": "ZOLL Medical Corporation",
    "title": "Manufacturing Engineering Intern",
@@ -7712,32 +7639,6 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:asteraearlycareer2027:4746898005",
-   "company": "Astera Labs",
-   "title": "Mechanical Solutions Architect Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005",
-   "posted_at": "2026-10-22T19:19:23-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-23T05:09:29Z",
-   "sponsorship": "unknown",
-   "salary": "$35/hr",
-   "skills": [
-    "SolidWorks",
-    "Creo",
-    "CAD",
-    "ANSYS"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 29,
    "program": "Internship",
    "remote": false
   },
@@ -8743,6 +8644,31 @@
    "source": "oracle",
    "h1b_approvals": 38,
    "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "oracle:hdjq.fa.us2.oraclecloud.com:26012073",
+   "company": "Emerson Electric",
+   "title": "Mechanical Engineer Co-op July-December",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Mechanical Design",
+   "location": "Mansfield, MA, United States",
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012073",
+   "posted_at": "2026-10-19",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-10-19T22:36:05Z",
+   "sponsorship": "no-sponsorship",
+   "salary": null,
+   "skills": [
+    "SolidWorks",
+    "AutoCAD",
+    "CAD"
+   ],
+   "source": "oracle",
+   "h1b_approvals": 8,
+   "program": "Co-op",
    "remote": false
   },
   {
