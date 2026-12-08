@@ -5,23 +5,111 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-08T02:18:54Z</updated>
+  <updated>2026-12-08T18:53:38Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165785707</id>
-    <title>Bosch: Quality Engineering Co-op 2027</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000165785707"/>
-    <updated>2026-12-08T02:18:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Pineville, NC, United States · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
+    <title>Carpenter Technology: Mechanical Engineering Intern</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Reading, PA</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2152</id>
-    <title>Legrand: Maintenance/Tooling Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152"/>
-    <updated>2026-12-08T02:18:52Z</updated>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507</id>
+    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Cedar Park, TX · CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
+    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · Briggs, TX · Python, MATLAB, CAD, GD&amp;T, DFM/DFA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
+    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
+    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Cedar Park, TX · Python, MATLAB, CAD, Lean Manufacturing · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
+    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Structures &amp; FEA · Briggs, TX · Siemens NX, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
+    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492</id>
+    <title>Firefly Aerospace: Internship - Guidance, Navigation, &amp; Controls (GNC) - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Cedar Park, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
+    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
+    <updated>2026-12-08T18:53:34Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Concord, NC, United States · Lean Manufacturing</summary>
+    <summary>Not stated · Mechanical Design · Sunnyvale, CA, United States · SolidWorks · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166016920</id>
+    <title>Intuitive Surgical: Manufacturing Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166016920"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Blacksburg, VA, United States · CAD, DFM/DFA · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2164</id>
+    <title>Legrand: Mechanical Engineering Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2164"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Mascoutah, IL, United States · SolidWorks</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:marmon:/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1</id>
+    <title>Marmon Holdings: Mechanical Engineering Intern</title>
+    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Amherst, NH · $23–$27/hr · SolidWorks, ANSYS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:marmon:/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1</id>
+    <title>Marmon Holdings: Design Engineering Intern</title>
+    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Mt. Pleasant, TX · $23–$27/hr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:nexuse-group:b2fc5b75-f77e-4001-afcb-82369aebde6d</id>
@@ -32,6 +120,14 @@
     <summary>Summer 2027 · Controls &amp; Mechatronics · Maumee, OH · AutoCAD</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100518</id>
+    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Washington, DC, United States · AutoCAD</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619</id>
     <title>Nokia: Optics Mfg Industrial Engineering Intern 🇺🇸</title>
     <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619"/>
@@ -40,20 +136,28 @@
     <summary>Summer 2027 · Manufacturing &amp; Quality · United States · Six Sigma · sponsorship: citizens-only · H-1B track record: ~321 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2152</id>
+    <title>Legrand: Maintenance/Tooling Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Concord, NC, United States · Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165785707</id>
+    <title>Bosch: Quality Engineering Co-op 2027</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000165785707"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Pineville, NC, United States · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000165815269</id>
     <title>Veolia: Quality Engineering Intern 🛂</title>
     <link href="https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269"/>
     <updated>2026-12-08T02:18:52Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Boulder, CO, United States · $20–$25/hr · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100518</id>
-    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518"/>
-    <updated>2026-12-08T02:18:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Washington, DC, United States · AutoCAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127</id>
@@ -134,22 +238,6 @@
     <updated>2026-12-05T08:08:23Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Test &amp; Validation · San Francisco, California · Python, Java, TypeScript, JavaScript, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
-    <title>Digital Control: Manufacturing Engineering Intern</title>
-    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
-    <updated>2026-12-05T08:08:23Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Kent, Washington, United States · $27/hr · SolidWorks</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:son:/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931</id>
-    <title>State of Nebraska: Roadway Design Engineering Intern</title>
-    <link href="https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931"/>
-    <updated>2026-12-05T08:08:23Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Lincoln, NE · HTML/CSS</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:0ec96f1b-710f-4109-b08a-028defb755fe</id>
@@ -288,14 +376,6 @@
     <summary>Not stated · Manufacturing &amp; Quality · Canonsburg, PA, United States</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11308</id>
-    <title>Ralliant: Process &amp; Manufacturing Engineering Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Springfield, VA, United States · CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017139457</id>
     <title>AbbVie: 2027 Tissue Materials Science Intern</title>
     <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017139457"/>
@@ -382,14 +462,6 @@
     <updated>2026-11-25T08:51:16Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Universal City, CALIFORNIA, United States · $22–$25/hr · SolidWorks, AutoCAD, CAD, AWS · H-1B track record: ~105 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:1903</id>
-    <title>Legrand: Manufacturing Engineering Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1903"/>
-    <updated>2026-11-24T22:42:25Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Canonsburg, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000163378029</id>
@@ -734,77 +806,5 @@
     <updated>2026-11-16T22:28:12Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · San Leandro, CA · SolidWorks, Creo, CAD, ANSYS, FEA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:pacificfusion:4505980009</id>
-    <title>Pacific Fusion: Summer 2027 Structures &amp; Tooling Engineering Internship 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · San Leandro, CA · ANSYS, Abaqus, FEA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gorbel:/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1</id>
-    <title>Gorbel: Manufacturing Engineer Co-Op</title>
-    <link href="https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · USA, New York, Victor · $23–$25/hr · SolidWorks, AutoCAD, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gorbel:/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1</id>
-    <title>Gorbel: Manufacturing Engineer Co-Op</title>
-    <link href="https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · USA, New York, Victor · $23–$25/hr · SolidWorks, AutoCAD, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:fanaticscollectibles:4507650009</id>
-    <title>Fanatics: Summer 2027 Internship - Industrial Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009"/>
-    <updated>2026-11-15T19:05:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sunnyvale, TX, United States · Lean Manufacturing · H-1B track record: ~42 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:fanaticscollectibles:4507664009</id>
-    <title>Fanatics: Summer 2027 Internship - Manufacturing and Business Operations Summer 2027 Intern</title>
-    <link href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009"/>
-    <updated>2026-11-15T19:05:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sunnyvale, TX, United States · Lean Manufacturing · H-1B track record: ~42 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:fanaticscollectibles:4507781009</id>
-    <title>Fanatics: Summer 2027 Internship - Manufacturing Engineering &amp; Capital Projects Intern</title>
-    <link href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507781009"/>
-    <updated>2026-11-15T19:05:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sunnyvale, TX, United States · Lean Manufacturing · H-1B track record: ~42 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:fanaticscollectibles:4507789009</id>
-    <title>Fanatics: Summer 2027 Internship - Manufacturing Planning &amp; Analytics Intern</title>
-    <link href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009"/>
-    <updated>2026-11-15T19:05:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sunnyvale, TX, United States · H-1B track record: ~42 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:fanaticscollectibles:4507793009</id>
-    <title>Fanatics: Summer 2027 Internship - Manufacturing Automation &amp; Controls Intern</title>
-    <link href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507793009"/>
-    <updated>2026-11-15T19:05:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sunnyvale, TX, United States · H-1B track record: ~42 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/Fremont-California/Automation-Engineering-Intern_JR-25265</id>
-    <title>Bloom Energy: Automation Engineering Intern 🛂</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Automation-Engineering-Intern_JR-25265"/>
-    <updated>2026-11-14T18:22:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Fremont, California · $36–$50/hr · SolidWorks, AutoCAD, CAD · sponsorship: no-sponsorship · H-1B track record: ~49 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -1002,6 +1002,24 @@
     }
    }
   },
+  "firefly aerospace": {
+   "name": "Firefly Aerospace",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"
+     ],
+     "count": 7
+    }
+   }
+  },
   "flextronics international": {
    "name": "Flextronics International",
    "cycles": {
@@ -3814,5 +3832,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T02:18:52Z"
+ "updated_at": "2026-12-08T18:53:34Z"
 }

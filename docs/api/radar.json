@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:18:54Z",
+ "generated_at": "2026-12-08T18:53:38Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -168,7 +168,7 @@
    "expected": "2026-08-17",
    "days_until": -113,
    "status": "open",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95758",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518",
    "note": ""
   },
   {
@@ -1180,20 +1180,6 @@
    "note": ""
   },
   {
-   "company": "Ralliant",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-29",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-29",
-   "days_until": -70,
-   "status": "open",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308",
-   "note": ""
-  },
-  {
    "company": "Allison Transmission",
    "last_cycle_posted": "",
    "posted_on": "2026-09-30",
@@ -1950,17 +1936,17 @@
    "note": ""
   },
   {
-   "company": "Digital Control",
+   "company": "Firefly Aerospace",
    "last_cycle_posted": "",
-   "posted_on": "2026-12-05",
+   "posted_on": "2026-12-07",
    "precision": "day",
    "rolling": false,
    "confidence": "verified",
    "source": "engine",
-   "expected": "2026-12-05",
-   "days_until": -3,
+   "expected": "2026-12-07",
+   "days_until": -1,
    "status": "open",
-   "url": "https://apply.workable.com/digital-control/j/2A497E0393/",
+   "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507",
    "note": ""
   },
   {
@@ -2776,6 +2762,20 @@
    "note": ""
   },
   {
+   "company": "Ralliant",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-29",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-29",
+   "days_until": -70,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Sherwin-Williams",
    "last_cycle_posted": "",
    "posted_on": "2026-09-29",
@@ -3096,7 +3096,21 @@
    "status": "dropped",
    "url": "",
    "note": ""
+  },
+  {
+   "company": "Digital Control",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-05",
+   "days_until": -3,
+   "status": "dropped",
+   "url": "",
+   "note": ""
   }
  ],
- "count": 221
+ "count": 222
 }
