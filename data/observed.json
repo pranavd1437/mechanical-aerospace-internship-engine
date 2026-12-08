@@ -520,9 +520,10 @@
       "smartrecruiters:BoschGroup:744000148542054",
       "smartrecruiters:BoschGroup:744000153856764",
       "smartrecruiters:BoschGroup:744000155100809",
-      "smartrecruiters:BoschGroup:744000158774229"
+      "smartrecruiters:BoschGroup:744000158774229",
+      "smartrecruiters:BoschGroup:744000165785707"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -2240,9 +2241,10 @@
     "Summer 2027": {
      "first_posted": "2026-08-12",
      "role_ids": [
-      "lever:nexuse-group:9732456a-5672-4cf2-bcdb-721159c0d8a6"
+      "lever:nexuse-group:9732456a-5672-4cf2-bcdb-721159c0d8a6",
+      "lever:nexuse-group:b2fc5b75-f77e-4001-afcb-82369aebde6d"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -2283,9 +2285,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-16",
      "role_ids": [
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816"
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3657,6 +3660,7 @@
     "Summer 2027": {
      "first_posted": "2026-08-17",
      "role_ids": [
+      "oracle:emit.fa.ca3.oraclecloud.com:100518",
       "oracle:emit.fa.ca3.oraclecloud.com:88869",
       "oracle:emit.fa.ca3.oraclecloud.com:93152",
       "oracle:emit.fa.ca3.oraclecloud.com:93367",
@@ -3703,7 +3707,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 45
+     "count": 46
     }
    }
   },
@@ -3810,5 +3814,5 @@
    }
   }
  },
- "updated_at": "2026-12-07T08:34:23Z"
+ "updated_at": "2026-12-08T02:18:52Z"
 }

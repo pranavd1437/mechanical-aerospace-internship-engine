@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-07T08:34:27Z</updated>
+  <updated>2026-12-08T02:18:54Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165785707</id>
+    <title>Bosch: Quality Engineering Co-op 2027</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000165785707"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Pineville, NC, United States · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2152</id>
+    <title>Legrand: Maintenance/Tooling Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Concord, NC, United States · Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:nexuse-group:b2fc5b75-f77e-4001-afcb-82369aebde6d</id>
+    <title>Nexus Engineering Group: Instrumentation &amp; Controls Engineer Intern or Co-Op (Summer 2027)</title>
+    <link href="https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Maumee, OH · AutoCAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619</id>
+    <title>Nokia: Optics Mfg Industrial Engineering Intern 🇺🇸</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · United States · Six Sigma · sponsorship: citizens-only · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000165815269</id>
+    <title>Veolia: Quality Engineering Intern 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Boulder, CO, United States · $20–$25/hr · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100518</id>
+    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518"/>
+    <updated>2026-12-08T02:18:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Washington, DC, United States · AutoCAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127</id>
     <title>Dairyland Power Cooperative: Intern, Reliability Engineering (On-Site - La Crosse, WI)</title>
@@ -758,53 +806,5 @@
     <updated>2026-11-14T18:22:16Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Controls &amp; Mechatronics · Fremont, California · $36–$50/hr · SolidWorks, AutoCAD, CAD · sponsorship: no-sponsorship · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:9e609f4f-cf1c-4171-9140-54e05c5195de</id>
-    <title>Reliable Robotics: Reliability Engineering Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/9e609f4f-cf1c-4171-9140-54e05c5195de"/>
-    <updated>2026-11-14T06:44:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Mountain View, CA · $105K · Python, SQL, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hcjy.fa.us2.oraclecloud.com:13162</id>
-    <title>Cooper Companies: Packaging Engineering Co-Op</title>
-    <link href="https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13162"/>
-    <updated>2026-11-14T06:44:11Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Victor, NY, United States · $25/hr · SolidWorks</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:asml:/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356697</id>
-    <title>ASML: Internship - Mechatronics Engineer</title>
-    <link href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356697"/>
-    <updated>2026-11-14T06:44:11Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Wilton, CT, USA · $18–$48/hr · MATLAB, Simulink · H-1B track record: ~384 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:0af72d5a-87b7-49a1-b49e-424d28758c9e</id>
-    <title>Reliable Robotics: Hardware Test Engineering Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Mountain View, CA · $105K · Python, C++, MATLAB, Siemens NX</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:1085bdf8-f023-4cf6-90ed-93a2f4f6ded8</id>
-    <title>Reliable Robotics: Manufacturing Engineering Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Mountain View, CA · $105K · SolidWorks, Siemens NX, CAD, DFM/DFA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96</id>
-    <title>Reliable Robotics: Flight Test Integration Engineer Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96"/>
-    <updated>2026-11-13T19:59:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Mountain View, CA · $105K · Python</summary>
   </entry>
 </feed>
