@@ -5,79 +5,63 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-08T18:53:38Z</updated>
+  <updated>2026-12-09T11:42:27Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
-    <title>Carpenter Technology: Mechanical Engineering Intern</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062"/>
+    <id>urn:intern-engine:ashby:austinsensing:98c75a0c-6e91-4149-98cb-35ae653ce2b2</id>
+    <title>Austin Sensing Company: Mechanical Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Austin, TX · SolidWorks, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166047202</id>
+    <title>Bosch: Mechanical Design Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166047202"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Fort Lauderdale, FL, United States · Siemens NX, CAD, FEA · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1</id>
+    <title>JBT Marel: Mechanical Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1</id>
+    <title>JBT Marel: Manufacturing Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458771</id>
+    <title>Planet: Intern, Spacecraft Systems Engineer 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458771"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Systems Engineering · San Francisco, CA · Python, C++, MATLAB, LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458229</id>
+    <title>Planet: Intern, Spacecraft Systems Engineering 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458229"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Systems Engineering · San Francisco, CA · Python, C++, LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2164</id>
+    <title>Legrand: Mechanical Engineering Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2164"/>
     <updated>2026-12-08T18:53:34Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Reading, PA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507</id>
-    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Cedar Park, TX · CAD · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
-    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · Briggs, TX · Python, MATLAB, CAD, GD&amp;T, DFM/DFA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
-    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
-    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Cedar Park, TX · Python, MATLAB, CAD, Lean Manufacturing · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
-    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Briggs, TX · Siemens NX, CAD · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
-    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492</id>
-    <title>Firefly Aerospace: Internship - Guidance, Navigation, &amp; Controls (GNC) - Summer 2027</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Controls &amp; Mechatronics · Cedar Park, TX</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
-    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Sunnyvale, CA, United States · SolidWorks · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Mechanical Design · Mascoutah, IL, United States · SolidWorks</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Intuitive:744000166016920</id>
@@ -88,12 +72,76 @@
     <summary>Not stated · Manufacturing &amp; Quality · Blacksburg, VA, United States · CAD, DFM/DFA · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2164</id>
-    <title>Legrand: Mechanical Engineering Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2164"/>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
+    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
     <updated>2026-12-08T18:53:34Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Mascoutah, IL, United States · SolidWorks</summary>
+    <summary>Not stated · Mechanical Design · Sunnyvale, CA, United States · SolidWorks · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
+    <title>Carpenter Technology: Mechanical Engineering Intern</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Reading, PA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
+    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
+    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · Python, MATLAB, SolidWorks, Siemens NX, CATIA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
+    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · Briggs, TX · Python, MATLAB, CAD, GD&amp;T, DFM/DFA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
+    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Structures &amp; FEA · Briggs, TX · Siemens NX, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
+    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Cedar Park, TX · Python, MATLAB, CAD, Lean Manufacturing · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492</id>
+    <title>Firefly Aerospace: Internship - Guidance, Navigation, &amp; Controls (GNC) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Cedar Park, TX · Python, C++, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507</id>
+    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Cedar Park, TX · CAD · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:marmon:/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1</id>
@@ -118,14 +166,6 @@
     <updated>2026-12-08T02:18:52Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Controls &amp; Mechatronics · Maumee, OH · AutoCAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100518</id>
-    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518"/>
-    <updated>2026-12-08T02:18:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Washington, DC, United States · AutoCAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619</id>
@@ -181,7 +221,7 @@
     <link href="https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1"/>
     <updated>2026-12-06T20:50:56Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Corvallis, Oregon, United States of America</summary>
+    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Corvallis, Oregon, United States of America · $45–$52/hr · Python, C++, ANSYS, Abaqus, FEA</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529</id>
@@ -278,14 +318,6 @@
     <updated>2026-12-04T08:04:37Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Dallas, TX, United States · Python, Java, C++, MATLAB, LabVIEW · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:120897</id>
-    <title>Howmet Aerospace: Manufacturing Engineering Intern 🛂</title>
-    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Del Rio, TX, United States · Six Sigma, Lean Manufacturing · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000165099369</id>
@@ -592,14 +624,6 @@
     <summary>Summer 2027 · Controls &amp; Mechatronics · Reston, VA - Remote · $30/hr · Python, C++ · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:scoutspace:5489237008</id>
-    <title>Scout Space: Mechanical Engineering Intern (Summer 2027) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/scoutspace/jobs/5489237008"/>
-    <updated>2026-11-19T20:52:54Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Reston, VA · $30/hr · Python, MATLAB, SolidWorks, CAD, GD&amp;T · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:lever:pivotal:2c5e6abf-3244-4e46-9c18-fab3fc1c050d</id>
     <title>Pivotal Software: Internship, GNC Engineering (Summer 2027) 🇺🇸</title>
     <link href="https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"/>
@@ -782,29 +806,5 @@
     <updated>2026-11-17T08:16:41Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Clarksburg, MD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:astronicscorporation:4508864009</id>
-    <title>Astronics: Manufacturing Engineering Intern - Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/astronicscorporation/jobs/4508864009"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Redmond, Washington, United States · $30/hr · Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:pacificfusion:4505488009</id>
-    <title>Pacific Fusion: Summer 2027 Materials Science Internship 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/pacificfusion/jobs/4505488009"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · San Leandro, CA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:pacificfusion:4505884009</id>
-    <title>Pacific Fusion: Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009"/>
-    <updated>2026-11-16T22:28:12Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · San Leandro, CA · SolidWorks, Creo, CAD, ANSYS, FEA · sponsorship: citizens-only</summary>
   </entry>
 </feed>

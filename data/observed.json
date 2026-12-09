@@ -2612,6 +2612,19 @@
     }
    }
   },
+  "planet": {
+   "name": "Planet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-08",
+     "role_ids": [
+      "greenhouse:planetlabs:8458229",
+      "greenhouse:planetlabs:8458771"
+     ],
+     "count": 2
+    }
+   }
+  },
   "plastipak": {
    "name": "Plastipak",
    "cycles": {
@@ -3832,5 +3845,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T18:53:34Z"
+ "updated_at": "2026-12-09T11:42:24Z"
 }
