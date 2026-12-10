@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pranavd1437/mechanical-aerospace-internship-engine/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/pranavd1437/mechanical-aerospace-internship-engine/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fpranavd1437.github.io%2Fmechanical-aerospace-internship-engine%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%206%20hours-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)
 
-### 850 open roles (467 listed below) · 45 new this week
+### 866 open roles (476 listed below) · 61 new this week
 
-5,203 employers tracked · updated Dec 09, 2026 at 11:42 UTC
+5,210 employers tracked · updated Dec 10, 2026 at 03:28 UTC
 
-_592 have a cycle the employer stated · 258 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_605 have a cycle the employer stated · 261 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)** · **[📡 RSS](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)** · **[⚙️ JSON API](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/api/jobs.json)**
 
@@ -40,7 +40,7 @@ Every link comes straight from the source — so it's real and current, not a st
 | 📆 **A real date on nearly every role** | Taken from the job portal itself wherever the portal states one, so newest-first actually means newest. The exact coverage figure is printed at the bottom of this page every run. |
 | 🧰 **Skill tags + pay, extracted** | Every posting's text is scanned for the tools it wants (SolidWorks, GD&T, ANSYS, …) and the pay it states — searchable on the [dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/), and included in the CSV and API. |
 | 🔔 **Alerts your way** | Follow the [RSS feed](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml), or connect it to an RSS-capable alert tool. The dashboard's saved roles stay in your browser. |
-| ⚙️ **An engine, not a spreadsheet** | 5,391 job-board endpoints (5,203 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,399 job-board endpoints (5,210 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
 
 ## Scope
 
@@ -84,27 +84,35 @@ If it helps you, a star means a lot and tells me to keep going.
 
 ---
 
-## Summer 2027  (291 employer-stated)
+## Summer 2027  (299 employer-stated)
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Planet | Intern, Spacecraft Systems Engineer 🇺🇸 🆕 | Systems Engineering | San Francisco, CA | Python, C++, MATLAB, LLMs | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) |
+| Carpenter Technology | Design Engineer Intern 🇺🇸 🆕 | Mechanical Design | Latrobe, PA | CAD | Dec 09, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063) |
+| Fortive | Verification and Validation Intern 🆕 | Test & Validation | Everett, WA, United States | Python, Linux | Dec 09, 2026 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452) |
+| Jones Lang LaSalle (JLL) | Mechanical Engineer, Summer 2027 Internship -  New York, NY 🛂 🆕 | Mechanical Design | New York, NY | No skills listed | Dec 09, 2026 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311) |
+| Renesas Electronics ✓ | Failure Analysis Engineering Intern 🆕 | Materials Engineering | Palm Bay, Florida, United States | Python, LabVIEW | Dec 09, 2026 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) |
 | Planet | Intern, Spacecraft Systems Engineering 🇺🇸 🆕 | Systems Engineering | San Francisco, CA | Python, C++, LLMs | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) |
+| Planet | Intern, Spacecraft Systems Engineer 🇺🇸 🆕 | Systems Engineering | San Francisco, CA | Python, C++, MATLAB, LLMs | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) |
 | Firefly Aerospace | Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸 🆕 | Manufacturing & Quality | Briggs, TX | CAD, CAM | Dec 07, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498) |
 | Firefly Aerospace | Internship - Manufacturing (Tooling Design) - Summer 2027 🇺🇸 🆕 | Manufacturing & Quality | Briggs, TX | Python, MATLAB, SolidWorks, Siemens NX | Dec 07, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497) |
 | Firefly Aerospace | Internship - Propulsion Manufacturing - Summer 2027 🇺🇸 🆕 | Thermal, Fluids & Propulsion | Briggs, TX | Python, MATLAB, CAD, GD&T | Dec 07, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500) |
-| Nexus Engineering Group | Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027) 🆕 | Controls & Mechatronics | Maumee, OH | AutoCAD | Dec 07, 2026 | [Apply](https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d) |
-| Nokia ✓ | Optics Mfg Industrial Engineering Intern 🇺🇸 🆕 | Manufacturing & Quality | United States | Six Sigma | Dec 07, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619) |
-| Bosch ✓ | Quality Engineering Co-op 2027 🆕 | Manufacturing & Quality | Pineville, NC, United States | No skills listed | Dec 07, 2026 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165785707) |
+| Nexus Engineering Group | Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027) | Controls & Mechatronics | Maumee, OH | AutoCAD | Dec 07, 2026 | [Apply](https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d) |
+| Nokia ✓ | Optics Mfg Industrial Engineering Intern 🇺🇸 | Manufacturing & Quality | United States | Six Sigma | Dec 07, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619) |
+| Bosch ✓ | Quality Engineering Co-op 2027 | Manufacturing & Quality | Pineville, NC, United States | No skills listed | Dec 07, 2026 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165785707) |
+| Carpenter Technology | Mechanical Engineering Intern 🇺🇸 🆕 | Mechanical Design | Reading, PA | SolidWorks, AutoCAD, CAD, FEA | Dec 04, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062) |
 | HeartFlow | System Test Intern (Summer 2027) | Test & Validation | San Francisco, California | Python, Java, TypeScript, JavaScript | Dec 04, 2026 | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279613004) |
 | AbbVie ✓ | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | Manufacturing & Quality | North Chicago, IL, United States | Python, HTML/CSS | Dec 04, 2026 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017253486) |
+| Stanley Black & Decker ✓ | Engineering Intern, CAE and Materials – Summer 2027 🛂 🆕 | Structures & FEA | Towson, MD, United States | No skills listed | Dec 03, 2026 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586) |
 | Starfish Space | Guidance, Navigation and Control (GNC) Engineering Intern | Controls & Mechatronics | Tukwila, Washington | Python, C++, Computer Vision | Dec 03, 2026 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe) |
 | Starfish Space | Mechanical Engineering Intern | Mechanical Design | Tukwila, Washington | CAD | Dec 03, 2026 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d) |
 | AECOM ✓ | Mechanical Engineering Intern | Mechanical Design | Hunt Valley, MD, United States | CAD | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164877759) |
 | AbbVie ✓ | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | Manufacturing & Quality | North Chicago, IL, United States | HTML/CSS | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017196926) |
 | AbbVie ✓ | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | Manufacturing & Quality | North Chicago, IL, United States | HTML/CSS | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174936) |
+| Meijer ✓ | Labor Industrial Engineering Intern- Summer 2027 🆕 | Manufacturing & Quality | Grand Rapids, MI | No skills listed | Dec 01, 2026 | [Apply](https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Labor-Industrial-Engineering-Intern--Summer-2027_R000722458-1) |
 | Re:Build Manufacturing | Mechanical Engineering Co-op (Summer-Fall 2027) 🇺🇸 | Mechanical Design | Rochester, NY | MATLAB, Simulink, SolidWorks, CAD | Dec 01, 2026 | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005) |
 | NBCUniversal ✓ | Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship – Summer 2027 | Mechanical Design | Universal City +2 more | SolidWorks, AutoCAD, CAD, AWS | Nov 25, 2026 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264) |
+| Carpenter Technology | Metallurgy Intern 🇺🇸 | Materials Engineering | Reading, PA | No skills listed | Nov 23, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046) |
 | AECOM ✓ | Highway Design Engineering Intern 🛂 | Mechanical Design | Mechanicsburg, PA, United States | CAD | Nov 23, 2026 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000163324070) |
 | OATEY | Reliability Engineering Intern | Test & Validation | Omaha, NE (Manufacturing) | No skills listed | Nov 23, 2026 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315) |
 | Thornton Tomasetti ✓ | Structural Engineer Intern | Structures & FEA | Fort Lauderdale, FL, USA | AutoCAD | Nov 20, 2026 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623) |
@@ -115,6 +123,9 @@ If it helps you, a star means a lot and tells me to keep going.
 | LLNL | Materials Engineering Division (MED): Undergraduate Intern - Summer 2027 🇺🇸 | Materials Engineering | Livermore, CA, United States | No skills listed | Nov 20, 2026 | [Apply](https://jobs.smartrecruiters.com/llnl/3743990016985026) |
 | Scout Space 🆁 | GNC and Astrodynamics Engineering Intern (Summer 2027) 🇺🇸 | Controls & Mechatronics | Reston, VA - Remote | Python, C++ | Nov 19, 2026 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489233008) |
 | Pivotal Software ✓ | Internship, GNC Engineering (Summer 2027) 🇺🇸 | Controls & Mechatronics | Palo Alto, CA | Python, MATLAB, Simulink, Git | Nov 19, 2026 | [Apply](https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d) |
+| First Quality | Controls Engineer Intern 🆕 | Controls & Mechatronics | US PA Lock Haven | No skills listed | Nov 18, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278) |
+| First Quality | Reliability Engineer Intern 🆕 | Test & Validation | US PA Lock Haven | No skills listed | Nov 18, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lock-Haven/Reliability-Engineer-Intern_R12343) |
+| L.L.Bean | Manufacturing Engineering Intern (Summer 2027) 🆕 | Manufacturing & Quality | Brunswick, ME | CAD, Lean Manufacturing | Nov 18, 2026 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Brunswick-ME/Manufacturing-Engineering-Intern--Summer-2027-_JR11309) |
 | DLR Group | Structural Engineering Intern / Summer 2027 🛂 | Structures & FEA | Chicago, Illinois, United States | No skills listed | Nov 18, 2026 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008) |
 | DLR Group | Mechanical Engineering Intern / Summer 2027 🛂 | Mechanical Design | Chicago, Illinois, United States | No skills listed | Nov 18, 2026 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5486642008) |
 | Mission Critical Group | 2027 Summer Internship - Mechanical Engineering | Mechanical Design | Brookston, Indiana, United States | AutoCAD | Nov 18, 2026 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016934722) |
@@ -171,7 +182,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Metalenz | Optical Metrology Intern Summer 2027 | Manufacturing & Quality | Boston, MA | Python, MATLAB, CAD | Nov 05, 2026 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) |
 | Draper | Electro-Mechanical Instrument Intern (Summer 2027) 🛂 | Mechanical Design | Cambridge, MA | MATLAB, SolidWorks, CAD, ANSYS | Nov 04, 2026 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093) |
 | MetOx International | Mechanical Engineering Co-Op/Intern (Summer & Fall 2027) | Mechanical Design | Houston, TX | SolidWorks, FEA, CFD | Nov 04, 2026 | [Apply](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5471476008) |
-| Carpenter Technology | Reliability Engineering Intern 🇺🇸 | Test & Validation | Reading, PA | AutoCAD | Nov 04, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976) |
 | Stanley Black & Decker ✓ | Industrial Design Engineering Intern - Summer 2027 🛂 | Mechanical Design | Towson, MD, United States | SolidWorks, CATIA | Nov 04, 2026 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666) |
 | Zurn Elkay Water Solutions | Mechanical & HVAC Refrigeration Intern (Summer 2027) | Thermal, Fluids & Propulsion | Downers Grove, IL | No skills listed | Nov 03, 2026 | [Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/CY27-Intern---Mechanical---HVAC-Refrigeration-Engineer_REQ-020096) |
 | Bristol Myers Squibb ✓ | Manufacturing Science and Technology Process Engineering Co-Op | Manufacturing & Quality | Summit West - NJ - US | Python, MATLAB | Nov 03, 2026 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Summit-West---NJ---US/Manufacturing-Science-and-Technology-Process-Engineering-Co-Op_R1608131) |
@@ -199,7 +209,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Arc | Manufacturing Engineering Intern | Manufacturing & Quality | Torrance, CA | Siemens NX, CAD, Teamcenter, Lean Manufacturing | Oct 28, 2026 | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5466630008) |
 | Moog | Intern, Mechanical Engineering | Mechanical Design | Buffalo, NY | No skills listed | Oct 28, 2026 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Mechanical-Engineering_R-26-20902) |
 | Stanley Black & Decker ✓ | Industrial Design Engineering Intern, 3D Surfacing - Summer 2027 | Mechanical Design | Towson, MD, United States | CATIA, CAD, PLM | Oct 28, 2026 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern--3D-Surfacing---Summer-2027_REQ-1000052665) |
-| Carpenter Technology | Metallurgy Intern 🇺🇸 | Materials Engineering | Tanner, AL | No skills listed | Oct 28, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Metallurgy-Intern_26967) |
 | RTX | Manufacturing Execution System (MES) Co-Op (Spring/Summer 2027) 🇺🇸 | Manufacturing & Quality | US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd… | PLM | Oct 28, 2026 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Manufacturing-Execution-System--MES--Co-Op--Spring-Summer-2027-_01885556) |
 | Castelion | Mechanical Engineering Intern (Summer 2027) 🇺🇸 | Mechanical Design | Allen, TX | No skills listed | Oct 27, 2026 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4468205009) |
 | ABB ✓ | Automation Engineer Intern - Summer 2027 🛂 | Controls & Mechatronics | New Berlin +2 more | No skills listed | Oct 27, 2026 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Automation-Engineer-Intern---Summer-2027_JR00049932) |
@@ -232,7 +241,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | DoorDash ✓ | Mechanical Engineering, Intern - Labs (Summer 2027) | Mechanical Design | Oakland, CA | SolidWorks, Siemens NX, CATIA, CAD | Oct 22, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | RESPEC | Student Engineering Intern (Structural) | Structures & FEA | Anchorage, AK, United States | AutoCAD | Oct 22, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000157189739) |
 | GlobalFoundries ✓ | Industrial Engineering Intern (Summer 2027) | Manufacturing & Quality | USA - Vermont - Essex Junction | Python, SQL | Oct 21, 2026 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Industrial-Engineering-Intern--Summer-2027-_JR-2604569) |
-| Stanley Black & Decker ✓ | Packaging Engineering Intern - Summer 2027 | Mechanical Design | Towson, MD, United States | CAD | Oct 21, 2026 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823) |
 | Amazon ✓ | Industrial Design Engineer Intern , Summer 2027 | Mechanical Design | Bellevue, Washington, USA | SolidWorks, AutoCAD, CAD | Oct 20, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027) |
 | Amcor | Tooling Design Engineering Intern (Summer 2027) | Manufacturing & Quality | RPSNA Erie (ERPA) PA | CAD, GD&T, CNC | Oct 20, 2026 | [Apply](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Erie-ERPA-PA/Tooling-Design-Engineering-Intern--Summer-2027-_REQ_97446) |
 | CACI | Electrical Test Engineering Intern - Summer 2027 🇺🇸 | Test & Validation | Danbury, CT, US | Python | Oct 20, 2026 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Electrical-Test-Engineering-Intern---Summer-2027_333809) |
@@ -272,7 +280,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Rugged Robotics | Mechanical Engineering Intern/Co-op (Spring or Summer 2027) | Mechanical Design | Houston, TX | SolidWorks, GD&T, CNC | Oct 08, 2026 | [Apply](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005) |
 | Arc | Mechanical Engineering Intern - Recreational | Mechanical Design | Torrance, CA | SolidWorks, Siemens NX, CATIA, CAD | Oct 07, 2026 | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5445312008) |
 | Johnson & Johnson | GTO Manufacturing Engineering Co-op, Summer 2027 | Manufacturing & Quality | Cornelia +2 more | CAD, Tableau | Oct 07, 2026 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371) |
-| Carpenter Technology | Maintenance Intern - Mechanical | Mechanical Design | Reading, PA | Lean Manufacturing | Oct 06, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Mechanical_26885) |
 | Arc | Electrical Engineering Intern - Powertrain | Mechanical Design | Torrance, CA | Python, FEA | Oct 05, 2026 | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5443971008) |
 | Hitachi Energy ✓ | Mechanical Engineering Internship/Co-op | Mechanical Design | Liberty, South Carolina, United States | CAD | Oct 05, 2026 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Liberty-South-Carolina-United-States/Mechanical-Engineering-Internship-Co-op_R0144979) |
 | Hitachi Energy ✓ | Mechanical Engineering Internship/Co-op | Mechanical Design | Auburn Hills, Michigan, United States | CAD | Oct 05, 2026 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Auburn-Hills-Michigan-United-States/Mechanical-Engineering-Internship-Co-op_R0143857) |
@@ -309,6 +316,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | AtkinsRéalis | Roadway Design Engineering Intern - Summer 2027 | Mechanical Design | US.NC.Raleigh.1616 East Mill Brook Road | AutoCAD | Sep 21, 2026 | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/USNCRaleigh1616-East-Mill-Brook-Road/Roadway-Design-Engineering-Intern---Summer-2027_R-162556) |
 | Life Fitness ✓ | Mechanical Engineering Intern - Ramsey, MN | Mechanical Design | Ramsey, MN | SolidWorks, CAD, FEA, Tolerance Analysis | Sep 21, 2026 | [Apply](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Ramsey-MN/Mechanical-Engineering-Intern---Ramsey--MN_JR-025235) |
 | Philips | Co-op – Mechanical/Process Engineer – Reedsville, PA – 2027 | Mechanical Design | Reedsville, Pennsylvania, United States | SolidWorks, Creo, CAD | Sep 21, 2026 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op---Mechanical-Process-Engineer---Reedsville--PA---2026_592206) |
+| United Parcel Service (UPS) | 2027 Americas Region Industrial Engineering Summer Intern 🇺🇸 | Manufacturing & Quality | US - UPS CORPORATE OFFICES (GACOR) | No skills listed | Sep 18, 2026 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Summer-Intern_R26032989) |
 | Rocket Lab | Manufacturing Engineering Intern Summer 2027 🇺🇸 | Manufacturing & Quality | Wallops Island, VA | Python, SQL, CAD, CAM | Sep 17, 2026 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
 | Lowe's | Store Operations Industrial Engineering – Undergrad Internship – Summer 2027 | Manufacturing & Quality | Mooresville, NC (SSC) 1999 | No skills listed | Sep 17, 2026 | [Apply](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Operations-Industrial-Engineering---Undergrad-Internship---Summer-2027_JR-02651868-1) |
 | nVent | Electrical/Controls Engineering Co-Op (June - December 2027) | Controls & Mechatronics | Anoka, MN, US | No skills listed | Sep 17, 2026 | [Apply](https://nvent.wd5.myworkdayjobs.com/nVent/job/Anoka-MN-US/Electrical-Controls-Engineering-Co-Op_R23626) |
@@ -335,6 +343,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Xcimer Energy | Summer 2027 Internship - Mechanical Engineering 🇺🇸 | Mechanical Design | Denver, CO | CAD, FEA | Sep 11, 2026 | [Apply](https://jobs.lever.co/xcimer/c672a37e-007d-45ee-a4f9-b5d4dd25a2e3) |
 | Philips | Co-op-Industrial Engineering-Reedsville, PA-(January to June 2027) | Manufacturing & Quality | Reedsville, Pennsylvania, United States | Six Sigma, Lean Manufacturing | Sep 11, 2026 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Industrial-Engineering-Reedsville--PA--January-to-June-2027-_591145) |
 | Bracco | Mechanical Engineering Co-op (R&D Sustaining) 🛂 | Mechanical Design | USA, Eden Prairie, Minnesota, 55344 | No skills listed | Sep 09, 2026 | [Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100317) |
+| HMH | Mechanical Engineering Intern | Mechanical Design | Houston, TX | No skills listed | Sep 09, 2026 | [Apply](https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/Mechanical-Engineering-Intern_JR102383) |
 | Saronic | Manufacturing Engineer Intern (Summer 2027) 🇺🇸 | Manufacturing & Quality | Franklin, LA | Lean Manufacturing | Sep 09, 2026 | [Apply](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97) |
 | Saronic | Mechanical Engineer Intern (Summer 2027) 🇺🇸 | Mechanical Design | Austin, TX | SolidWorks, AutoCAD, CAD, CFD | Sep 09, 2026 | [Apply](https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088) |
 | Graco | Automation Engineering Co-Op (January - August 2027) 🛂 | Controls & Mechatronics | Rogers +2 more | AutoCAD, CAD, React | Sep 09, 2026 | [Apply](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Automation-Engineering-Co-Op--January---August-2027-_R0023586) |
@@ -356,7 +365,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | FOTH | Mechanical Packaging Systems Engineering Co-op (Summer/Fall 2027) | Mechanical Design | Green Bay, Wisconsin | AutoCAD | Sep 02, 2026 | [Apply](https://jobs.lever.co/foth/78374fff-0ecd-4505-9f9d-bbfb0686c51e) |
 | FOTH | Mechanical Process Engineering Intern (Summer 2027) | Mechanical Design | Green Bay, Wisconsin | No skills listed | Sep 02, 2026 | [Apply](https://jobs.lever.co/foth/9b9e654e-cca7-463f-b0c0-fab83c0acd81) |
 | FOTH | Mechanical Packaging Systems Engineering Intern (Summer 2027) | Mechanical Design | Green Bay, Wisconsin | AutoCAD | Sep 02, 2026 | [Apply](https://jobs.lever.co/foth/c074a997-c723-4c6f-b531-686ef1461c25) |
-| United Parcel Service (UPS) | 2027 Industrial Engineering Summer Intern - Bayonne NJ 🇺🇸 | Manufacturing & Quality | US - BAYONNE CENTER (NJBAY) | No skills listed | Sep 02, 2026 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/Search/job/US---BAYONNE-CENTER-NJBAY/XMLNAME-2027-Industrial-Engineering-Summer-Intern---Bayonne-NJ_R26030793) |
 | Mondelez International | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Manufacturing & Quality | Naperville, Illinois, United States | Six Sigma | Sep 01, 2026 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632) |
 | Philips | Co-op-Manufacturing Engineering - Reedsville, PA-January-June 2027 | Manufacturing & Quality | Reedsville, Pennsylvania, United States | No skills listed | Sep 01, 2026 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Manufacturing-Engineering-Co-Op-January-June-2027_587807) |
 | Vermeer | Advanced Manufacturing Intern - Summer 2027 | Manufacturing & Quality | Pella, Iowa, USA - The Center | No skills listed | Aug 31, 2026 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Advanced-Manufacturing-Intern---Summer-2027_REQ-22140) |
@@ -402,24 +410,25 @@ If it helps you, a star means a lot and tells me to keep going.
 | Mill | Product Design Engineering Intern, Fall/Winter 2026 🛂 | Mechanical Design | San Bruno, California | Siemens NX, CAD, FEA, DFM/DFA | Mar 17, 2026 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4674154005) |
 | Amazon ✓ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Materials Engineering | Westboro, Massachusetts, USA | CAD | Dec 17, 2025 | [Apply](https://www.amazon.jobs/en/jobs/3145033/robotics-hardware-development-engineer-intern-co-op-2026-robotics-mechanical-electrical-hardware-test-reliability-failure-analysis-operations-and-more) |
 
-## Recently posted — cycle not stated  (159 roles)
+## Recently posted — cycle not stated  (160 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent mechanical & aerospace internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Castelion | Development Test Engineering Intern 🇺🇸 🆕 | Test & Validation | Torrance, CA | Python, C++, MATLAB, Simulink | Dec 09, 2026 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009) |
+| PHINIA | Quality Engineering Intern 🆕 | Manufacturing & Quality | Troy - Michigan - USA | No skills listed | Dec 09, 2026 | [Apply](https://phinia.wd5.myworkdayjobs.com/PHINIA_Careers/job/Troy---Michigan---USA/Quality-Engineering-Intern_R2026-0906) |
+| Tranetechnologies | Mechanical Design Intern 🆕 | Mechanical Design | La Crosse, Wisconsin | SolidWorks, Creo, AutoCAD, CAD | Dec 09, 2026 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126) |
 | Bosch ✓ | Mechanical Design Engineering Intern 🆕 | Mechanical Design | Fort Lauderdale, FL, United States | Siemens NX, CAD, FEA | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166047202) |
-| JBT Marel | Mechanical Engineering Intern 🆕 | Mechanical Design | US - Sandusky, OH | SolidWorks, CAD, Lean Manufacturing | Dec 08, 2026 | [Apply](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1) |
 | JBT Marel | Manufacturing Engineering Intern 🆕 | Manufacturing & Quality | US - Sandusky, OH | SolidWorks, CAD, Lean Manufacturing | Dec 08, 2026 | [Apply](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1) |
+| JBT Marel | Mechanical Engineering Intern 🆕 | Mechanical Design | US - Sandusky, OH | SolidWorks, CAD, Lean Manufacturing | Dec 08, 2026 | [Apply](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1) |
 | Legrand | Mechanical Engineering Intern 🆕 | Mechanical Design | Mascoutah, IL, United States | SolidWorks | Dec 08, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2164) |
 | Intuitive Surgical ✓ | Manufacturing Engineering Intern 🆕 | Manufacturing & Quality | Blacksburg, VA, United States | CAD, DFM/DFA | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000166016920) |
 | Intuitive Surgical ✓ | Mechanical Engineering Intern – Intuitive Foundation 🆕 | Mechanical Design | Sunnyvale, CA, United States | SolidWorks | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000166040699) |
 | Austin Sensing Company | Mechanical Engineering Intern 🆕 | Mechanical Design | Austin, TX | SolidWorks, CAD | Dec 07, 2026 | [Apply](https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2) |
-| Legrand | Maintenance/Tooling Intern 🆕 | Manufacturing & Quality | Concord, NC, United States | Lean Manufacturing | Dec 07, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152) |
-| Veolia | Quality Engineering Intern 🛂 🆕 | Manufacturing & Quality | Boulder, CO, United States | No skills listed | Dec 07, 2026 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269) |
-| Carpenter Technology | Mechanical Engineering Intern 🆕 | Mechanical Design | Reading, PA | No skills listed | Dec 04, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062) |
+| Legrand | Maintenance/Tooling Intern | Manufacturing & Quality | Concord, NC, United States | Lean Manufacturing | Dec 07, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152) |
+| Veolia | Quality Engineering Intern 🛂 | Manufacturing & Quality | Boulder, CO, United States | No skills listed | Dec 07, 2026 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269) |
 | Marmon Holdings | Mechanical Engineering Intern 🆕 | Mechanical Design | Amherst, NH | SolidWorks, ANSYS | Dec 04, 2026 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1) |
-| Marmon Holdings | Design Engineering Intern 🆕 | Mechanical Design | Mt. Pleasant, TX | No skills listed | Dec 04, 2026 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1) |
 | Hewlett Packard (HP) | Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling | Thermal, Fluids & Propulsion | Corvallis +2 more | Python, C++, ANSYS, Abaqus | Dec 04, 2026 | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1) |
 | TerraPower | Reactor Computational Fluid Dynamics Intern | Thermal, Fluids & Propulsion | Bellevue, WA | CFD | Dec 04, 2026 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009) |
 | Dairyland Power Cooperative | Intern, Reliability Engineering (On-Site - La Crosse, WI) | Test & Validation | La Crosse, Wisconsin | No skills listed | Dec 03, 2026 | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127) |
@@ -430,24 +439,27 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Tactile Medical | Industrial Engineer Intern | Manufacturing & Quality | New Brighton, Minnesota | CAD | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) |
 | Intuitive Surgical ✓ | Manufacturing & Label Engineering Intern | Manufacturing & Quality | Sunnyvale, CA, United States | Six Sigma | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164669499) |
 | Verdantas | Mechanical Design Engineer Intern | Mechanical Design | New York, NY (En-Power) | AutoCAD | Dec 01, 2026 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374) |
-| Trimble ✓ | Mechanical Engineering Intern | Mechanical Design | US - OH, Dayton | No skills listed | Nov 30, 2026 | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158) |
+| Trimble ✓ | Mechanical Engineering Intern | Mechanical Design | US - OH, Dayton | Python, MATLAB, SolidWorks, Siemens NX | Nov 30, 2026 | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158) |
 | Legrand | Quality Engineering Intern | Manufacturing & Quality | Canonsburg, PA, United States | No skills listed | Nov 30, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2030) |
 | Veolia | Mechanical Engineer Intern 🛂 | Mechanical Design | Beaumont, TX, United States | No skills listed | Nov 30, 2026 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730) |
 | Tranetechnologies | Manufacturing Engineering Intern | Manufacturing & Quality | Grand Rapids, Michigan | SolidWorks, Creo, AutoCAD, CAD | Nov 25, 2026 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529) |
 | Standard Aero | Quality Engineer Intern | Manufacturing & Quality | Cincinnati, OH, United States | No skills listed | Nov 25, 2026 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10806) |
 | Neuralink | Electrical Test Engineer Intern | Test & Validation | South San Francisco +2 more | Python, C++, Rust | Nov 24, 2026 | [Apply](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) |
 | Veolia | Mechanical Engineer Intern 🛂 | Mechanical Design | West Orange, TX, United States | No skills listed | Nov 24, 2026 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163378029) |
-| Carpenter Technology | Metallurgy Intern | Materials Engineering | Reading, PA | No skills listed | Nov 23, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046) |
-| Carpenter Technology | Reliability Engineering Intern | Test & Validation | Tanner, AL | No skills listed | Nov 23, 2026 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045) |
+| First Quality | Controls Engineering Intern 🆕 | Controls & Mechatronics | US PA Lewistown | No skills listed | Nov 23, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442) |
+| FormFactor ✓ | Intern, Process & Materials Engineering 🆕 | Materials Engineering | Livermore, CA | No skills listed | Nov 23, 2026 | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Process---Materials-Engineering_JR101455) |
+| FormFactor ✓ | Intern, Process & Materials Engineering 🆕 | Materials Engineering | Livermore, CA | No skills listed | Nov 23, 2026 | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Process---Materials-Engineering_JR101464) |
 | ZOLL Medical Corporation | Supplier Quality Engineering Co-Op | Manufacturing & Quality | Pawtucket, RI | No skills listed | Nov 23, 2026 | [Apply](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pawtucket-RI/Supplier-Quality-Engineering-Co-Op_R20944) |
 | Exowatt | Mechanical Engineering Spring Intern (Austin, TX) | Mechanical Design | Austin, TX | Python, MATLAB, SolidWorks, Creo | Nov 23, 2026 | [Apply](https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac) |
 | Exowatt | Mechanical Engineering Spring Intern (Miami, FL) | Mechanical Design | Miami, FL | Python, MATLAB, SolidWorks, Creo | Nov 23, 2026 | [Apply](https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844) |
 | Duracell | PS Manufacturing - Intern | Manufacturing & Quality | Fairburn, GA, United States | CAD, Six Sigma | Nov 23, 2026 | [Apply](https://fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_26/job/1456) |
 | Senior plc | Manufacturing Engineering Intern 🇺🇸 | Manufacturing & Quality | Burbank, California, United States | No skills listed | Nov 23, 2026 | [Apply](https://jobs.smartrecruiters.com/SeniorPlc1/3743990017044886) |
+| FormFactor ✓ | Intern, Mechanical Engineering 🆕 | Mechanical Design | Livermore, CA | SolidWorks, AutoCAD, CAD, GD&T | Nov 20, 2026 | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Mechanical-Engineering_JR101451) |
 | Samsung | Intern, Serdes Analog Design Engineer | Mechanical Design | San Jose, California, United States | Python, MATLAB, Verilog | Nov 19, 2026 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) |
 | Mom's Meals | Production Intern (Mechanical Engineering) | Mechanical Design | Oklahoma City, OK | Six Sigma | Nov 18, 2026 | [Apply](https://jobs.lever.co/momsmeals/ff278459-9abf-43af-9898-2d16cfb0ac74) |
 | REGENT | Manufacturing Engineering Intern | Manufacturing & Quality | North Kingstown, Rhode Island, USA | No skills listed | Nov 18, 2026 | [Apply](https://jobs.ashbyhq.com/REGENT/6e880bc1-e111-47ce-962e-8253767a58e7) |
 | Dematic ✓ | Controls Engineering Intern/Co-op | Controls & Mechatronics | Grand Rapids, MI, United States | No skills listed | Nov 18, 2026 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Controls-Engineering-Intern-Co-op_JR-0095911) |
+| First Quality | Quality Engineering Intern 🆕 | Manufacturing & Quality | US PA Lewistown | No skills listed | Nov 17, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377) |
 | Thornton Tomasetti ✓ | Structural Engineer Intern | Structures & FEA | Los Angeles, CA, USA | No skills listed | Nov 17, 2026 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489) |
 | Vishay Intertechnology | Quality Engineering Intern | Manufacturing & Quality | Yankton, SD | No skills listed | Nov 17, 2026 | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/Quality-Engineering-Intern_JR-21905) |
 | Castelion | Intern, PCBA Manufacturing 🇺🇸 | Manufacturing & Quality | Torrance, CA | SolidWorks, Siemens NX, CAD, Teamcenter | Nov 17, 2026 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4509752009) |
@@ -509,7 +521,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | First Quality | Quality Engineering Intern | Manufacturing & Quality | US PA McElhattan | No skills listed | Oct 28, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-McElhattan/Quality-Engineering-Intern_R12308) |
 | Booz Allen ✓ | Test Engineer Intern 🇺🇸 | Test & Validation | Lexington Park, MD | Python, Java, C++ | Oct 27, 2026 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Lexington-Park-MD/Test-Engineer-Intern_R0252409) |
 | Austal USA | Mechanical Engineering Intern | Mechanical Design | Mobile, AL | CAD | Oct 27, 2026 | [Apply](https://austalusa.wd1.myworkdayjobs.com/austal/job/Mobile-AL/Mechanical-Engineering-Intern_R0012155-1) |
-| Austal USA | Structural Engineering Intern | Structures & FEA | Mobile, AL | CAD | Oct 27, 2026 | [Apply](https://austalusa.wd1.myworkdayjobs.com/austal/job/Mobile-AL/Structural-Engineering-Intern_R0012156) |
 | Avav | Manufacturing Engineering Intern 🇺🇸 | Manufacturing & Quality | Petaluma, CA | SolidWorks, CAD, DFM/DFA, FMEA | Oct 27, 2026 | [Apply](https://avav.wd1.myworkdayjobs.com/avav/job/Petaluma-CA/Manufacturing-Engineering-Intern_8792) |
 | Campbellsoup | Packaging Engineer Co-Op | Mechanical Design | USA - NJ - Camden | No skills listed | Oct 27, 2026 | [Apply](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68753) |
 | Xcel Energy | Substation Design Engineering Intern (Fall/Winter) | Mechanical Design | Amarillo, TX, 79101 | No skills listed | Oct 27, 2026 | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Amarillo-TX-79101/Substation-Design-Engineering-Intern--Fall-Winter-_JR117357-1) |
@@ -518,8 +529,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Lila Sciences | Co-Op, Agentic Simulations for Materials Science | Materials Engineering | Cambridge, MA USA; San Francisco, CA USA | Python, LLMs | Oct 26, 2026 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4465059009) |
 | Lila Sciences | Co-op, Mechatronics Engineer | Controls & Mechatronics | Cambridge, MA USA | SolidWorks, CAD | Oct 26, 2026 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) |
 | Lila Sciences | Co-Op, Materials Science, Heterogeneous Catalysis | Materials Engineering | Cambridge, MA USA | Python, MATLAB | Oct 26, 2026 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4465077009) |
-| First Quality | Controls Engineering Intern | Controls & Mechatronics | US PA McElhattan | No skills listed | Oct 26, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-McElhattan/Controls-Engineering-Intern_R12306) |
-| First Quality | Controls Engineering Intern | Controls & Mechatronics | US PA McElhattan | No skills listed | Oct 26, 2026 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-McElhattan/Controls-Engineering-Intern_R12307) |
 | Dematic ✓ | Controls Engineer - Co-Op | Controls & Mechatronics | Grand Rapids, MI, United States | AutoCAD, CAD | Oct 26, 2026 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161) |
 | GE Healthcare ✓ | V&V Intern | Test & Validation | Haifa HEALTHCARE HA IL 2 | No skills listed | Oct 25, 2026 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/V-V-Intern_R4048432-2) |
 | KLA ✓ | Product Development Engineering Intern | Mechanical Design | Milpitas, CA | Python, MATLAB, HTML/CSS | Oct 23, 2026 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2642328-1) |
@@ -598,7 +607,7 @@ Stop refreshing career pages. 🎯 = the employer's **own posted date**, read fr
 | 🎯 MKS Instruments | Aug 11 | dropped Aug 11 · closed | 🗓️ dropped |
 | 🎯 American Express | Aug 13 | dropped Aug 13 · closed | 🗓️ dropped |
 
-_222 companies on the [full radar](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/#radar). **215** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
+_224 companies on the [full radar](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/#radar). **217** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
 <summary><strong>Recently closed</strong> — 40 roles that left the list in the last 14 days</summary>
@@ -607,6 +616,7 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| Muon Space | GNC Hardware Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-10 | gone from feed |
 | Scout Space | Mechanical Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-09 | gone from feed |
 | WSP | Mechanical Engineering Intern- Summer 2027 | Summer 2027 | 2026-12-09 | gone from feed |
 | Omnis | GNC Engineering Intern, ADCS and Orbit (Spring and Summer 2027) | Summer 2027 | 2026-12-09 | gone from feed |
@@ -646,7 +656,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | FOTH | Structural Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-02 | gone from feed |
 | Ralliant | Electrical Design Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-02 | gone from feed |
 | Loft Orbital | Summer 2027 Internship – Thermal & Manufacturing Engineering | Summer 2027 | 2026-11-27 | gone from feed |
-| Loft Orbital | Summer 2027 Internship – Mechanical Engineering | Summer 2027 | 2026-11-27 | gone from feed |
 
 </details>
 
@@ -665,7 +674,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,464 of 5,391 registered boards returned successfully across 12 ATS platforms (97% of boards attempted, 64% of the full registry) · completed in 152.2s · 34 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,603 of 5,399 registered boards returned successfully across 12 ATS platforms (73% of boards attempted, 66% of the full registry) · completed in 576.8s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
