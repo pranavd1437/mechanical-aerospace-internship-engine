@@ -5,8 +5,96 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-10T03:28:08Z</updated>
+  <updated>2026-12-10T23:07:25Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
+    <title>AECOM: Structural Dam Safety Engineer Intern 🇺🇸</title>
+    <link href="https://jobs.smartrecruiters.com/AECOM2/744000166486219"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · Germantown, MD, United States · AutoCAD · sponsorship: citizens-only · H-1B track record: ~246 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ebcs.fa.em2.oraclecloud.com:46598</id>
+    <title>Arcadis: Structural BIM Design Intern</title>
+    <link href="https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46598"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · White Plains, NY, United States · $22.47–$40.44/hr · AutoCAD · H-1B track record: ~100 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
+    <title>Contoro: Robotics Engineer Intern, Mechanical</title>
+    <link href="https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · Austin, TX · Python, C++, SolidWorks, CAD, ANSYS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:diamondfoundry:05e79467-c1fc-4235-b8b6-26b6a45ca8be</id>
+    <title>Diamond Foundry: Optical Spectroscopy &amp; Metrology Intern</title>
+    <link href="https://jobs.lever.co/diamondfoundry/05e79467-c1fc-4235-b8b6-26b6a45ca8be"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Bay Area, California · 35–45 USD/hr · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lexingtonmedical:5507864008</id>
+    <title>Lexington Medical: Manufacturing Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Bedford, MA · SolidWorks, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lexingtonmedical:5508320008</id>
+    <title>Lexington Medical: Mechanical Engineering Co-Op</title>
+    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5508320008"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Bedford, MA · CAD, GD&amp;T</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684</id>
+    <title>Menasha Corporation: Industrial Engineering Intern</title>
+    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Neenah, Wisconsin · SolidWorks, AutoCAD, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:rebuildmanufacturing:4761697005</id>
+    <title>Re:Build Manufacturing: Wire Harness Design Engineer Co-Op (Spring-Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4761697005"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Rochester, NY · SolidWorks, AutoCAD, CAD, DFM/DFA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:castelioncorporation:4545121009</id>
+    <title>Castelion: Development Test Engineering Intern 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Torrance, CA · Python, C++, MATLAB, Simulink, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ejta.fa.us6.oraclecloud.com:11452</id>
+    <title>Fortive: Verification and Validation Intern</title>
+    <link href="https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Test &amp; Validation · Everett, WA, United States · Python, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:RenesasElectronics:744000166304909</id>
+    <title>Renesas Electronics: Failure Analysis Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Materials Engineering · Palm Bay, Florida, United States · Python, LabVIEW · H-1B track record: ~68 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:cartech:/job/Latrobe-PA/Design-Engineer-Intern_27063</id>
     <title>Carpenter Technology: Design Engineer Intern 🇺🇸</title>
@@ -16,12 +104,20 @@
     <summary>Summer 2027 · Mechanical Design · Latrobe, PA · $22–$26/hr · CAD · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:castelioncorporation:4545121009</id>
-    <title>Castelion: Development Test Engineering Intern 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009"/>
+    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442</id>
+    <title>First Quality: Controls Engineering Intern</title>
+    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442"/>
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Torrance, CA · Python, C++, MATLAB, Simulink, CAD · sponsorship: citizens-only</summary>
+    <summary>Not stated · Controls &amp; Mechatronics · US PA Lewistown</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377</id>
+    <title>First Quality: Quality Engineering Intern</title>
+    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US PA Lewistown</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278</id>
@@ -38,22 +134,6 @@
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Test &amp; Validation · US PA Lock Haven</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377</id>
-    <title>First Quality: Quality Engineering Intern</title>
-    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · US PA Lewistown</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442</id>
-    <title>First Quality: Controls Engineering Intern</title>
-    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · US PA Lewistown</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:formfactor:/job/Livermore-CA/Intern--Mechanical-Engineering_JR101451</id>
@@ -78,14 +158,6 @@
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Materials Engineering · Livermore, CA · $33.86/hr · H-1B track record: ~38 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ejta.fa.us6.oraclecloud.com:11452</id>
-    <title>Fortive: Verification and Validation Intern</title>
-    <link href="https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Everett, WA, United States · Python, Linux</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:jll:/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311</id>
@@ -120,14 +192,6 @@
     <summary>Not stated · Manufacturing &amp; Quality · Troy - Michigan - USA</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:RenesasElectronics:744000166304909</id>
-    <title>Renesas Electronics: Failure Analysis Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Palm Bay, Florida, United States · Python, LabVIEW · H-1B track record: ~68 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:sbdinc:/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586</id>
     <title>Stanley Black &amp; Decker: Engineering Intern, CAE and Materials – Summer 2027 🛂</title>
     <link href="https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586"/>
@@ -158,14 +222,6 @@
     <updated>2026-12-09T11:42:24Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Systems Engineering · San Francisco, CA · Python, C++, LLMs · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458771</id>
-    <title>Planet: Intern, Spacecraft Systems Engineer 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458771"/>
-    <updated>2026-12-09T11:42:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Systems Engineering · San Francisco, CA · Python, C++, MATLAB, LLMs · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166047202</id>
@@ -750,61 +806,5 @@
     <updated>2026-11-19T20:52:54Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Controls &amp; Mechatronics · Reston, VA - Remote · $30/hr · Python, C++ · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:pivotal:2c5e6abf-3244-4e46-9c18-fab3fc1c050d</id>
-    <title>Pivotal Software: Internship, GNC Engineering (Summer 2027) 🇺🇸</title>
-    <link href="https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"/>
-    <updated>2026-11-19T20:52:54Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Controls &amp; Mechatronics · Palo Alto, CA · 30–35 USD/hr · Python, MATLAB, Simulink, Git · sponsorship: citizens-only · H-1B track record: ~24 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:regent:6e880bc1-e111-47ce-962e-8253767a58e7</id>
-    <title>REGENT: Manufacturing Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/REGENT/6e880bc1-e111-47ce-962e-8253767a58e7"/>
-    <updated>2026-11-19T07:43:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · North Kingstown, Rhode Island, USA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:dlrgroup:5486592008</id>
-    <title>DLR Group: Structural Engineering Intern | Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008"/>
-    <updated>2026-11-18T20:48:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Chicago, Illinois, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:dlrgroup:5486642008</id>
-    <title>DLR Group: Mechanical Engineering Intern | Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/dlrgroup/jobs/5486642008"/>
-    <updated>2026-11-18T20:48:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Chicago, Illinois, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:MissionCriticalGroup:3743990016934722</id>
-    <title>Mission Critical Group: 2027 Summer Internship - Mechanical Engineering</title>
-    <link href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016934722"/>
-    <updated>2026-11-18T20:48:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Brookston, Indiana, United States · AutoCAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:rehlko:/job/SheboyganWI/Manufacturing-Engineering-Co-Op-2027_R05223</id>
-    <title>Rehiko: Manufacturing Engineering Co-Op 2027</title>
-    <link href="https://rehlko.wd12.myworkdayjobs.com/Reh/job/SheboyganWI/Manufacturing-Engineering-Co-Op-2027_R05223"/>
-    <updated>2026-11-18T20:48:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Sheboygan,WI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:thekineticgroup:/job/Lonoke-AR/Manufacturing-Engineering-Internship---Remington_R0012982</id>
-    <title>The Kinetic Group: Manufacturing Engineering Internship - Remington</title>
-    <link href="https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Lonoke-AR/Manufacturing-Engineering-Internship---Remington_R0012982"/>
-    <updated>2026-11-18T20:48:51Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Lonoke, AR · SolidWorks, CAD, Six Sigma, Lean Manufacturing, HTML/CSS</summary>
   </entry>
 </feed>

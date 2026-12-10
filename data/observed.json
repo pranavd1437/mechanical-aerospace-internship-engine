@@ -1821,9 +1821,10 @@
      "first_posted": "2026-08-31",
      "role_ids": [
       "greenhouse:lexingtonmedical:5400185008",
-      "greenhouse:lexingtonmedical:5404584008"
+      "greenhouse:lexingtonmedical:5404584008",
+      "greenhouse:lexingtonmedical:5507864008"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -2735,9 +2736,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-01",
      "role_ids": [
-      "greenhouse:rebuildmanufacturing:4759158005"
+      "greenhouse:rebuildmanufacturing:4759158005",
+      "greenhouse:rebuildmanufacturing:4761697005"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3879,5 +3881,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T03:28:04Z"
+ "updated_at": "2026-12-10T23:07:22Z"
 }
