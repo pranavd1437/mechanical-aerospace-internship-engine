@@ -5,23 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-10T23:07:25Z</updated>
+  <updated>2026-12-11T15:23:31Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
-    <title>AECOM: Structural Dam Safety Engineer Intern 🇺🇸</title>
-    <link href="https://jobs.smartrecruiters.com/AECOM2/744000166486219"/>
-    <updated>2026-12-10T23:07:22Z</updated>
+    <id>urn:intern-engine:workday:tranetechnologies:/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442</id>
+    <title>Tranetechnologies: Quality Engineering Co-op Intern</title>
+    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442"/>
+    <updated>2026-12-11T15:23:29Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · Germantown, MD, United States · AutoCAD · sponsorship: citizens-only · H-1B track record: ~246 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ebcs.fa.em2.oraclecloud.com:46598</id>
-    <title>Arcadis: Structural BIM Design Intern</title>
-    <link href="https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46598"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · White Plains, NY, United States · $22.47–$40.44/hr · AutoCAD · H-1B track record: ~100 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Manufacturing &amp; Quality · Pueblo, Colorado · Six Sigma, Lean Manufacturing</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
@@ -30,14 +22,6 @@
     <updated>2026-12-10T23:07:22Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Controls &amp; Mechatronics · Austin, TX · Python, C++, SolidWorks, CAD, ANSYS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:diamondfoundry:05e79467-c1fc-4235-b8b6-26b6a45ca8be</id>
-    <title>Diamond Foundry: Optical Spectroscopy &amp; Metrology Intern</title>
-    <link href="https://jobs.lever.co/diamondfoundry/05e79467-c1fc-4235-b8b6-26b6a45ca8be"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Bay Area, California · 35–45 USD/hr · Python</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:lexingtonmedical:5507864008</id>
@@ -56,20 +40,44 @@
     <summary>Not stated · Mechanical Design · Bedford, MA · CAD, GD&amp;T</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684</id>
-    <title>Menasha Corporation: Industrial Engineering Intern</title>
-    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Neenah, Wisconsin · SolidWorks, AutoCAD, CAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:rebuildmanufacturing:4761697005</id>
     <title>Re:Build Manufacturing: Wire Harness Design Engineer Co-Op (Spring-Summer 2027)</title>
     <link href="https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4761697005"/>
     <updated>2026-12-10T23:07:22Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Rochester, NY · SolidWorks, AutoCAD, CAD, DFM/DFA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:diamondfoundry:05e79467-c1fc-4235-b8b6-26b6a45ca8be</id>
+    <title>Diamond Foundry: Metrology Intern</title>
+    <link href="https://jobs.lever.co/diamondfoundry/05e79467-c1fc-4235-b8b6-26b6a45ca8be"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Bay Area, California · 35–45 USD/hr · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ebcs.fa.em2.oraclecloud.com:46598</id>
+    <title>Arcadis: Structural BIM Design Intern</title>
+    <link href="https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46598"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · White Plains, NY, United States · $22.47–$40.44/hr · AutoCAD · H-1B track record: ~100 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
+    <title>AECOM: Structural Dam Safety Engineer Intern 🇺🇸</title>
+    <link href="https://jobs.smartrecruiters.com/AECOM2/744000166486219"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · Germantown, MD, United States · AutoCAD · sponsorship: citizens-only · H-1B track record: ~246 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684</id>
+    <title>Menasha Corporation: Industrial Engineering Intern</title>
+    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Neenah, Wisconsin · SolidWorks, AutoCAD, CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:castelioncorporation:4545121009</id>
@@ -350,22 +358,6 @@
     <updated>2026-12-08T02:18:52Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Controls &amp; Mechatronics · Maumee, OH · AutoCAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619</id>
-    <title>Nokia: Optics Mfg Industrial Engineering Intern 🇺🇸</title>
-    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619"/>
-    <updated>2026-12-08T02:18:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · United States · Six Sigma · sponsorship: citizens-only · H-1B track record: ~321 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2152</id>
-    <title>Legrand: Maintenance/Tooling Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2152"/>
-    <updated>2026-12-08T02:18:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Concord, NC, United States · Lean Manufacturing</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165785707</id>
@@ -806,5 +798,13 @@
     <updated>2026-11-19T20:52:54Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Controls &amp; Mechatronics · Reston, VA - Remote · $30/hr · Python, C++ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:pivotal:2c5e6abf-3244-4e46-9c18-fab3fc1c050d</id>
+    <title>Pivotal Software: Internship, GNC Engineering (Summer 2027) 🇺🇸</title>
+    <link href="https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"/>
+    <updated>2026-11-19T20:52:54Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Palo Alto, CA · 30–35 USD/hr · Python, MATLAB, Simulink, Git · sponsorship: citizens-only · H-1B track record: ~24 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
