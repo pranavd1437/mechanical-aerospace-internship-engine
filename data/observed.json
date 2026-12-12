@@ -1567,6 +1567,18 @@
     }
    }
   },
+  "intuitivemachines": {
+   "name": "Intuitivemachines",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-09",
+     "role_ids": [
+      "workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Propulsion-Production_R24563"
+     ],
+     "count": 1
+    }
+   }
+  },
   "inversion space": {
    "name": "Inversion Space",
    "cycles": {
@@ -2073,9 +2085,10 @@
      "first_posted": "2026-08-25",
      "role_ids": [
       "greenhouse:metoxinternationalinc:5405775008",
-      "greenhouse:metoxinternationalinc:5471476008"
+      "greenhouse:metoxinternationalinc:5471476008",
+      "greenhouse:metoxinternationalinc:5508849008"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -2478,6 +2491,18 @@
       "workday:oatey:/job/Shakopee-MN-Manufacturing/Engineering-Intern--Manufacturing---Automation_R7258"
      ],
      "count": 5
+    }
+   }
+  },
+  "ocean spray": {
+   "name": "Ocean Spray",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "workday:oceanspray:/job/Middleboro-MA/Manufacturing-Operations-Intern_R5542"
+     ],
+     "count": 1
     }
    }
   },
@@ -3881,5 +3906,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T15:23:29Z"
+ "updated_at": "2026-12-12T09:53:04Z"
 }
