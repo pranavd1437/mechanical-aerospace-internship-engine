@@ -173,6 +173,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "_nology",
+    "slug": "nology",
+    "ats": "workable"
+  },
+  {
     "name": "A Thinking Ape",
     "slug": "athinkingape",
     "ats": "greenhouse"
@@ -7439,6 +7444,13 @@
     "ats": "ashby"
   },
   {
+    "name": "Crossagency",
+    "slug": "crossagency",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "crossfinancialcareers"
+  },
+  {
     "name": "CrossCountry Consulting",
     "slug": "crosscountry-consulting",
     "ats": "lever"
@@ -8752,6 +8764,13 @@
     "ats": "rippling"
   },
   {
+    "name": "Duly Health and Care",
+    "slug": "dulyhealthandcare",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "Duly"
+  },
+  {
     "name": "Dun & Bradstreet",
     "slug": "dnb",
     "ats": "lever"
@@ -8932,6 +8951,11 @@
   {
     "name": "Echodyne",
     "slug": "echodynecorp",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Echodyne",
+    "slug": "echodyneinternships",
     "ats": "greenhouse"
   },
   {
@@ -11645,6 +11669,11 @@
     "name": "Genius AI",
     "slug": "geniusai",
     "ats": "ashby"
+  },
+  {
+    "name": "Genius Sports",
+    "slug": "geniussports",
+    "ats": "greenhouse"
   },
   {
     "name": "GenLogs",
@@ -14417,6 +14446,13 @@
     "name": "Intuitive Surgical",
     "slug": "Intuitive",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Intuitivemachines",
+    "slug": "intuitivemachines",
+    "ats": "workday",
+    "wd": "wd115",
+    "site": "lanterisspace"
   },
   {
     "name": "Invenergy",
@@ -22019,6 +22055,11 @@
     "site": "ppl"
   },
   {
+    "name": "Pugpig",
+    "slug": "pugpig",
+    "ats": "recruitee"
+  },
+  {
     "name": "PulteGroup",
     "slug": "pultegroup",
     "ats": "workday",
@@ -27003,6 +27044,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "CODCareers"
+  },
+  {
+    "name": "The Clearing House",
+    "slug": "theclearinghouse",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "TheClearingHouse"
   },
   {
     "name": "The Coca-Cola Company",
