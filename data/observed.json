@@ -786,6 +786,18 @@
     }
    }
   },
+  "crane": {
+   "name": "Crane Co.",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-11",
+     "role_ids": [
+      "workday:cranecompany:/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041"
+     ],
+     "count": 1
+    }
+   }
+  },
   "danaher": {
    "name": "Danaher Corporation",
    "cycles": {
@@ -3906,5 +3918,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T09:53:04Z"
+ "updated_at": "2026-12-13T04:47:58Z"
 }
