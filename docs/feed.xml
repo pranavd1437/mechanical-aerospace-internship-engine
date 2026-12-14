@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-13T21:56:59Z</updated>
+  <updated>2026-12-14T14:31:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:workday:allegion:/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1</id>
@@ -17,35 +17,35 @@
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cranecompany:/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041</id>
-    <title>Crane Co.: Manufacturing Engineering Intern - Summer of 2027</title>
+    <title>Crane Co.: Manufacturing Engineering Intern - Summer of 2027 🇺🇸</title>
     <link href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041"/>
     <updated>2026-12-13T04:47:58Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Lynnwood, Washington · H-1B track record: ~12 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Lynnwood, Washington · Lean Manufacturing · sponsorship: citizens-only · H-1B track record: ~12 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cranecompany:/job/Lynnwood-Washington/Supplier-Quality-Intern_JR103098</id>
-    <title>Crane Co.: Supplier Quality Intern</title>
+    <title>Crane Co.: Supplier Quality Intern 🇺🇸</title>
     <link href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Supplier-Quality-Intern_JR103098"/>
     <updated>2026-12-13T04:47:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Lynnwood, Washington · H-1B track record: ~12 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Manufacturing &amp; Quality · Lynnwood, Washington · Lean Manufacturing · sponsorship: citizens-only · H-1B track record: ~12 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cranecompany:/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024</id>
-    <title>Crane Co.: Test Engineering Intern</title>
+    <title>Crane Co.: Test Engineering Intern 🇺🇸</title>
     <link href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024"/>
     <updated>2026-12-13T04:47:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Lynnwood, Washington · H-1B track record: ~12 approvals (FY2022–2023)</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Test &amp; Validation · Lynnwood, Washington · Python, C++, SQL, MATLAB, LabVIEW · sponsorship: citizens-only · H-1B track record: ~12 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cranecompany:/job/West-Caldwell-New-Jersey/Manufacturing-Engineer-Intern_JR103119</id>
-    <title>Crane Co.: Manufacturing Engineer Intern</title>
+    <title>Crane Co.: Manufacturing Engineer Intern 🇺🇸</title>
     <link href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/West-Caldwell-New-Jersey/Manufacturing-Engineer-Intern_JR103119"/>
     <updated>2026-12-13T04:47:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · West Caldwell, New Jersey · H-1B track record: ~12 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Manufacturing &amp; Quality · West Caldwell, New Jersey · sponsorship: citizens-only · H-1B track record: ~12 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:atoms:8980570002</id>
@@ -102,14 +102,6 @@
     <updated>2026-12-12T09:53:04Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · Palo Alto, CA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Reliability-Engineering_R24586</id>
-    <title>Intuitivemachines: Intern, Reliability Engineering 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Reliability-Engineering_R24586"/>
-    <updated>2026-12-12T09:53:04Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Palo Alto, CA · Python · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Spacecraft-Systems-Integration-and-Test-Development_R24620</id>
@@ -806,5 +798,13 @@
     <updated>2026-11-24T00:03:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Austin, TX · Python, MATLAB, SolidWorks, Creo, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:exowatt:d31ed418-2635-4c70-a82d-b851dda2a844</id>
+    <title>Exowatt: Mechanical Engineering Spring Intern (Miami, FL)</title>
+    <link href="https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844"/>
+    <updated>2026-11-24T00:03:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Miami, FL · Python, MATLAB, SolidWorks, Creo, CAD</summary>
   </entry>
 </feed>

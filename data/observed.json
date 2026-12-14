@@ -790,11 +790,12 @@
    "name": "Crane Co.",
    "cycles": {
     "Summer 2027": {
-     "first_posted": "2026-12-11",
+     "first_posted": "2026-12-09",
      "role_ids": [
-      "workday:cranecompany:/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041"
+      "workday:cranecompany:/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041",
+      "workday:cranecompany:/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3918,5 +3919,5 @@
    }
   }
  },
- "updated_at": "2026-12-13T21:56:56Z"
+ "updated_at": "2026-12-14T14:31:33Z"
 }
