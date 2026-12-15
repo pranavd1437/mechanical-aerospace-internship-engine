@@ -148,9 +148,10 @@
     "Summer 2027": {
      "first_posted": "2026-09-09",
      "role_ids": [
-      "workday:allegion:/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR37366-1"
+      "workday:allegion:/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR37366-1",
+      "workday:allegion:/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -214,9 +215,10 @@
      "first_posted": "2026-08-13",
      "role_ids": [
       "amazon:amazon:10501526",
-      "amazon:amazon:10584122"
+      "amazon:amazon:10584122",
+      "amazon:amazon:10628401"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -3835,9 +3837,10 @@
     "Summer 2027": {
      "first_posted": "2026-09-11",
      "role_ids": [
+      "lever:xcimer:5b1bad22-07c6-423e-9fe5-33926f05fe44",
       "lever:xcimer:c672a37e-007d-45ee-a4f9-b5d4dd25a2e3"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3919,5 +3922,5 @@
    }
   }
  },
- "updated_at": "2026-12-14T14:31:33Z"
+ "updated_at": "2026-12-15T14:17:12Z"
 }

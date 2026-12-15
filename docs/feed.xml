@@ -5,15 +5,87 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-14T14:31:36Z</updated>
+  <updated>2026-12-15T14:17:16Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:amazon:amazon:10628401</id>
+    <title>Amazon: Aerospace Manufacturing Engineer Intern - Summer 2027 🇺🇸</title>
+    <link href="https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Kirkland, Washington, USA · DFM/DFA, Six Sigma, Lean Manufacturing · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000167041749</id>
+    <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
+    <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000167041749"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Corpus Christi, TX, United States · CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820</id>
+    <title>Tapestry: Industrial Engineering Intern</title>
+    <link href="https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Jacksonville, Florida, USA (Jacksonville) · Python, SQL, AutoCAD, Six Sigma · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tt:/job/Boston-MA-USA/Structural-Engineer-Intern_R7718</id>
+    <title>Thornton Tomasetti: Structural Engineer Intern</title>
+    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Boston-MA-USA/Structural-Engineer-Intern_R7718"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · Boston, MA, USA · AutoCAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910</id>
+    <title>Trimble: Mechanical Engineering Co-Op</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:windborne-systems:c75120d7-ff69-4492-9666-58365d6d083a</id>
+    <title>WindBorne Systems: Electrical Engineering Intern (Sourcing/Manufacturing)</title>
+    <link href="https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Redwood City, CA · $30–$37/hr · LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com:43497</id>
+    <title>Worthington Enterprises: New Product Development Engineering Intern</title>
+    <link href="https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43497"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · United States · SolidWorks, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:xcimer:5b1bad22-07c6-423e-9fe5-33926f05fe44</id>
+    <title>Xcimer Energy: Summer 2027 Internship - Manufacturing 🇺🇸</title>
+    <link href="https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Denver, CO · 25–35 USD/hr · CAD, FEA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122</id>
+    <title>ZOLL Medical Corporation: Manufacturing Engineering Intern</title>
+    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122"/>
+    <updated>2026-12-15T14:17:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US CA San Jose · SolidWorks, CAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:allegion:/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1</id>
     <title>Allegion: Summer Intern - Controls Engineering</title>
     <link href="https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1"/>
     <updated>2026-12-13T04:47:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Indianapolis, IN - Tobey Dr</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Indianapolis, IN - Tobey Dr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cranecompany:/job/Lynnwood-Washington/Manufacturing-Engineering-Intern---Summer-of-2027_JR103041</id>
@@ -182,14 +254,6 @@
     <updated>2026-12-10T23:07:22Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Bay Area, California · 35–45 USD/hr · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ebcs.fa.em2.oraclecloud.com:46598</id>
-    <title>Arcadis: Structural BIM Design Intern</title>
-    <link href="https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46598"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · White Plains, NY, United States · $22.47–$40.44/hr · AutoCAD · H-1B track record: ~100 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
@@ -608,14 +672,6 @@
     <summary>Summer 2027 · Mechanical Design · Torrance, CA · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016016</id>
-    <title>Texas Instruments: Product/Test Engineer Intern - ATD 🛂</title>
-    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016016"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Dallas, TX, United States · Python, Java, C++, MATLAB, LabVIEW · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000165099369</id>
     <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
     <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000165099369"/>
@@ -696,14 +752,6 @@
     <summary>Not stated · Manufacturing &amp; Quality · Sunnyvale, CA, United States · Six Sigma · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2030</id>
-    <title>Legrand: Quality Engineering Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2030"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Canonsburg, PA, United States</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017139457</id>
     <title>AbbVie: 2027 Tissue Materials Science Intern</title>
     <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017139457"/>
@@ -758,53 +806,5 @@
     <updated>2026-11-25T21:56:21Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Pawtucket, RI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:shield:7378153f-32ca-426c-a157-8069d5b284c8</id>
-    <title>Shield AI: June 2027 Co-op - Mission Systems Engineering - 5813</title>
-    <link href="https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8"/>
-    <updated>2026-11-25T08:51:16Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Systems Engineering · Dallas, TX, US · $35 – $75 per hour · Python, MATLAB, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:neuralink:8197808003</id>
-    <title>Neuralink: Electrical Test Engineer Intern</title>
-    <link href="https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003"/>
-    <updated>2026-11-25T08:51:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · South San Francisco, California, United States · $35/hr · Python, C++, Rust</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000163583264</id>
-    <title>NBCUniversal: Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship – Summer 2027</title>
-    <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264"/>
-    <updated>2026-11-25T08:51:16Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Universal City, CALIFORNIA, United States · $22–$25/hr · SolidWorks, AutoCAD, CAD, AWS · H-1B track record: ~105 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000163378029</id>
-    <title>Veolia: Mechanical Engineer Intern 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163378029"/>
-    <updated>2026-11-24T10:06:40Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · West Orange, TX, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:944f1678-7a96-41f2-93ac-5971097279ac</id>
-    <title>Exowatt: Mechanical Engineering Spring Intern (Austin, TX)</title>
-    <link href="https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac"/>
-    <updated>2026-11-24T00:03:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Austin, TX · Python, MATLAB, SolidWorks, Creo, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:d31ed418-2635-4c70-a82d-b851dda2a844</id>
-    <title>Exowatt: Mechanical Engineering Spring Intern (Miami, FL)</title>
-    <link href="https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844"/>
-    <updated>2026-11-24T00:03:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Miami, FL · Python, MATLAB, SolidWorks, Creo, CAD</summary>
   </entry>
 </feed>
