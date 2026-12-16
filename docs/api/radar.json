@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:50:16Z",
+ "generated_at": "2026-12-16T21:21:01Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -1260,7 +1260,7 @@
    "expected": "2026-10-01",
    "days_until": -76,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
    "note": ""
   },
   {
@@ -1793,6 +1793,20 @@
    "days_until": -31,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009",
+   "note": ""
+  },
+  {
+   "company": "Nokia",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-16",
+   "days_until": -30,
+   "status": "open",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
    "note": ""
   },
   {
@@ -3121,20 +3135,6 @@
    "source": "engine",
    "expected": "2026-11-09",
    "days_until": -37,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "Nokia",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-16",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-16",
-   "days_until": -30,
    "status": "dropped",
    "url": "",
    "note": ""

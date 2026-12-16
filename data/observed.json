@@ -2366,9 +2366,10 @@
      "first_posted": "2026-11-16",
      "role_ids": [
       "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816",
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619"
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -3923,5 +3924,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T08:50:12Z"
+ "updated_at": "2026-12-16T21:20:58Z"
 }

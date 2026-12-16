@@ -5,23 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-16T08:50:16Z</updated>
+  <updated>2026-12-16T21:21:01Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217</id>
-    <title>Berkshire Hathaway Energy: Intern - Manufacturing Technician (Clifton, KS)</title>
-    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217"/>
-    <updated>2026-12-16T08:50:12Z</updated>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593</id>
+    <title>Intuitivemachines: Intern, Electrical Test Engineering 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593"/>
+    <updated>2026-12-16T21:20:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Clifton, KS, United States</summary>
+    <summary>Not stated · Test &amp; Validation · Palo Alto, CA · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9</id>
-    <title>Bright Machines: Robotics Engineering Intern</title>
-    <link href="https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"/>
-    <updated>2026-12-16T08:50:12Z</updated>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639</id>
+    <title>Intuitivemachines: Intern, V&amp;V Infrastructure 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639"/>
+    <updated>2026-12-16T21:20:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Burlingame, California · 40–45 USD/hr · Python, C++, MATLAB, PyTorch, ROS</summary>
+    <summary>Not stated · Test &amp; Validation · San Jose, CA · Python, Java, C++, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821</id>
+    <title>Nokia: Nokia Bell Labs Thermal Research Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821"/>
+    <updated>2026-12-16T21:20:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · United States · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:cva.fa.us1.oraclecloud.com:10734</id>
+    <title>Standard Aero: Engineering Intern (Metallurgical Engineering)</title>
+    <link href="https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734"/>
+    <updated>2026-12-16T21:20:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Materials Engineering · Dallas, TX, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:dlrgroup:5441863008</id>
@@ -32,20 +48,36 @@
     <summary>Summer 2027 · Mechanical Design · Dallas, Texas, United States; Houston, Texas, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542</id>
-    <title>Tranetechnologies: Controls Engineer Co-op</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542"/>
-    <updated>2026-12-16T08:50:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Grand Rapids, Michigan · CAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:trovebrands:4555596009</id>
     <title>Trove Brands: Mechanical Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/trovebrands/jobs/4555596009"/>
     <updated>2026-12-16T08:50:12Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Lehi, UT · SolidWorks, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9</id>
+    <title>Bright Machines: Robotics Engineering Intern</title>
+    <link href="https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"/>
+    <updated>2026-12-16T08:50:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · Burlingame, California · 40–45 USD/hr · Python, C++, MATLAB, PyTorch, ROS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217</id>
+    <title>Berkshire Hathaway Energy: Intern - Manufacturing Technician (Clifton, KS)</title>
+    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217"/>
+    <updated>2026-12-16T08:50:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Clifton, KS, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542</id>
+    <title>Tranetechnologies: Controls Engineer Co-op</title>
+    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542"/>
+    <updated>2026-12-16T08:50:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · Grand Rapids, Michigan · CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10628401</id>
@@ -246,14 +278,6 @@
     <updated>2026-12-12T09:53:04Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Middleboro, MA · Six Sigma</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442</id>
-    <title>Tranetechnologies: Quality Engineering Co-op Intern</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442"/>
-    <updated>2026-12-11T15:23:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Pueblo, Colorado · Six Sigma, Lean Manufacturing</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
@@ -486,14 +510,6 @@
     <updated>2026-12-09T11:42:24Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2164</id>
-    <title>Legrand: Mechanical Engineering Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2164"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Mascoutah, IL, United States · SolidWorks</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Metallurgy-Intern_27046</id>
-    <title>Carpenter Technology: Metallurgy Intern 🇺🇸</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046"/>
-    <updated>2026-11-25T21:56:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Reading, PA · $22–$26/hr · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Tanner-AL/Reliability-Engineering-Intern_27045</id>
-    <title>Carpenter Technology: Reliability Engineering Intern 🇺🇸</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045"/>
-    <updated>2026-11-25T21:56:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Tanner, AL · $22–$26/hr · AutoCAD · sponsorship: citizens-only</summary>
   </entry>
 </feed>
