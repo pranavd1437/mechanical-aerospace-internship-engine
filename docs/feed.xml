@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-17T13:28:24Z</updated>
+  <updated>2026-12-17T22:17:57Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
+    <title>Eurofins: Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)</title>
+    <link href="https://jobs.smartrecruiters.com/Eurofins/744000167759530"/>
+    <updated>2026-12-17T22:17:54Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Lancaster, PA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:vulcanelements:5503766008</id>
+    <title>Vulcan Elements: Controls Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008"/>
+    <updated>2026-12-17T22:17:54Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · Benson, North Carolina</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634</id>
     <title>Intuitivemachines: Intern, Mechanical Engineering 🇺🇸</title>
@@ -94,14 +110,6 @@
     <updated>2026-12-16T08:50:12Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Clifton, KS, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542</id>
-    <title>Tranetechnologies: Controls Engineer Co-op</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542"/>
-    <updated>2026-12-16T08:50:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · Grand Rapids, Michigan · CAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10628401</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Metallurgy-Intern_27046</id>
-    <title>Carpenter Technology: Metallurgy Intern 🇺🇸</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046"/>
-    <updated>2026-11-25T21:56:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Reading, PA · $22–$26/hr · sponsorship: citizens-only</summary>
   </entry>
 </feed>
