@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-16T21:21:01Z</updated>
+  <updated>2026-12-17T06:08:19Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:trinzic:/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124</id>
+    <title>Trinzic: Mechanical Engineer Summer Intern 🇺🇸</title>
+    <link href="https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124"/>
+    <updated>2026-12-17T06:08:16Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Greenbelt, Maryland · Creo, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2</id>
+    <title>Vertex Pharmaceuticals: Summer Intern 2027, Structural and Physical Characterization 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"/>
+    <updated>2026-12-17T06:08:16Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Structures &amp; FEA · Boston, MA · Python · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:cva.fa.us1.oraclecloud.com:10734</id>
+    <title>Standard Aero: Engineering Intern (Metallurgical Engineering)</title>
+    <link href="https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734"/>
+    <updated>2026-12-16T21:20:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Materials Engineering · Dallas, TX, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821</id>
+    <title>Nokia: Nokia Bell Labs Thermal Research Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821"/>
+    <updated>2026-12-16T21:20:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · United States · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593</id>
     <title>Intuitivemachines: Intern, Electrical Test Engineering 🇺🇸</title>
@@ -22,22 +54,6 @@
     <updated>2026-12-16T21:20:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · San Jose, CA · Python, Java, C++, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821</id>
-    <title>Nokia: Nokia Bell Labs Thermal Research Intern</title>
-    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821"/>
-    <updated>2026-12-16T21:20:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · United States · H-1B track record: ~321 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:cva.fa.us1.oraclecloud.com:10734</id>
-    <title>Standard Aero: Engineering Intern (Metallurgical Engineering)</title>
-    <link href="https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734"/>
-    <updated>2026-12-16T21:20:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Materials Engineering · Dallas, TX, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:dlrgroup:5441863008</id>
@@ -118,14 +134,6 @@
     <updated>2026-12-15T14:17:12Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Corpus Christi, TX, United States · CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820</id>
-    <title>Tapestry: Industrial Engineering Intern</title>
-    <link href="https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820"/>
-    <updated>2026-12-15T14:17:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Jacksonville, Florida, USA (Jacksonville) · Python, SQL, AutoCAD, Six Sigma · H-1B track record: ~52 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910</id>
@@ -480,14 +488,6 @@
     <summary>Not stated · Mechanical Design · Austin, TX · SolidWorks, CAD</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458229</id>
-    <title>Planet: Intern, Spacecraft Systems Engineering 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458229"/>
-    <updated>2026-12-09T11:42:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Systems Engineering · San Francisco, CA · Python, C++, LLMs · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166047202</id>
     <title>Bosch: Mechanical Design Engineering Intern</title>
     <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166047202"/>
@@ -510,14 +510,6 @@
     <updated>2026-12-09T11:42:24Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
-    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Sunnyvale, CA, United States · SolidWorks · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Metallurgy-Intern_27046</id>
+    <title>Carpenter Technology: Metallurgy Intern 🇺🇸</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046"/>
+    <updated>2026-11-25T21:56:21Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Materials Engineering · Reading, PA · $22–$26/hr · sponsorship: citizens-only</summary>
   </entry>
 </feed>

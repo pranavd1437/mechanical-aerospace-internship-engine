@@ -3647,6 +3647,18 @@
     }
    }
   },
+  "vertex pharmaceuticals": {
+   "name": "Vertex Pharmaceuticals",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"
+     ],
+     "count": 1
+    }
+   }
+  },
   "voyager technologies": {
    "name": "Voyager Technologies",
    "cycles": {
@@ -3924,5 +3936,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T21:20:58Z"
+ "updated_at": "2026-12-17T06:08:16Z"
 }
