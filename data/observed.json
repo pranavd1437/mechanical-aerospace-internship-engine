@@ -3197,6 +3197,7 @@
       "ashby:shield:13a615e3-acc0-4e5e-a829-51a54dde80ed",
       "ashby:shield:38ba128e-815b-4a14-b4d2-446ffc190a33",
       "ashby:shield:7378153f-32ca-426c-a157-8069d5b284c8",
+      "ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f",
       "ashby:shield:ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
       "ashby:shield:d5931c9e-b020-46f1-9344-9ea17768fad8",
       "ashby:shield:ebdcc6cf-04da-47a7-971d-17e43f64c37c",
@@ -3211,7 +3212,7 @@
       "lever:shieldai:c41c41a2-83d8-41a0-8a3b-ff8b84dc1c8a",
       "lever:shieldai:da54c482-fe62-4f60-98b1-55ac0b82b3bc"
      ],
-     "count": 24
+     "count": 25
     }
    }
   },
@@ -3643,6 +3644,18 @@
     }
    }
   },
+  "verkada": {
+   "name": "Verkada",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "greenhouse:verkada:5326620007"
+     ],
+     "count": 1
+    }
+   }
+  },
   "vermeer": {
    "name": "Vermeer",
    "cycles": {
@@ -3948,5 +3961,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T13:01:56Z"
+ "updated_at": "2026-12-18T22:17:14Z"
 }

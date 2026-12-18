@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-18T13:01:59Z</updated>
+  <updated>2026-12-18T22:17:17Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290822007</id>
+    <title>Lucid Motors: AME Intern - Powertrain</title>
+    <link href="https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007"/>
+    <updated>2026-12-18T22:17:14Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Phoenix, AZ · CAD, DFM/DFA, Six Sigma</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f</id>
+    <title>Shield AI: Summer 2027 - Flight Test Engineering Intern - 001</title>
+    <link href="https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f"/>
+    <updated>2026-12-18T22:17:14Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Test &amp; Validation · Dallas, TX, US · $35 – $65 per hour · Python, SQL, MATLAB, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:verkada:5326620007</id>
+    <title>Verkada: Product Design Mechanical Engineer (Summer Co-op)</title>
+    <link href="https://job-boards.greenhouse.io/verkada/jobs/5326620007"/>
+    <updated>2026-12-18T22:17:14Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · San Mateo, CA United States · CAD, DFM/DFA · H-1B track record: ~67 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9070</id>
     <title>Corsair: HR Automation Engineer Intern</title>
@@ -782,29 +806,5 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
-    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Quality-Engineering-Intern_R004266</id>
-    <title>ODL: Quality Engineering Intern</title>
-    <link href="https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Quality-Engineering-Intern_R004266"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Metallurgy-Intern_27046</id>
-    <title>Carpenter Technology: Metallurgy Intern 🇺🇸</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046"/>
-    <updated>2026-11-25T21:56:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Reading, PA · $22–$26/hr · sponsorship: citizens-only</summary>
   </entry>
 </feed>
