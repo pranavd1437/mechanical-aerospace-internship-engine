@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:38:21Z",
+ "generated_at": "2026-12-18T13:01:59Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -2062,6 +2062,20 @@
    "note": ""
   },
   {
+   "company": "Corsair",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-18",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070",
+   "note": ""
+  },
+  {
    "company": "Forterra",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -3196,5 +3210,5 @@
    "note": ""
   }
  ],
- "count": 228
+ "count": 229
 }

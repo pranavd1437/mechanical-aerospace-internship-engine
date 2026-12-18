@@ -776,6 +776,18 @@
     }
    }
   },
+  "corsair": {
+   "name": "Corsair",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "oracle:edix.fa.us2.oraclecloud.com:9070"
+     ],
+     "count": 1
+    }
+   }
+  },
   "costar group": {
    "name": "CoStar Group",
    "cycles": {
@@ -3936,5 +3948,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T05:38:16Z"
+ "updated_at": "2026-12-18T13:01:56Z"
 }
