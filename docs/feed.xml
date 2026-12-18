@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-17T22:17:57Z</updated>
+  <updated>2026-12-18T05:38:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
-    <title>Eurofins: Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)</title>
-    <link href="https://jobs.smartrecruiters.com/Eurofins/744000167759530"/>
-    <updated>2026-12-17T22:17:54Z</updated>
+    <id>urn:intern-engine:greenhouse:echodyneinternships:4736983006</id>
+    <title>Echodyne: Summer Intern System Integration and Test Engineer 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/echodyneinternships/jobs/4736983006"/>
+    <updated>2026-12-18T05:38:16Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Lancaster, PA, United States</summary>
+    <summary>Not stated · Test &amp; Validation · Kirkland, WA · $38/hr · Python · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:vulcanelements:5503766008</id>
@@ -22,6 +22,14 @@
     <updated>2026-12-17T22:17:54Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Controls &amp; Mechatronics · Benson, North Carolina</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
+    <title>Eurofins: Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)</title>
+    <link href="https://jobs.smartrecruiters.com/Eurofins/744000167759530"/>
+    <updated>2026-12-17T22:17:54Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Lancaster, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634</id>
@@ -320,14 +328,6 @@
     <summary>Not stated · Mechanical Design · Bedford, MA · CAD, GD&amp;T</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:rebuildmanufacturing:4761697005</id>
-    <title>Re:Build Manufacturing: Wire Harness Design Engineer Co-Op (Spring-Summer 2027)</title>
-    <link href="https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4761697005"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Rochester, NY · SolidWorks, AutoCAD, CAD, DFM/DFA</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:lever:diamondfoundry:05e79467-c1fc-4235-b8b6-26b6a45ca8be</id>
     <title>Diamond Foundry: Metrology Intern</title>
     <link href="https://jobs.lever.co/diamondfoundry/05e79467-c1fc-4235-b8b6-26b6a45ca8be"/>
@@ -358,14 +358,6 @@
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Torrance, CA · Python, C++, MATLAB, Simulink, CAD · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ejta.fa.us6.oraclecloud.com:11452</id>
-    <title>Fortive: Verification and Validation Intern</title>
-    <link href="https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Test &amp; Validation · Everett, WA, United States · Python, Linux</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:RenesasElectronics:744000166304909</id>
@@ -728,14 +720,6 @@
     <summary>Summer 2027 · Structures &amp; FEA · Fort Lauderdale, FL, USA · AutoCAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:tt:/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489</id>
-    <title>Thornton Tomasetti: Structural Engineer Intern</title>
-    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · Los Angeles, CA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:AECOM2:744000164877759</id>
     <title>AECOM: Mechanical Engineering Intern</title>
     <link href="https://jobs.smartrecruiters.com/AECOM2/744000164877759"/>
@@ -806,5 +790,21 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · Zeeland, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Metallurgy-Intern_27046</id>
+    <title>Carpenter Technology: Metallurgy Intern 🇺🇸</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046"/>
+    <updated>2026-11-25T21:56:21Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Materials Engineering · Reading, PA · $22–$26/hr · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Tanner-AL/Reliability-Engineering-Intern_27045</id>
+    <title>Carpenter Technology: Reliability Engineering Intern 🇺🇸</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045"/>
+    <updated>2026-11-25T21:56:21Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Test &amp; Validation · Tanner, AL · $22–$26/hr · AutoCAD · sponsorship: citizens-only</summary>
   </entry>
 </feed>
