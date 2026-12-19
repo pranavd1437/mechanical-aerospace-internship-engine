@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pranavd1437/mechanical-aerospace-internship-engine/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/pranavd1437/mechanical-aerospace-internship-engine/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fpranavd1437.github.io%2Fmechanical-aerospace-internship-engine%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%206%20hours-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)
 
-### 850 open roles (472 listed below) · 41 new this week
+### 850 open roles (472 listed below) · 31 new this week
 
-5,275 employers tracked · updated Dec 19, 2026 at 05:28 UTC
+5,275 employers tracked · updated Dec 19, 2026 at 12:37 UTC
 
 _592 have a cycle the employer stated · 258 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -91,7 +91,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Shield AI | Summer 2027 - Flight Test Engineering Intern - 001 🆕 | Test & Validation | Dallas, TX, US | Python, SQL, MATLAB, Computer Vision | Dec 18, 2026 | [Apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f) |
 | Verkada ✓ | Product Design Mechanical Engineer (Summer Co-op) 🆕 | Mechanical Design | San Mateo, CA United States | CAD, DFM/DFA | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | Corsair | HR Automation Engineer Intern 🆕 | Controls & Mechatronics | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) |
-| Vertex Pharmaceuticals ✓ | Summer Intern 2027, Structural and Physical Characterization 🛂 🆕 | Structures & FEA | Boston, MA | Python | Dec 16, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
+| Vertex Pharmaceuticals ✓ | Summer Intern 2027, Structural and Physical Characterization 🛂 | Structures & FEA | Boston, MA | Python | Dec 16, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
 | Nokia ✓ | Nokia Bell Labs Thermal Research Intern | Thermal, Fluids & Propulsion | United States | No skills listed | Dec 16, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821) |
 | Amazon ✓ | Aerospace Manufacturing Engineer Intern - Summer 2027 🇺🇸 | Manufacturing & Quality | Kirkland, Washington, USA | DFM/DFA, Six Sigma, Lean Manufacturing | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
 | Xcimer Energy | Summer 2027 Internship - Manufacturing 🇺🇸 | Manufacturing & Quality | Denver, CO | CAD, FEA | Dec 14, 2026 | [Apply](https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44) |
@@ -420,7 +420,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Intuitivemachines | Intern, Mechanical Engineering 🇺🇸 🆕 | Mechanical Design | San Jose, CA | SolidWorks, Creo, CAD, FEA | Dec 16, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634) |
 | Standard Aero | Engineering Intern (Metallurgical Engineering) | Materials Engineering | Dallas, TX, United States | No skills listed | Dec 16, 2026 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734) |
 | Intuitivemachines | Intern, V&V Infrastructure 🇺🇸 | Test & Validation | San Jose, CA | Python, Java, C++, Linux | Dec 16, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639) |
-| Trinzic | Mechanical Engineer Summer Intern 🇺🇸 🆕 | Mechanical Design | Greenbelt, Maryland | Creo, CAD | Dec 15, 2026 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124) |
+| Trinzic | Mechanical Engineer Summer Intern 🇺🇸 | Mechanical Design | Greenbelt, Maryland | Creo, CAD | Dec 15, 2026 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124) |
 | Trove Brands | Mechanical Engineering Intern | Mechanical Design | Lehi, UT | SolidWorks, CAD | Dec 15, 2026 | [Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4555596009) |
 | Bright Machines | Robotics Engineering Intern | Controls & Mechatronics | Burlingame, California | Python, C++, MATLAB, PyTorch | Dec 15, 2026 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9) |
 | Berkshire Hathaway Energy | Intern - Manufacturing Technician (Clifton, KS) | Manufacturing & Quality | Clifton, KS, United States | No skills listed | Dec 15, 2026 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217) |
@@ -670,7 +670,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,343 of 5,469 registered boards returned successfully across 12 ATS platforms (94% of boards attempted, 61% of the full registry) · completed in 146.5s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,472 of 5,469 registered boards returned successfully across 12 ATS platforms (72% of boards attempted, 63% of the full registry) · completed in 490.0s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
