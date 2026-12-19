@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-18T22:17:17Z</updated>
+  <updated>2026-12-19T05:28:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290822007</id>
-    <title>Lucid Motors: AME Intern - Powertrain</title>
-    <link href="https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007"/>
-    <updated>2026-12-18T22:17:14Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Phoenix, AZ · CAD, DFM/DFA, Six Sigma</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f</id>
     <title>Shield AI: Summer 2027 - Flight Test Engineering Intern - 001</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-18T22:17:14Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Test &amp; Validation · Dallas, TX, US · $35 – $65 per hour · Python, SQL, MATLAB, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290822007</id>
+    <title>Lucid Motors: AME Intern - Powertrain</title>
+    <link href="https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007"/>
+    <updated>2026-12-18T22:17:14Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Phoenix, AZ · CAD, DFM/DFA, Six Sigma</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:verkada:5326620007</id>
