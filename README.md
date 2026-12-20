@@ -8,7 +8,7 @@
 
 ### 848 open roles (470 listed below) · 26 new this week
 
-5,286 employers tracked · updated Dec 20, 2026 at 12:37 UTC
+5,287 employers tracked · updated Dec 20, 2026 at 21:47 UTC
 
 _591 have a cycle the employer stated · 257 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -40,7 +40,7 @@ Every link comes straight from the source — so it's real and current, not a st
 | 📆 **A real date on nearly every role** | Taken from the job portal itself wherever the portal states one, so newest-first actually means newest. The exact coverage figure is printed at the bottom of this page every run. |
 | 🧰 **Skill tags + pay, extracted** | Every posting's text is scanned for the tools it wants (SolidWorks, GD&T, ANSYS, …) and the pay it states — searchable on the [dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/), and included in the CSV and API. |
 | 🔔 **Alerts your way** | Follow the [RSS feed](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml), or connect it to an RSS-capable alert tool. The dashboard's saved roles stay in your browser. |
-| ⚙️ **An engine, not a spreadsheet** | 5,480 job-board endpoints (5,286 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,481 job-board endpoints (5,287 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
 
 ## Scope
 
@@ -90,7 +90,7 @@ If it helps you, a star means a lot and tells me to keep going.
 |---|---|---|---|---|---|---|
 | Shield AI | Summer 2027 - Flight Test Engineering Intern - 001 🆕 | Test & Validation | Dallas, TX, US | Python, SQL, MATLAB, Computer Vision | Dec 18, 2026 | [Apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f) |
 | Verkada ✓ | Product Design Mechanical Engineer (Summer Co-op) 🆕 | Mechanical Design | San Mateo, CA United States | CAD, DFM/DFA | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
-| Corsair | HR Automation Engineer Intern 🆕 | Controls & Mechatronics | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) |
+| Corsair | HR Automation Engineer Intern | Controls & Mechatronics | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) |
 | Vertex Pharmaceuticals ✓ | Summer Intern 2027, Structural and Physical Characterization 🛂 | Structures & FEA | Boston, MA | Python | Dec 16, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
 | Nokia ✓ | Nokia Bell Labs Thermal Research Intern | Thermal, Fluids & Propulsion | United States | No skills listed | Dec 16, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821) |
 | Amazon ✓ | Aerospace Manufacturing Engineer Intern - Summer 2027 🇺🇸 | Manufacturing & Quality | Kirkland, Washington, USA | DFM/DFA, Six Sigma, Lean Manufacturing | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
@@ -668,7 +668,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,409 of 5,480 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 62% of the full registry) · completed in 125.3s · 34 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,306 of 5,481 registered boards returned successfully across 12 ATS platforms (93% of boards attempted, 60% of the full registry) · completed in 123.4s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
