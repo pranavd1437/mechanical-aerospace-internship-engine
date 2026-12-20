@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pranavd1437/mechanical-aerospace-internship-engine/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/pranavd1437/mechanical-aerospace-internship-engine/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fpranavd1437.github.io%2Fmechanical-aerospace-internship-engine%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%206%20hours-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)
 
-### 849 open roles (471 listed below) · 26 new this week
+### 848 open roles (470 listed below) · 26 new this week
 
-5,286 employers tracked · updated Dec 20, 2026 at 05:18 UTC
+5,286 employers tracked · updated Dec 20, 2026 at 12:37 UTC
 
-_591 have a cycle the employer stated · 258 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_591 have a cycle the employer stated · 257 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)** · **[📡 RSS](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)** · **[⚙️ JSON API](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/api/jobs.json)**
 
@@ -406,14 +406,14 @@ If it helps you, a star means a lot and tells me to keep going.
 | Alloy Enterprises | Co-Op, Thermal Test Engineer, Fall 2026 (July-December) 🇺🇸 | Thermal, Fluids & Propulsion | Burlington, MA | Python, MATLAB, SolidWorks, CAD | Mar 25, 2026 | [Apply](https://jobs.ashbyhq.com/alloyenterprises/946e7ae1-d2ac-4889-a72a-268b0aeda9bd) |
 | Mill | Product Design Engineering Intern, Fall/Winter 2026 🛂 | Mechanical Design | San Bruno, California | Siemens NX, CAD, FEA, DFM/DFA | Mar 17, 2026 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4674154005) |
 
-## Recently posted — cycle not stated  (159 roles)
+## Recently posted — cycle not stated  (158 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent mechanical & aerospace internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Lucid Motors | AME Intern - Powertrain 🆕 | Mechanical Design | Phoenix, AZ | CAD, DFM/DFA, Six Sigma | Dec 18, 2026 | [Apply](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| Echodyne | Summer Intern System Integration and Test Engineer 🇺🇸 🆕 | Test & Validation | Kirkland, WA | Python | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4736983006) |
+| Echodyne | Summer Intern System Integration and Test Engineer 🇺🇸 | Test & Validation | Kirkland, WA | Python | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4736983006) |
 | Vulcan Elements | Controls Engineering Intern | Controls & Mechatronics | Benson, North Carolina | No skills listed | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008) |
 | Eurofins | Facilities Intern (Mechanical Systems & Preventive Maintenance) | Mechanical Design | Lancaster, PA, United States | No skills listed | Dec 17, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
 | Intuitivemachines | Intern, Mechanical Engineering 🇺🇸 | Mechanical Design | San Jose, CA | SolidWorks, Creo, CAD, FEA | Dec 16, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634) |
@@ -455,7 +455,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Dairyland Power Cooperative | Intern, Transmission Design Engineer (On-Site - La Crosse, WI) | Mechanical Design | La Crosse, Wisconsin | No skills listed | Dec 02, 2026 | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Transmission-Design-Engineer--On-Site---La-Crosse--WI-_JR101130) |
 | Tactile Medical | Quality Engineer Intern | Manufacturing & Quality | New Brighton, Minnesota | No skills listed | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009) |
 | Tactile Medical | Industrial Engineer Intern | Manufacturing & Quality | New Brighton, Minnesota | CAD | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) |
-| Verdantas | Mechanical Design Engineer Intern | Mechanical Design | New York, NY (En-Power) | AutoCAD | Dec 01, 2026 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374) |
 | Nordson | Manufacturing Engineer Intern | Manufacturing & Quality | USA - Florida - St. Petersburg | No skills listed | Nov 30, 2026 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Florida---St-Petersburg/Manufacturing-Engineer-Intern_REQ53120) |
 | Trimble ✓ | Mechanical Engineering Intern | Mechanical Design | US - OH, Dayton | Python, MATLAB, SolidWorks, Siemens NX | Nov 30, 2026 | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158) |
 | Tranetechnologies | Manufacturing Engineering Intern | Manufacturing & Quality | Grand Rapids, Michigan | SolidWorks, Creo, AutoCAD, CAD | Nov 25, 2026 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529) |
@@ -669,7 +668,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,401 of 5,480 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 62% of the full registry) · completed in 140.8s · 34 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,409 of 5,480 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 62% of the full registry) · completed in 125.3s · 34 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

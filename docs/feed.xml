@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-20T05:18:47Z</updated>
+  <updated>2026-12-20T12:37:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f</id>
@@ -664,14 +664,6 @@
     <summary>Not stated · Mechanical Design · US - OH, Dayton · Python, MATLAB, SolidWorks, Siemens NX, Creo · H-1B track record: ~72 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:verdantas:/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374</id>
-    <title>Verdantas: Mechanical Design Engineer Intern</title>
-    <link href="https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374"/>
-    <updated>2026-12-06T20:50:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · New York, NY (En-Power) · AutoCAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:tactilemedical:4522789009</id>
     <title>Tactile Medical: Quality Engineer Intern</title>
     <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
+    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
+    <updated>2026-12-01T02:34:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

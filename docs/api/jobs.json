@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T05:18:47Z",
+ "generated_at": "2026-12-20T12:37:37Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 849,
+ "count": 848,
  "jobs": [
   {
    "id": "ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f",
@@ -1917,29 +1917,6 @@
    "skills": [],
    "source": "workday",
    "h1b_approvals": 57,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:verdantas:/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374",
-   "company": "Verdantas",
-   "title": "Mechanical Design Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "New York, NY (En-Power)",
-   "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374",
-   "posted_at": "2026-12-01T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-06T20:50:56Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "AutoCAD"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },
