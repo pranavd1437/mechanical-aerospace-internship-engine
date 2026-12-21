@@ -1,9 +1,61 @@
 {
- "generated_at": "2026-12-21T06:01:04Z",
+ "generated_at": "2026-12-21T15:47:28Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 849,
+ "count": 851,
  "jobs": [
+  {
+   "id": "oracle:iadugs.fa.ocs.oraclecloud.com:2322",
+   "company": "Legrand",
+   "title": "Mechanical Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Mechanical Design",
+   "location": "Concord, NC, United States",
+   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322",
+   "posted_at": "2026-12-21",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-21T15:47:24Z",
+   "sponsorship": "unknown",
+   "salary": "$20–$25/hr",
+   "skills": [
+    "SolidWorks",
+    "AutoCAD",
+    "CAD",
+    "GD&T",
+    "Lean Manufacturing"
+   ],
+   "source": "oracle",
+   "h1b_approvals": 2,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "oracle:iadugs.fa.ocs.oraclecloud.com:2319",
+   "company": "Legrand",
+   "title": "Industrial Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Manufacturing & Quality",
+   "location": "Concord, NC, United States",
+   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319",
+   "posted_at": "2026-12-21",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-21T15:47:24Z",
+   "sponsorship": "unknown",
+   "salary": "$20–$26/hr",
+   "skills": [
+    "CAD",
+    "Six Sigma",
+    "Lean Manufacturing"
+   ],
+   "source": "oracle",
+   "h1b_approvals": 2,
+   "program": "Internship",
+   "remote": false
+  },
   {
    "id": "ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f",
    "company": "Shield AI",
