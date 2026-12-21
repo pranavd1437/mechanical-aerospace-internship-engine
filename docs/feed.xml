@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-20T21:47:07Z</updated>
+  <updated>2026-12-21T06:01:04Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:gorbel:/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1</id>
+    <title>Gorbel: Manufacturing Engineer Co-Op</title>
+    <link href="https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1"/>
+    <updated>2026-12-21T06:01:01Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · USA, Alabama, Pell City</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f</id>
     <title>Shield AI: Summer 2027 - Flight Test Engineering Intern - 001</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-01T02:34:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Materials Engineering · Irvine, CA, United States · SolidWorks, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017140551</id>
-    <title>AbbVie: 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017140551"/>
-    <updated>2026-12-01T02:34:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · South San Francisco, CA, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

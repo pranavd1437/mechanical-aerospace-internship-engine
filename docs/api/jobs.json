@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T21:47:08Z",
+ "generated_at": "2026-12-21T06:01:04Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 848,
+ "count": 849,
  "jobs": [
   {
    "id": "ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f",
@@ -909,6 +909,27 @@
    "source": "workday",
    "h1b_approvals": 2,
    "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "workday:gorbel:/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1",
+   "company": "Gorbel",
+   "title": "Manufacturing Engineer Co-Op",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Manufacturing & Quality",
+   "location": "USA, Alabama, Pell City",
+   "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1",
+   "posted_at": "2026-12-09T00:00:00Z",
+   "posted_at_source": "relative_derived",
+   "first_seen_at": "2026-12-21T06:01:01Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": null,
+   "source": "workday",
+   "h1b_approvals": null,
+   "program": "Co-op",
    "remote": false
   },
   {
@@ -3023,32 +3044,6 @@
    "source": "greenhouse",
    "h1b_approvals": null,
    "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:gorbel:/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1",
-   "company": "Gorbel",
-   "title": "Manufacturing Engineer Co-Op",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Manufacturing & Quality",
-   "location": "USA, New York, Victor",
-   "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1",
-   "posted_at": "2026-11-16T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-16T22:28:12Z",
-   "sponsorship": "unknown",
-   "salary": "$23–$25/hr",
-   "skills": [
-    "SolidWorks",
-    "AutoCAD",
-    "CAD",
-    "Lean Manufacturing"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
-   "program": "Co-op",
    "remote": false
   },
   {
@@ -5358,33 +5353,6 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "lever:tri:8955d154-acfc-4e6b-a68c-14f1438034c9",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, Mechanical Engineering",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "Cambridge, MA",
-   "url": "https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9",
-   "posted_at": "2026-11-05T21:50:47Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-06T07:04:52Z",
-   "sponsorship": "unknown",
-   "salary": "$58/hr",
-   "skills": [
-    "Python",
-    "C++",
-    "MATLAB",
-    "SolidWorks",
-    "CAD"
-   ],
-   "source": "lever",
-   "h1b_approvals": 10,
    "program": "Internship",
    "remote": false
   },
@@ -8549,6 +8517,29 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "workday:cranecompany:/job/Saddle-Brook-New-Jersey/Mechanical-Engineer-Intern_JR102780-1",
+   "company": "Crane Co.",
+   "title": "Mechanical Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Mechanical Design",
+   "location": "Saddle Brook, New Jersey",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Mechanical-Engineer-Intern_JR102780-1",
+   "posted_at": "2026-10-21T00:00:00Z",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-10-21T21:57:22Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "AutoCAD"
+   ],
+   "source": "workday",
+   "h1b_approvals": 12,
    "program": "Internship",
    "remote": false
   },
@@ -14373,6 +14364,31 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "workday:cranecompany:/job/Saddle-Brook-New-Jersey/Manufacturing-Engineer-Intern_JR102570",
+   "company": "Crane Co.",
+   "title": "Manufacturing Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Manufacturing & Quality",
+   "location": "Saddle Brook, New Jersey",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Manufacturing-Engineer-Intern_JR102570",
+   "posted_at": "2026-09-18T00:00:00Z",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-09-18T21:07:08Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "CAD",
+    "Six Sigma",
+    "Lean Manufacturing"
+   ],
+   "source": "workday",
+   "h1b_approvals": 12,
    "program": "Internship",
    "remote": false
   },
