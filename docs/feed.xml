@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-22T00:56:06Z</updated>
+  <updated>2026-12-22T14:27:33Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:divergent:5510181008</id>
+    <title>Divergent Technologies: Summer 2027 Business Development (Aerospace &amp; Defense) Intern</title>
+    <link href="https://job-boards.greenhouse.io/divergent/jobs/5510181008"/>
+    <updated>2026-12-22T14:27:29Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Aerospace &amp; Flight Sciences · Washington, District of Columbia, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:hitachi:/job/Hagerstown-Maryland-United-States/Intern---Manufacturing-Engineer_R0152728</id>
+    <title>Hitachi Energy: Intern - Manufacturing Engineer</title>
+    <link href="https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern---Manufacturing-Engineer_R0152728"/>
+    <updated>2026-12-22T14:27:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Hagerstown, Maryland, United States · H-1B track record: ~66 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:hitachi:/job/Novi-Michigan-United-States/Smart-Manufacturing-Intern_R0156121</id>
+    <title>Hitachi Energy: Smart Manufacturing Intern</title>
+    <link href="https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Smart-Manufacturing-Intern_R0156121"/>
+    <updated>2026-12-22T14:27:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Novi, Michigan, United States · Python, C++, LLMs · H-1B track record: ~66 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980</id>
+    <title>OCLC: Test Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980"/>
+    <updated>2026-12-22T14:27:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Dublin, OH / Hybrid · Python, Java, TypeScript, JavaScript, Ruby · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:bgeinc:5517453008</id>
     <title>BGE: HOUSTON - Hydrology and Hydraulics, Internship</title>
@@ -24,20 +56,20 @@
     <summary>Not stated · Thermal, Fluids &amp; Propulsion · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
-    <title>Howmet Aerospace: Quality Engineer Internship - Summer 2027 🛂</title>
-    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288"/>
-    <updated>2026-12-22T00:56:03Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · LaPorte, IN, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
     <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
     <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
     <updated>2026-12-22T00:56:03Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · New York, NY, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
+    <title>Howmet Aerospace: Quality Engineer Internship - Summer 2027 🛂</title>
+    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · LaPorte, IN, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2319</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-04T08:04:37Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Torrance, CA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000165099369</id>
-    <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
-    <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000165099369"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Baton Rouge, LA, United States · CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tt:/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623</id>
-    <title>Thornton Tomasetti: Structural Engineer Intern</title>
-    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Fort Lauderdale, FL, USA · AutoCAD · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AECOM2:744000164877759</id>
-    <title>AECOM: Mechanical Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AECOM2/744000164877759"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Hunt Valley, MD, United States · CAD · sponsorship: offers · H-1B track record: ~246 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017196926</id>
-    <title>AbbVie: 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017196926"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:56:07Z",
+ "generated_at": "2026-12-22T14:27:33Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -480,20 +480,6 @@
    "note": "fall opening"
   },
   {
-   "company": "Mondelez International",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-01",
-   "days_until": -112,
-   "status": "open",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632",
-   "note": ""
-  },
-  {
    "company": "Moog",
    "last_cycle_posted": "",
    "posted_on": "2026-09-01",
@@ -672,7 +658,7 @@
    "expected": "2026-09-08",
    "days_until": -105,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8161818",
+   "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595",
    "note": ""
   },
   {
@@ -2076,6 +2062,20 @@
    "note": ""
   },
   {
+   "company": "Divergent Technologies",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-21",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-21",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/divergent/jobs/5510181008",
+   "note": ""
+  },
+  {
    "company": "Forterra",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -2413,6 +2413,20 @@
   },
   {
    "company": "K2 Space",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-01",
+   "days_until": -112,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Mondelez International",
    "last_cycle_posted": "",
    "posted_on": "2026-09-01",
    "precision": "day",
@@ -3224,5 +3238,5 @@
    "note": ""
   }
  ],
- "count": 230
+ "count": 231
 }

@@ -837,6 +837,18 @@
     }
    }
   },
+  "divergent technologies": {
+   "name": "Divergent Technologies",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-21",
+     "role_ids": [
+      "greenhouse:divergent:5510181008"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dlr group": {
    "name": "DLR Group",
    "cycles": {
@@ -3963,5 +3975,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T00:56:03Z"
+ "updated_at": "2026-12-22T14:27:29Z"
 }

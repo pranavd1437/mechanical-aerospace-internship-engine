@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T00:56:03Z",
- "duration_seconds": 487.1,
+ "generated_at": "2026-12-22T14:27:29Z",
+ "duration_seconds": 497.3,
  "companies_total": 5485,
  "companies_by_source": {
   "greenhouse": 1283,
@@ -16,41 +16,42 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 1604,
- "fetched_ok": 3515,
- "fetch_errors": 366,
+ "quarantined": 711,
+ "fetched_ok": 3524,
+ "fetch_errors": 1250,
  "errors_by_source": {
-  "workday": 148,
-  "ashby": 28,
-  "greenhouse": 54,
-  "lever": 10,
-  "workable": 125,
-  "rippling": 1
+  "greenhouse": 57,
+  "recruitee": 2,
+  "workday": 1043,
+  "lever": 39,
+  "ashby": 64,
+  "rippling": 7,
+  "workable": 38
  },
- "fetch_success_rate": 0.906,
- "fetch_success_rate_registry": 0.641,
- "snapshots_complete": 3481,
- "snapshots_partial": 34,
- "roles_matched": 227,
- "dropped_no_year_in_title": 105,
- "dropped_offcycle_by_text": 60,
- "dropped_by_description_scope": 2,
- "roles_cycle_inferred": 259,
+ "fetch_success_rate": 0.738,
+ "fetch_success_rate_registry": 0.642,
+ "snapshots_complete": 3487,
+ "snapshots_partial": 37,
+ "roles_matched": 222,
+ "dropped_no_year_in_title": 133,
+ "dropped_offcycle_by_text": 58,
+ "dropped_by_description_scope": 1,
+ "roles_cycle_inferred": 261,
  "roles_by_source": {
   "amazon": 3,
   "ashby": 43,
   "breezy": 2,
-  "greenhouse": 104,
+  "greenhouse": 103,
   "lever": 20,
-  "oracle": 15,
+  "oracle": 14,
   "rippling": 2,
   "smartrecruiters": 60,
-  "workday": 601
+  "workday": 603
  },
  "roles_by_cycle": {
-  "Summer 2027": 574,
+  "Summer 2027": 572,
   "Fall 2026": 17,
-  "Not stated": 259
+  "Not stated": 261
  },
  "roles_by_region": {
   "US": 850
@@ -62,20 +63,20 @@
   "offers": 3
  },
  "posted_date_coverage": 0.998,
- "enriched_this_run": 7,
- "enrichment_detail_fetches": 7,
+ "enriched_this_run": 4,
+ "enrichment_detail_fetches": 4,
  "purged_this_run": 0,
  "new_this_run": 4,
  "open_total": 850,
  "detection_latency": {
   "median_minutes": 333.6,
-  "p95_minutes": 731.3,
+  "p95_minutes": 816.2,
   "sample_size": 11,
   "window_days": 7,
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
   "median_days": 29.0,
-  "sample_size": 1132
+  "sample_size": 1136
  }
 }
