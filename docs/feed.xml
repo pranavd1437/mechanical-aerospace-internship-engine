@@ -5,15 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-21T15:47:27Z</updated>
+  <updated>2026-12-22T00:56:06Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2322</id>
-    <title>Legrand: Mechanical Engineer Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322"/>
-    <updated>2026-12-21T15:47:24Z</updated>
+    <id>urn:intern-engine:greenhouse:bgeinc:5517453008</id>
+    <title>BGE: HOUSTON - Hydrology and Hydraulics, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5517453008"/>
+    <updated>2026-12-22T00:56:03Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Concord, NC, United States · $20–$25/hr · SolidWorks, AutoCAD, CAD, GD&amp;T, Lean Manufacturing</summary>
+    <summary>Not stated · Thermal, Fluids &amp; Propulsion · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bgeinccampus:5517452008</id>
+    <title>BGE: HOUSTON - Hydrology and Hydraulics, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5517452008"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Thermal, Fluids &amp; Propulsion · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
+    <title>Howmet Aerospace: Quality Engineer Internship - Summer 2027 🛂</title>
+    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · LaPorte, IN, United States · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
+    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · New York, NY, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2319</id>
@@ -24,12 +48,20 @@
     <summary>Not stated · Manufacturing &amp; Quality · Concord, NC, United States · $20–$26/hr · CAD, Six Sigma, Lean Manufacturing</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2322</id>
+    <title>Legrand: Mechanical Engineer Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322"/>
+    <updated>2026-12-21T15:47:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Concord, NC, United States · $20–$25/hr · SolidWorks, AutoCAD, CAD, GD&amp;T, Lean Manufacturing</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:gorbel:/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1</id>
     <title>Gorbel: Manufacturing Engineer Co-Op</title>
     <link href="https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1"/>
     <updated>2026-12-21T06:01:01Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · USA, Alabama, Pell City</summary>
+    <summary>Not stated · Manufacturing &amp; Quality · USA, Alabama, Pell City · $23–$25/hr · SolidWorks, AutoCAD, CAD, Lean Manufacturing</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f</id>
@@ -86,14 +118,6 @@
     <updated>2026-12-17T22:17:54Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Lancaster, PA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634</id>
-    <title>Intuitivemachines: Intern, Mechanical Engineering 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24634"/>
-    <updated>2026-12-17T13:28:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · San Jose, CA · $31/hr · SolidWorks, Creo, CAD, FEA · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:trinzic:/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-03T07:55:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:vishay:/job/Yankton-SD/Quality-Engineering-Intern_JR-21905</id>
-    <title>Vishay Intertechnology: Quality Engineering Intern</title>
-    <link href="https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/Quality-Engineering-Intern_JR-21905"/>
-    <updated>2026-12-03T07:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Yankton, SD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:shield:ae99a34d-b5cc-44de-88ce-2aebe6874d0b</id>
-    <title>Shield AI: 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426</title>
-    <link href="https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b"/>
-    <updated>2026-12-02T03:07:47Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Seattle, WA, US · $35 – $75 per hour · SolidWorks, Siemens NX, CATIA, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:rebuildmanufacturing:4759158005</id>
-    <title>Re:Build Manufacturing: Mechanical Engineering Co-op (Summer-Fall 2027) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005"/>
-    <updated>2026-12-02T03:07:47Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Rochester, NY · MATLAB, Simulink, SolidWorks, CAD, ANSYS · sponsorship: citizens-only</summary>
   </entry>
 </feed>
