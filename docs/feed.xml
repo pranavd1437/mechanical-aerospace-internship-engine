@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-22T14:27:33Z</updated>
+  <updated>2026-12-22T23:19:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631</id>
+    <title>Radiance Technologies: Mechanical Engineer Intern 🇺🇸</title>
+    <link href="https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631"/>
+    <updated>2026-12-22T23:19:17Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Huntsville, AL · MATLAB, SolidWorks · sponsorship: citizens-only</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:divergent:5510181008</id>
     <title>Divergent Technologies: Summer 2027 Business Development (Aerospace &amp; Defense) Intern</title>
@@ -470,14 +478,6 @@
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Torrance, CA · Python, C++, MATLAB, Simulink, CAD · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:RenesasElectronics:744000166304909</id>
-    <title>Renesas Electronics: Failure Analysis Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Materials Engineering · Palm Bay, Florida, United States · Python, LabVIEW · H-1B track record: ~68 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cartech:/job/Latrobe-PA/Design-Engineer-Intern_27063</id>

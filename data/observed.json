@@ -2769,9 +2769,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-27",
      "role_ids": [
-      "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102534"
+      "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102534",
+      "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3975,5 +3976,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T14:27:29Z"
+ "updated_at": "2026-12-22T23:19:17Z"
 }

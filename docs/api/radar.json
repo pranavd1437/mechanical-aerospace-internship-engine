@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:27:33Z",
+ "generated_at": "2026-12-22T23:19:20Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -1544,6 +1544,20 @@
    "note": ""
   },
   {
+   "company": "Radiance Technologies",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-27",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-27",
+   "days_until": -56,
+   "status": "open",
+   "url": "https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
+   "note": ""
+  },
+  {
    "company": "Highmark Health",
    "last_cycle_posted": "",
    "posted_on": "2026-10-29",
@@ -1835,20 +1849,6 @@
    "days_until": -34,
    "status": "open",
    "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/SheboyganWI/Manufacturing-Engineering-Co-Op-2027_R05223",
-   "note": ""
-  },
-  {
-   "company": "Renesas Electronics",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-19",
-   "days_until": -33,
-   "status": "open",
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
    "note": ""
   },
   {
@@ -3098,20 +3098,6 @@
    "note": ""
   },
   {
-   "company": "Radiance Technologies",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-27",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-27",
-   "days_until": -56,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "Scout AI",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -3177,6 +3163,20 @@
    "source": "engine",
    "expected": "2026-11-18",
    "days_until": -34,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Renesas Electronics",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-19",
+   "days_until": -33,
    "status": "dropped",
    "url": "",
    "note": ""

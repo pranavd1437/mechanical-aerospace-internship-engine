@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-22T14:27:33Z",
+ "generated_at": "2026-12-22T23:19:20Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 850,
+ "count": 849,
  "jobs": [
+  {
+   "id": "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
+   "company": "Radiance Technologies",
+   "title": "Mechanical Engineer Intern",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Mechanical Design",
+   "location": "Huntsville, AL",
+   "url": "https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
+   "posted_at": "2026-12-22T00:00:00Z",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-22T23:19:17Z",
+   "sponsorship": "citizens-only",
+   "salary": null,
+   "skills": [
+    "MATLAB",
+    "SolidWorks"
+   ],
+   "source": "workday",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
   {
    "id": "greenhouse:divergent:5510181008",
    "company": "Divergent Technologies",
@@ -1216,30 +1240,6 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "smartrecruiters:RenesasElectronics:744000166304909",
-   "company": "Renesas Electronics",
-   "title": "Failure Analysis Engineering Intern",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Materials Engineering",
-   "location": "Palm Bay, Florida, United States",
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
-   "posted_at": "2026-12-09T20:05:11.845Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-10T03:28:04Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "LabVIEW"
-   ],
-   "source": "smartrecruiters",
-   "h1b_approvals": 68,
    "program": "Internship",
    "remote": false
   },
@@ -4469,32 +4469,6 @@
    ],
    "source": "workday",
    "h1b_approvals": 50,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "ashby:regent:8bd9c9a5-04f4-4321-b837-9888a70d363d",
-   "company": "REGENT",
-   "title": "Aerodynamics Engineering Intern (Summer)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Thermal, Fluids & Propulsion",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/8bd9c9a5-04f4-4321-b837-9888a70d363d",
-   "posted_at": "2026-11-10T23:44:18.680+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-11T06:49:19Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "CFD",
-    "Linux",
-    "Git"
-   ],
-   "source": "ashby",
-   "h1b_approvals": 7,
    "program": "Internship",
    "remote": false
   },
