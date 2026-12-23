@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:16:56Z",
+ "generated_at": "2026-12-23T14:05:32Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -155,20 +155,6 @@
    "days_until": -128,
    "status": "open",
    "url": "https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Worth-TX/Structural-Engineering-Intern---Fort-Worth--TX_R-16423",
-   "note": ""
-  },
-  {
-   "company": "WSP",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-17",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-17",
-   "days_until": -128,
-   "status": "open",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
    "note": ""
   },
   {
@@ -602,7 +588,7 @@
    "expected": "2026-09-04",
    "days_until": -110,
    "status": "open",
-   "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
+   "url": "https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c",
    "note": ""
   },
   {
@@ -2253,6 +2239,20 @@
    "source": "engine",
    "expected": "2026-08-13",
    "days_until": -132,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "WSP",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-17",
+   "days_until": -128,
    "status": "dropped",
    "url": "",
    "note": ""

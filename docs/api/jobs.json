@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T06:16:56Z",
+ "generated_at": "2026-12-23T14:05:32Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 847,
+ "count": 841,
  "jobs": [
   {
    "id": "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
@@ -108,27 +108,6 @@
    "salary": null,
    "skills": [],
    "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "oracle:emit.fa.ca3.oraclecloud.com:101688",
-   "company": "WSP",
-   "title": "Mechanical Engineering Intern- Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Mechanical Design",
-   "location": "New York, NY, United States",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
-   "posted_at": "2026-12-21",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-22T00:56:03Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "oracle",
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false
@@ -929,11 +908,15 @@
    "location": "Hagerstown, Maryland, United States",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern---Manufacturing-Engineer_R0152728",
    "posted_at": "2026-12-10T00:00:00Z",
-   "posted_at_source": "relative_derived",
+   "posted_at_source": "date_only",
    "first_seen_at": "2026-12-22T14:27:29Z",
    "sponsorship": "unknown",
-   "salary": null,
-   "skills": null,
+   "salary": "$25/hr",
+   "skills": [
+    "AutoCAD",
+    "CAD",
+    "Lean Manufacturing"
+   ],
    "source": "workday",
    "h1b_approvals": 66,
    "program": "Internship",
@@ -5356,27 +5339,6 @@
    "remote": false
   },
   {
-   "id": "workday:hitachi:/job/Nashville-Tennessee-United-States-of-America/Mechanical-Engineering-Internship-Co-op_R0143935",
-   "company": "Hitachi Energy",
-   "title": "Mechanical Engineering Internship/Co-op",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "Nashville, Tennessee, United States of America",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Nashville-Tennessee-United-States-of-America/Mechanical-Engineering-Internship-Co-op_R0143935",
-   "posted_at": "2026-11-06T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-06T19:38:11Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "workday",
-   "h1b_approvals": 66,
-   "program": "Internship / Co-op",
-   "remote": false
-  },
-  {
    "id": "greenhouse:lumbermens:5474347008",
    "company": "Lumbermen's",
    "title": "Industrial Engineer Internship",
@@ -8173,29 +8135,6 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:hitachi:/job/Norman-Oklahoma-United-States/Test-Engineering-Intern_R0148731",
-   "company": "Hitachi Energy",
-   "title": "Test Engineering Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Test & Validation",
-   "location": "Norman, Oklahoma, United States",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Norman-Oklahoma-United-States/Test-Engineering-Intern_R0148731",
-   "posted_at": "2026-10-22T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-22T21:50:45Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "LLMs"
-   ],
-   "source": "workday",
-   "h1b_approvals": 66,
    "program": "Internship",
    "remote": false
   },
@@ -11226,29 +11165,6 @@
    "remote": false
   },
   {
-   "id": "workday:hitachi:/job/Liberty-South-Carolina-United-States/Mechanical-Engineering-Internship-Co-op_R0144979",
-   "company": "Hitachi Energy",
-   "title": "Mechanical Engineering Internship/Co-op",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Mechanical Design",
-   "location": "Liberty, South Carolina, United States",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Liberty-South-Carolina-United-States/Mechanical-Engineering-Internship-Co-op_R0144979",
-   "posted_at": "2026-10-05T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-06T00:13:30Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "CAD"
-   ],
-   "source": "workday",
-   "h1b_approvals": 66,
-   "program": "Internship / Co-op",
-   "remote": false
-  },
-  {
    "id": "workday:ngc:/job/United-States-Arizona-Chandler/XMLNAME-2027-Mechanical-Engineering-Intern---Chandler-AZ_R10254534",
    "company": "Northrop Grumman",
    "title": "2027 Mechanical Engineering Intern - Chandler AZ",
@@ -11334,27 +11250,6 @@
    "skills": [
     "CAD"
    ],
-   "source": "workday",
-   "h1b_approvals": 66,
-   "program": "Internship / Co-op",
-   "remote": false
-  },
-  {
-   "id": "workday:hitachi:/job/Holland-Michigan-United-States/Controls-Engineering-Internship-Co-op_R0144971",
-   "company": "Hitachi Energy",
-   "title": "Controls Engineering Internship/Co-op",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Controls & Mechatronics",
-   "location": "Holland, Michigan, United States",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Controls-Engineering-Internship-Co-op_R0144971",
-   "posted_at": "2026-10-05T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-05T05:58:38Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
    "source": "workday",
    "h1b_approvals": 66,
    "program": "Internship / Co-op",
@@ -17123,29 +17018,6 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "ashby:skydio:3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "company": "Skydio",
-   "title": "Flight Test Intern - Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Test & Validation",
-   "location": "San Mateo, California, United States",
-   "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "posted_at": "2026-09-04T19:01:54.953+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-09-04T20:56:27Z",
-   "sponsorship": "unknown",
-   "salary": "$41/hr",
-   "skills": [
-    "Linux"
-   ],
-   "source": "ashby",
-   "h1b_approvals": 26,
    "program": "Internship",
    "remote": false
   },
