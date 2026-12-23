@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-23T14:05:32Z</updated>
+  <updated>2026-12-23T23:14:55Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101862</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862"/>
+    <updated>2026-12-23T23:14:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Milwaukee, WI, United States · AutoCAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/Mountain-View-CA/Intern--Structures-Manufacturing-Engineering_R24592</id>
     <title>Intuitivemachines: Intern, Structures Manufacturing Engineering 🇺🇸</title>
@@ -70,6 +78,14 @@
     <updated>2026-12-22T00:56:03Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Thermal, Fluids &amp; Propulsion · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
+    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · New York, NY, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-04T21:00:45Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · North Chicago, IL, United States · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:castelioncorporation:4386032009</id>
-    <title>Castelion: Mechanical Engineer Intern (Spring/Summer 2027) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4386032009"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Torrance, CA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000165099369</id>
-    <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
-    <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000165099369"/>
-    <updated>2026-12-04T08:04:37Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Baton Rouge, LA, United States · CAD</summary>
   </entry>
 </feed>

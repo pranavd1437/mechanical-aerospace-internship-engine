@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-23T14:05:32Z",
+ "generated_at": "2026-12-23T23:14:55Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 841,
+ "count": 843,
  "jobs": [
+  {
+   "id": "oracle:emit.fa.ca3.oraclecloud.com:101862",
+   "company": "WSP",
+   "title": "Mechanical Engineering Intern - Summer 2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Mechanical Design",
+   "location": "Milwaukee, WI, United States",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862",
+   "posted_at": "2026-12-23",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-23T23:14:51Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "AutoCAD"
+   ],
+   "source": "oracle",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
   {
    "id": "workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
    "company": "Radiance Technologies",
@@ -108,6 +131,27 @@
    "salary": null,
    "skills": [],
    "source": "greenhouse",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "oracle:emit.fa.ca3.oraclecloud.com:101688",
+   "company": "WSP",
+   "title": "Mechanical Engineering Intern- Summer 2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Mechanical Design",
+   "location": "New York, NY, United States",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
+   "posted_at": "2026-12-21",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-22T00:56:03Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [],
+   "source": "oracle",
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false
