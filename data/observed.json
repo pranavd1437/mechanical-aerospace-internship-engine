@@ -813,6 +813,19 @@
     }
    }
   },
+  "dairyland power cooperative": {
+   "name": "Dairyland Power Cooperative",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-02",
+     "role_ids": [
+      "workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127",
+      "workday:dairynet:/job/La-Crosse-Wisconsin/Intern--Transmission-Design-Engineer--On-Site---La-Crosse--WI-_JR101130"
+     ],
+     "count": 2
+    }
+   }
+  },
   "danaher": {
    "name": "Danaher Corporation",
    "cycles": {
@@ -3977,5 +3990,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T23:14:51Z"
+ "updated_at": "2026-12-24T06:25:17Z"
 }
