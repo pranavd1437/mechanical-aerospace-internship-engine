@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-25T06:32:33Z</updated>
+  <updated>2026-12-25T18:57:15Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:amgen:/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279</id>
+    <title>Amgen: Undergrad Co-op – Manufacturing Continuous Improvement and Capacity Planning</title>
+    <link href="https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279"/>
+    <updated>2026-12-25T18:57:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US - California - Thousand Oaks · H-1B track record: ~768 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:amgen:/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900</id>
+    <title>Amgen: Grad Intern - Product Quality / Global Chemistry Manufacturing &amp; Controls Statistician (Summer 2027)</title>
+    <link href="https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900"/>
+    <updated>2026-12-25T18:57:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · United States - Remote · H-1B track record: ~768 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:microchiphr:/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26</id>
+    <title>Microchip Technology: Intern-Engineering (Product Validation)</title>
+    <link href="https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26"/>
+    <updated>2026-12-25T18:57:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · AZ - Chandler · H-1B track record: ~143 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398</id>
     <title>Cummins: Thermal and Fluid Sciences Engineering - Internship Positions</title>
@@ -35,14 +59,6 @@
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433</id>
     <title>Cummins: Structural, Dynamic and Acoustic Systems - Co-Op Positions</title>
     <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433"/>
-    <updated>2026-12-24T06:25:17Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · Columbus, IN, United States · ANSYS · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434</id>
-    <title>Cummins: Structural, Dynamic and Acoustic Systems - Summer Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434"/>
     <updated>2026-12-24T06:25:17Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Structures &amp; FEA · Columbus, IN, United States · ANSYS · H-1B track record: ~917 approvals (FY2022–2023)</summary>
@@ -78,14 +94,6 @@
     <updated>2026-12-23T23:14:51Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · Milwaukee, WI, United States · AutoCAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/Mountain-View-CA/Intern--Structures-Manufacturing-Engineering_R24592</id>
-    <title>Intuitivemachines: Intern, Structures Manufacturing Engineering 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Mountain-View-CA/Intern--Structures-Manufacturing-Engineering_R24592"/>
-    <updated>2026-12-23T06:16:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · Mountain View, CA · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631</id>
@@ -766,14 +774,6 @@
     <updated>2026-12-06T20:50:56Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · La Crosse, Wisconsin · AutoCAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529</id>
-    <title>Tranetechnologies: Manufacturing Engineering Intern</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529"/>
-    <updated>2026-12-06T20:50:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Grand Rapids, Michigan · SolidWorks, Creo, AutoCAD, CAD, Lean Manufacturing</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158</id>

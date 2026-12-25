@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:32:33Z",
+ "generated_at": "2026-12-25T18:57:15Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -2076,6 +2076,20 @@
    "note": ""
   },
   {
+   "company": "Amgen",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "",
+   "days_until": null,
+   "status": "open",
+   "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900",
+   "note": ""
+  },
+  {
    "company": "Forterra",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -3252,5 +3266,5 @@
    "note": ""
   }
  ],
- "count": 232
+ "count": 233
 }
