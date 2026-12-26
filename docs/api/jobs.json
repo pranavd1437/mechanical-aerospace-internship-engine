@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T18:57:15Z",
+ "generated_at": "2026-12-26T06:13:41Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 845,
+ "count": 844,
  "jobs": [
   {
    "id": "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398",
@@ -4887,36 +4887,6 @@
    ],
    "source": "workday",
    "h1b_approvals": 2,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "ashby:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "company": "REGENT",
-   "title": "Mass Properties Engineering Intern (Summer)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "posted_at": "2026-11-10T02:09:04.285+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-10T07:38:31Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
-    "MATLAB",
-    "SolidWorks",
-    "Siemens NX",
-    "CATIA",
-    "CAD",
-    "PLM"
-   ],
-   "source": "ashby",
-   "h1b_approvals": 7,
    "program": "Internship",
    "remote": false
   },
