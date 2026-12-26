@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T13:27:51Z",
+ "generated_at": "2026-12-26T22:03:35Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 844,
+ "count": 846,
  "jobs": [
   {
    "id": "workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637",
@@ -484,6 +484,27 @@
    "remote": false
   },
   {
+   "id": "greenhouse:summer_intern_program:4469017009",
+   "company": "Endeavour",
+   "title": "Endeavour Infrastructure - 2027 Summer Mechanical Engineering Intern",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Mechanical Design",
+   "location": "Raleigh, NC (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009",
+   "posted_at": "2026-12-17T14:33:18-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-26T22:03:32Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [],
+   "source": "greenhouse",
+   "h1b_approvals": 17,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "workday:hitachi:/job/Novi-Michigan-United-States/Smart-Manufacturing-Intern_R0156121",
    "company": "Hitachi Energy",
    "title": "Smart Manufacturing Intern",
@@ -755,6 +776,36 @@
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false
+  },
+  {
+   "id": "greenhouse:summer_intern_program:4534432009",
+   "company": "Endeavour",
+   "title": "Mechatronics Engineer Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Controls & Mechatronics",
+   "location": "United States (Remote)",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009",
+   "posted_at": "2026-12-14T17:07:13-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-26T22:03:32Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "C++",
+    "MATLAB",
+    "Simulink",
+    "SolidWorks",
+    "CATIA",
+    "CAD",
+    "Git"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 17,
+   "program": "Internship",
+   "remote": true
   },
   {
    "id": "workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593",

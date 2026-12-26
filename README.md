@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pranavd1437/mechanical-aerospace-internship-engine/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/pranavd1437/mechanical-aerospace-internship-engine/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fpranavd1437.github.io%2Fmechanical-aerospace-internship-engine%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%206%20hours-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)
 
-### 844 open roles (470 listed below) · 22 new this week
+### 846 open roles (472 listed below) · 24 new this week
 
-5,333 employers tracked · updated Dec 26, 2026 at 13:27 UTC
+5,361 employers tracked · updated Dec 26, 2026 at 22:03 UTC
 
-_585 have a cycle the employer stated · 259 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_586 have a cycle the employer stated · 260 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)** · **[📡 RSS](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)** · **[⚙️ JSON API](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/api/jobs.json)**
 
@@ -40,7 +40,7 @@ Every link comes straight from the source — so it's real and current, not a st
 | 📆 **A real date on nearly every role** | Taken from the job portal itself wherever the portal states one, so newest-first actually means newest. The exact coverage figure is printed at the bottom of this page every run. |
 | 🧰 **Skill tags + pay, extracted** | Every posting's text is scanned for the tools it wants (SolidWorks, GD&T, ANSYS, …) and the pay it states — searchable on the [dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/), and included in the CSV and API. |
 | 🔔 **Alerts your way** | Follow the [RSS feed](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml), or connect it to an RSS-capable alert tool. The dashboard's saved roles stay in your browser. |
-| ⚙️ **An engine, not a spreadsheet** | 5,531 job-board endpoints (5,333 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,561 job-board endpoints (5,361 distinct employers; some run more than one board) polled every six hours across 12 ATS platforms. Full source and tests in this repo. |
 
 ## Scope
 
@@ -84,7 +84,7 @@ If it helps you, a star means a lot and tells me to keep going.
 
 ---
 
-## Summer 2027  (294 employer-stated)
+## Summer 2027  (295 employer-stated)
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -94,6 +94,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | WSP | Mechanical Engineering Intern- Summer 2027 | Mechanical Design | New York, NY, United States | No skills listed | Dec 21, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688) |
 | Verkada ✓ | Product Design Mechanical Engineer (Summer Co-op) | Mechanical Design | San Mateo, CA United States | CAD, DFM/DFA | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | Corsair | HR Automation Engineer Intern | Controls & Mechatronics | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) |
+| Endeavour ✓ | Endeavour Infrastructure - 2027 Summer Mechanical Engineering Intern 🆕 | Mechanical Design | Raleigh, NC (Hybrid) | No skills listed | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009) |
 | Vertex Pharmaceuticals ✓ | Summer Intern 2027, Structural and Physical Characterization 🛂 | Structures & FEA | Boston, MA | Python | Dec 16, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
 | Nokia ✓ | Nokia Bell Labs Thermal Research Intern | Thermal, Fluids & Propulsion | United States | No skills listed | Dec 16, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821) |
 | Amazon ✓ | Aerospace Manufacturing Engineer Intern - Summer 2027 🇺🇸 | Manufacturing & Quality | Kirkland, Washington, USA | DFM/DFA, Six Sigma, Lean Manufacturing | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
@@ -404,7 +405,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Alloy Enterprises | Co-Op, Thermal Test Engineer, Fall 2026 (July-December) 🇺🇸 | Thermal, Fluids & Propulsion | Burlington, MA | Python, MATLAB, SolidWorks, CAD | Mar 25, 2026 | [Apply](https://jobs.ashbyhq.com/alloyenterprises/946e7ae1-d2ac-4889-a72a-268b0aeda9bd) |
 | Mill | Product Design Engineering Intern, Fall/Winter 2026 🛂 | Mechanical Design | San Bruno, California | Siemens NX, CAD, FEA, DFM/DFA | Mar 17, 2026 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4674154005) |
 
-## Recently posted — cycle not stated  (160 roles)
+## Recently posted — cycle not stated  (161 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent mechanical & aerospace internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
@@ -432,6 +433,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Trove Brands | Mechanical Engineering Intern | Mechanical Design | Lehi, UT | SolidWorks, CAD | Dec 15, 2026 | [Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4555596009) |
 | Berkshire Hathaway Energy | Intern - Manufacturing Technician (Clifton, KS) | Manufacturing & Quality | Clifton, KS, United States | No skills listed | Dec 15, 2026 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217) |
 | WindBorne Systems | Electrical Engineering Intern (Sourcing/Manufacturing) | Manufacturing & Quality | Redwood City, CA | LLMs | Dec 15, 2026 | [Apply](https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a) |
+| Endeavour ✓ 🆁 | Mechatronics Engineer Intern 🆕 | Controls & Mechatronics | United States (Remote) | Python, C++, MATLAB, Simulink | Dec 14, 2026 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009) |
 | Intuitivemachines | Intern, Electrical Test Engineering 🇺🇸 | Test & Validation | Palo Alto, CA | No skills listed | Dec 14, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593) |
 | Worthington Enterprises | New Product Development Engineering Intern | Mechanical Design | United States | SolidWorks, CAD | Dec 14, 2026 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43497) |
 | Smiths Detection Group | Customer Reliability Engineer Intern (PT) | Test & Validation | Corpus Christi, TX, United States | CAD | Dec 14, 2026 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000167041749) |
@@ -601,7 +603,7 @@ Stop refreshing career pages. 🎯 = the employer's **own posted date**, read fr
 | 🎯 MKS Instruments | Aug 11 | dropped Aug 11 · closed | 🗓️ dropped |
 | 🎯 American Express | Aug 13 | dropped Aug 13 · closed | 🗓️ dropped |
 
-_233 companies on the [full radar](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/#radar). **226** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
+_234 companies on the [full radar](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/#radar). **227** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
 <summary><strong>Recently closed</strong> — 35 roles that left the list in the last 14 days</summary>
@@ -663,7 +665,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,456 of 5,531 registered boards returned successfully across 12 ATS platforms (94% of boards attempted, 62% of the full registry) · completed in 154.0s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,466 of 5,561 registered boards returned successfully across 12 ATS platforms (93% of boards attempted, 62% of the full registry) · completed in 145.6s · 37 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

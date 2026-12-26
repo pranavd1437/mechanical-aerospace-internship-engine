@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-26T13:27:51Z</updated>
+  <updated>2026-12-26T22:03:35Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4469017009</id>
+    <title>Endeavour: Endeavour Infrastructure - 2027 Summer Mechanical Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009"/>
+    <updated>2026-12-26T22:03:32Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Raleigh, NC (Hybrid) · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4534432009</id>
+    <title>Endeavour: Mechatronics Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009"/>
+    <updated>2026-12-26T22:03:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · United States (Remote) · Python, C++, MATLAB, Simulink, SolidWorks · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637</id>
     <title>Intuitivemachines: Intern, Mechanical Engineering 🇺🇸</title>
@@ -790,21 +806,5 @@
     <updated>2026-12-05T20:42:47Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
-    <title>Tactile Medical: Industrial Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009"/>
-    <updated>2026-12-05T20:42:47Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · New Brighton, Minnesota · CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535607009</id>
-    <title>TerraPower: Reactor Computational Fluid Dynamics Intern</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009"/>
-    <updated>2026-12-05T20:42:47Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Bellevue, WA · CFD</summary>
   </entry>
 </feed>

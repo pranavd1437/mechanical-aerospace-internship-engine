@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:27:51Z",
+ "generated_at": "2026-12-26T22:03:35Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -2034,6 +2034,20 @@
    "note": ""
   },
   {
+   "company": "Endeavour",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-17",
+   "days_until": -9,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009",
+   "note": ""
+  },
+  {
    "company": "Corsair",
    "last_cycle_posted": "",
    "posted_on": "2026-12-18",
@@ -3266,5 +3280,5 @@
    "note": ""
   }
  ],
- "count": 233
+ "count": 234
 }

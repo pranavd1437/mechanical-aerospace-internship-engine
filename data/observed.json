@@ -970,6 +970,18 @@
     }
    }
   },
+  "endeavour": {
+   "name": "Endeavour",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-17",
+     "role_ids": [
+      "greenhouse:summer_intern_program:4469017009"
+     ],
+     "count": 1
+    }
+   }
+  },
   "entegris": {
    "name": "Entegris",
    "cycles": {
@@ -3990,5 +4002,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T13:27:47Z"
+ "updated_at": "2026-12-26T22:03:32Z"
 }
