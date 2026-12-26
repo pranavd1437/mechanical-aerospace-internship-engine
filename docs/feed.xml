@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-26T06:13:40Z</updated>
+  <updated>2026-12-26T13:27:51Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637</id>
+    <title>Intuitivemachines: Intern, Mechanical Engineering 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637"/>
+    <updated>2026-12-26T13:27:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · San Jose, CA · $31/hr · SolidWorks, Creo, CAD, FEA · sponsorship: citizens-only</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:amgen:/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279</id>
     <title>Amgen: Undergrad Co-op – Manufacturing Continuous Improvement and Capacity Planning</title>
@@ -30,14 +38,6 @@
     <updated>2026-12-25T18:57:11Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · AZ - Chandler · H-1B track record: ~143 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398</id>
-    <title>Cummins: Thermal and Fluid Sciences Engineering - Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398"/>
-    <updated>2026-12-24T06:25:17Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Thermal, Fluids &amp; Propulsion · Columbus, IN, United States · MATLAB, Simulink, ANSYS, CFD · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444417</id>
