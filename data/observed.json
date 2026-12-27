@@ -283,6 +283,18 @@
     }
    }
   },
+  "amgen": {
+   "name": "Amgen",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-17",
+     "role_ids": [
+      "workday:amgen:/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900"
+     ],
+     "count": 1
+    }
+   }
+  },
   "anduril": {
    "name": "Anduril",
    "cycles": {
@@ -934,6 +946,22 @@
       "oracle:fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com:1400"
      ],
      "count": 2
+    }
+   }
+  },
+  "dwyeromega": {
+   "name": "DwyerOmega",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "workday:dwyeromega:/job/Michigan-City-IN/Manufacturing-Engineering-Intern_JR_1147",
+      "workday:dwyeromega:/job/San-Marcos-CA/Manufacturing-Engineering-Intern_JR_1146",
+      "workday:dwyeromega:/job/San-Marcos-CA/Mechanical-Engineering-Intern_JR_1165",
+      "workday:dwyeromega:/job/Simi-Valley-CA/Quality-Engineering-Intern_JR_1191",
+      "workday:dwyeromega:/job/Westerville-Ohio/Manufacturing-Engineering-Intern_JR_1144"
+     ],
+     "count": 5
     }
    }
   },
@@ -4002,5 +4030,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T22:03:32Z"
+ "updated_at": "2026-12-27T06:00:41Z"
 }
