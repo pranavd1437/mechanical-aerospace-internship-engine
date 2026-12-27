@@ -10523,6 +10523,11 @@
     "site": "FXF_External_Career_Site"
   },
   {
+    "name": "FedWriters",
+    "slug": "fedwritersinc",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Fehr & Peers",
     "slug": "fehrandpeers",
     "ats": "lever"
@@ -28491,6 +28496,11 @@
     "ats": "lever"
   },
   {
+    "name": "Trackman",
+    "slug": "trackman",
+    "ats": "recruitee"
+  },
+  {
     "name": "Trading212",
     "slug": "trading212",
     "ats": "ashby"
@@ -29192,6 +29202,13 @@
     "name": "Unit21",
     "slug": "unit21",
     "ats": "rippling"
+  },
+  {
+    "name": "United Airlines",
+    "slug": "united",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Direct_Apply"
   },
   {
     "name": "United Franchise Group",
@@ -29973,6 +29990,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "VertexInc"
+  },
+  {
+    "name": "Vertex Education",
+    "slug": "vertexeducation",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "vertexcareers"
   },
   {
     "name": "Vertex Pharmaceuticals",
