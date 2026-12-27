@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:39:36Z",
+ "generated_at": "2026-12-27T22:29:23Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -1684,20 +1684,6 @@
    "note": ""
   },
   {
-   "company": "L.L.Bean",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-06",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-06",
-   "days_until": -51,
-   "status": "open",
-   "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Brunswick-ME/Manufacturing-Engineering-Intern--Summer-2027-_JR11309",
-   "note": ""
-  },
-  {
    "company": "Pivotal Software",
    "last_cycle_posted": "",
    "posted_on": "2026-11-09",
@@ -3177,6 +3163,20 @@
    "source": "engine",
    "expected": "2026-11-02",
    "days_until": -55,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "L.L.Bean",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-06",
+   "days_until": -51,
    "status": "dropped",
    "url": "",
    "note": ""

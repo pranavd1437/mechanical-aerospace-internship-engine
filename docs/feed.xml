@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-27T13:39:36Z</updated>
+  <updated>2026-12-27T22:29:23Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:workday:dwyeromega:/job/Michigan-City-IN/Manufacturing-Engineering-Intern_JR_1147</id>
@@ -704,14 +704,6 @@
     <summary>Summer 2027 · Mechanical Design · New York, NY · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:llbean:/job/Brunswick-ME/Manufacturing-Engineering-Intern--Summer-2027-_JR11309</id>
-    <title>L.L.Bean: Manufacturing Engineering Intern (Summer 2027)</title>
-    <link href="https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Brunswick-ME/Manufacturing-Engineering-Intern--Summer-2027-_JR11309"/>
-    <updated>2026-12-10T03:28:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Brunswick, ME · $20–$22/hr · CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:meijer:/job/Grand-Rapids-MI/Labor-Industrial-Engineering-Intern--Summer-2027_R000722458-1</id>
     <title>Meijer: Labor Industrial Engineering Intern- Summer 2027</title>
     <link href="https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Labor-Industrial-Engineering-Intern--Summer-2027_R000722458-1"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-08T18:53:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Structures &amp; FEA · Briggs, TX · Siemens NX, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
+    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Cedar Park, TX · Python, MATLAB, CAD, Lean Manufacturing · sponsorship: citizens-only</summary>
   </entry>
 </feed>
