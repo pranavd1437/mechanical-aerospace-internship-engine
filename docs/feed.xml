@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-27T06:00:45Z</updated>
+  <updated>2026-12-27T13:39:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:workday:dwyeromega:/job/Michigan-City-IN/Manufacturing-Engineering-Intern_JR_1147</id>
@@ -24,20 +24,20 @@
     <summary>Summer 2027 · Manufacturing &amp; Quality · San Marcos, CA · CAD, Six Sigma, Lean Manufacturing · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:dwyeromega:/job/Swedesboro-NJ/Manufacturing-Engineering-Intern_JR_1145</id>
-    <title>DwyerOmega: Manufacturing Engineering Intern 🛂</title>
-    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Swedesboro-NJ/Manufacturing-Engineering-Intern_JR_1145"/>
-    <updated>2026-12-27T06:00:41Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Swedesboro, NJ · SolidWorks, AutoCAD, CAD, Six Sigma, Lean Manufacturing · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:dwyeromega:/job/Westerville-Ohio/Manufacturing-Engineering-Intern_JR_1144</id>
-    <title>DwyerOmega: Manufacturing Engineering Intern 🛂</title>
-    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Manufacturing-Engineering-Intern_JR_1144"/>
+    <id>urn:intern-engine:workday:dwyeromega:/job/San-Marcos-CA/Mechanical-Engineering-Intern_JR_1165</id>
+    <title>DwyerOmega: Mechanical Engineering Intern 🛂</title>
+    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/San-Marcos-CA/Mechanical-Engineering-Intern_JR_1165"/>
     <updated>2026-12-27T06:00:41Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Westerville, Ohio · SolidWorks · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Mechanical Design · San Marcos, CA · SolidWorks, CAD, GD&amp;T · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:dwyeromega:/job/Simi-Valley-CA/Quality-Engineering-Intern_JR_1191</id>
+    <title>DwyerOmega: Quality Engineering Intern 🛂</title>
+    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Simi-Valley-CA/Quality-Engineering-Intern_JR_1191"/>
+    <updated>2026-12-27T06:00:41Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Simi Valley, CA · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:dwyeromega:/job/Sunbury-OH/Mechanical---Drafting-Engineering-Intern_JR_1162</id>
@@ -56,12 +56,20 @@
     <summary>Not stated · Mechanical Design · Sunbury, OH · SolidWorks, CAD, GD&amp;T, CNC · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:dwyeromega:/job/San-Marcos-CA/Mechanical-Engineering-Intern_JR_1165</id>
-    <title>DwyerOmega: Mechanical Engineering Intern 🛂</title>
-    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/San-Marcos-CA/Mechanical-Engineering-Intern_JR_1165"/>
+    <id>urn:intern-engine:workday:dwyeromega:/job/Swedesboro-NJ/Manufacturing-Engineering-Intern_JR_1145</id>
+    <title>DwyerOmega: Manufacturing Engineering Intern 🛂</title>
+    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Swedesboro-NJ/Manufacturing-Engineering-Intern_JR_1145"/>
+    <updated>2026-12-27T06:00:41Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Swedesboro, NJ · SolidWorks, AutoCAD, CAD, Six Sigma, Lean Manufacturing · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:dwyeromega:/job/Westerville-Ohio/Manufacturing-Engineering-Intern_JR_1144</id>
+    <title>DwyerOmega: Manufacturing Engineering Intern 🛂</title>
+    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Manufacturing-Engineering-Intern_JR_1144"/>
     <updated>2026-12-27T06:00:41Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · San Marcos, CA · SolidWorks, CAD, GD&amp;T · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Westerville, Ohio · SolidWorks · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:dwyeromega:/job/Westerville-Ohio/Mechanical-Engineering-Intern_JR_1163</id>
@@ -70,14 +78,6 @@
     <updated>2026-12-27T06:00:41Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Westerville, Ohio · SolidWorks, ANSYS, FEA, DFM/DFA · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:dwyeromega:/job/Simi-Valley-CA/Quality-Engineering-Intern_JR_1191</id>
-    <title>DwyerOmega: Quality Engineering Intern 🛂</title>
-    <link href="https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Simi-Valley-CA/Quality-Engineering-Intern_JR_1191"/>
-    <updated>2026-12-27T06:00:41Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Simi Valley, CA · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:summer_intern_program:4469017009</id>
