@@ -5,8 +5,48 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-28T07:03:53Z</updated>
+  <updated>2026-12-28T22:49:19Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121345</id>
+    <title>Howmet Aerospace: Intern &amp; Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) 🛂</title>
+    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Controls &amp; Mechatronics · Whitehall, MI, United States · SolidWorks, AutoCAD · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2382</id>
+    <title>Legrand: Mechanical Engineer Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Concord, NC, United States · $19–$25/hr · SolidWorks, AutoCAD, CAD, GD&amp;T, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:SmithsGroup2:744000169175189</id>
+    <title>Smiths Detection Group: Customer Reliability Engineer Intern (PT)</title>
+    <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Port Arthur, TX, United States · CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · San Diego, CA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Boston, MA, United States · AutoCAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
     <title>Powell: Mechanical Engineering Intern 🛂</title>
@@ -766,45 +806,5 @@
     <updated>2026-12-09T11:42:24Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Fort Lauderdale, FL, United States · Siemens NX, CAD, FEA · H-1B track record: ~188 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1</id>
-    <title>JBT Marel: Manufacturing Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1"/>
-    <updated>2026-12-09T11:42:24Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1</id>
-    <title>JBT Marel: Mechanical Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1"/>
-    <updated>2026-12-09T11:42:24Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
-    <title>Carpenter Technology: Mechanical Engineering Intern 🇺🇸</title>
-    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Reading, PA · $22–$26/hr · SolidWorks, AutoCAD, CAD, FEA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
-    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
-    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · Python, MATLAB, SolidWorks, Siemens NX, CATIA · sponsorship: citizens-only</summary>
   </entry>
 </feed>

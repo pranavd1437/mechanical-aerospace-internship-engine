@@ -1562,9 +1562,10 @@
       "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:119687",
       "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:119924",
       "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:120690",
-      "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288"
+      "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288",
+      "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121345"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -3874,6 +3875,8 @@
      "first_posted": "2026-08-17",
      "role_ids": [
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
+      "oracle:emit.fa.ca3.oraclecloud.com:100613",
+      "oracle:emit.fa.ca3.oraclecloud.com:101586",
       "oracle:emit.fa.ca3.oraclecloud.com:101688",
       "oracle:emit.fa.ca3.oraclecloud.com:101862",
       "oracle:emit.fa.ca3.oraclecloud.com:88869",
@@ -3922,7 +3925,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 48
+     "count": 50
     }
    }
   },
@@ -4030,5 +4033,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T07:03:50Z"
+ "updated_at": "2026-12-28T22:49:15Z"
 }
