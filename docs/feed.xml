@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-27T22:29:23Z</updated>
+  <updated>2026-12-28T07:03:53Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
+    <title>Powell: Mechanical Engineering Intern 🛂</title>
+    <link href="https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8262"/>
+    <updated>2026-12-28T07:03:49Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Houston, TX, United States · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8273</id>
+    <title>Powell: Manufacturing Engineering Intern 🛂</title>
+    <link href="https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273"/>
+    <updated>2026-12-28T07:03:49Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Northlake, IL, United States · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:dwyeromega:/job/Michigan-City-IN/Manufacturing-Engineering-Intern_JR_1147</id>
     <title>DwyerOmega: Manufacturing Engineering Intern 🛂</title>
@@ -246,6 +262,14 @@
     <updated>2026-12-22T00:56:03Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Mechanical Design · New York, NY, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
+    <title>Howmet Aerospace: Quality Engineer Internship - Summer 2027 🛂</title>
+    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288"/>
+    <updated>2026-12-22T00:56:03Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · LaPorte, IN, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2319</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-08T18:53:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · Python, MATLAB, SolidWorks, Siemens NX, CATIA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
-    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Thermal, Fluids &amp; Propulsion · Briggs, TX · Python, MATLAB, CAD, GD&amp;T, DFM/DFA · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
-    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Structures &amp; FEA · Briggs, TX · Siemens NX, CAD · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
-    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
-    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
-    <updated>2026-12-08T18:53:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · Cedar Park, TX · Python, MATLAB, CAD, Lean Manufacturing · sponsorship: citizens-only</summary>
   </entry>
 </feed>
