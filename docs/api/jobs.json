@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T07:24:36Z",
+ "generated_at": "2026-12-29T20:10:48Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 852,
+ "count": 851,
  "jobs": [
   {
    "id": "oracle:emit.fa.ca3.oraclecloud.com:100613",
@@ -161,32 +161,6 @@
    "skills": [],
    "source": "oracle",
    "h1b_approvals": 2,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637",
-   "company": "Intuitivemachines",
-   "title": "Intern, Mechanical Engineering",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Mechanical Design",
-   "location": "San Jose, CA",
-   "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637",
-   "posted_at": "2026-12-25T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-26T13:27:47Z",
-   "sponsorship": "citizens-only",
-   "salary": "$31/hr",
-   "skills": [
-    "SolidWorks",
-    "Creo",
-    "CAD",
-    "FEA"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },
@@ -8955,7 +8929,7 @@
   {
    "id": "amazon:amazon:10584122",
    "company": "Amazon",
-   "title": "Industrial Design Engineer Intern , Summer 2027",
+   "title": "Industrial Design Engineer Intern, Summer 2027",
    "season": "Summer 2027",
    "seasons": null,
    "season_inferred": false,

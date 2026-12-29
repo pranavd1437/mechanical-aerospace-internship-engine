@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-29T07:24:36Z</updated>
+  <updated>2026-12-29T20:10:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
@@ -150,14 +150,6 @@
     <updated>2026-12-26T22:03:32Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Controls &amp; Mechatronics · United States (Remote) · Python, C++, MATLAB, Simulink, SolidWorks · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637</id>
-    <title>Intuitivemachines: Intern, Mechanical Engineering 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637"/>
-    <updated>2026-12-26T13:27:47Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · San Jose, CA · $31/hr · SolidWorks, Creo, CAD, FEA · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:amgen:/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-08T18:53:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
+    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · Python, MATLAB, SolidWorks, Siemens NX, CATIA · sponsorship: citizens-only</summary>
   </entry>
 </feed>
