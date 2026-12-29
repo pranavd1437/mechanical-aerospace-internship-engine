@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-28T22:49:19Z</updated>
+  <updated>2026-12-29T07:24:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · San Diego, CA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
+    <updated>2026-12-28T22:49:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Boston, MA, United States · AutoCAD</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121345</id>
     <title>Howmet Aerospace: Intern &amp; Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) 🛂</title>
@@ -30,22 +46,6 @@
     <updated>2026-12-28T22:49:15Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Port Arthur, TX, United States · CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
-    <updated>2026-12-28T22:49:15Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · San Diego, CA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
-    <updated>2026-12-28T22:49:15Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Boston, MA, United States · AutoCAD</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
@@ -232,14 +232,6 @@
     <summary>Not stated · Manufacturing &amp; Quality · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101862</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862"/>
-    <updated>2026-12-23T23:14:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Milwaukee, WI, United States · AutoCAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631</id>
     <title>Radiance Technologies: Mechanical Engineer Intern 🇺🇸</title>
     <link href="https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631"/>
@@ -294,22 +286,6 @@
     <updated>2026-12-22T00:56:03Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Thermal, Fluids &amp; Propulsion · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
-    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
-    <updated>2026-12-22T00:56:03Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · New York, NY, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121288</id>
-    <title>Howmet Aerospace: Quality Engineer Internship - Summer 2027 🛂</title>
-    <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288"/>
-    <updated>2026-12-22T00:56:03Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Manufacturing &amp; Quality · LaPorte, IN, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2319</id>
@@ -446,14 +422,6 @@
     <updated>2026-12-16T08:50:12Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Lehi, UT · SolidWorks, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217</id>
-    <title>Berkshire Hathaway Energy: Intern - Manufacturing Technician (Clifton, KS)</title>
-    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217"/>
-    <updated>2026-12-16T08:50:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Clifton, KS, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10628401</id>
@@ -806,5 +774,37 @@
     <updated>2026-12-09T11:42:24Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Mechanical Design · Fort Lauderdale, FL, United States · Siemens NX, CAD, FEA · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1</id>
+    <title>JBT Marel: Manufacturing Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1</id>
+    <title>JBT Marel: Mechanical Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1"/>
+    <updated>2026-12-09T11:42:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · US - Sandusky, OH · SolidWorks, CAD, Lean Manufacturing</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
+    <title>Carpenter Technology: Mechanical Engineering Intern 🇺🇸</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Reading, PA · $22–$26/hr · SolidWorks, AutoCAD, CAD, FEA · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
+    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
+    <updated>2026-12-08T18:53:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Manufacturing &amp; Quality · Briggs, TX · CAD, CAM · sponsorship: citizens-only</summary>
   </entry>
 </feed>
