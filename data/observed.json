@@ -1455,12 +1455,13 @@
       "lever:hermeus:60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
       "lever:hermeus:643fd7b7-9015-43a1-aa2b-a54f117b403c",
       "lever:hermeus:6b65768c-a8b2-4c77-8d5f-f407e32bb878",
+      "lever:hermeus:838b116b-4a15-4a9f-9f08-50f5d4d02246",
       "lever:hermeus:9229aa88-f54d-4ecd-85ee-b31f53b4207d",
       "lever:hermeus:943f51e4-5b26-432c-ae85-de5f43cadb86",
       "lever:hermeus:d2651ecb-9aab-4d84-8e69-cbcf7cece28d",
       "lever:hermeus:ee3a4109-b6e7-4ed5-8981-a483b3936e5a"
      ],
-     "count": 12
+     "count": 13
     }
    }
   },
@@ -2805,6 +2806,18 @@
     }
    }
   },
+  "quantum space": {
+   "name": "Quantum Space",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-29",
+     "role_ids": [
+      "greenhouse:quantumspacellc:4571774009"
+     ],
+     "count": 1
+    }
+   }
+  },
   "quera computing": {
    "name": "QuEra Computing",
    "cycles": {
@@ -3153,6 +3166,36 @@
       "workday:sanofi:/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Automation-and-Manufacturing-Sys-Swiftwater-PA_R2865046"
      ],
      "count": 1
+    }
+   }
+  },
+  "sargent lundy": {
+   "name": "Sargent & Lundy",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-21",
+     "role_ids": [
+      "workday:sargentlundy:/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454",
+      "workday:sargentlundy:/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522",
+      "workday:sargentlundy:/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573",
+      "workday:sargentlundy:/job/Chicago-IL/Energy-Consulting-Intern---Mechanical--Summer-2027-_JR-2026-26802",
+      "workday:sargentlundy:/job/Chicago-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27169",
+      "workday:sargentlundy:/job/Englewood-CO/Instrumentation---Controls-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-26933",
+      "workday:sargentlundy:/job/Englewood-CO/Instrumentation---Controls-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-28201",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25856-1",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26618",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-25990-1",
+      "workday:sargentlundy:/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738",
+      "workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26620",
+      "workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27174",
+      "workday:sargentlundy:/job/Pittsburgh-PA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27201",
+      "workday:sargentlundy:/job/Richland-WA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27200",
+      "workday:sargentlundy:/job/Warrenville-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-28669",
+      "workday:sargentlundy:/job/Wilmington-DE/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25801",
+      "workday:sargentlundy:/job/Wilmington-DE/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26572"
+     ],
+     "count": 19
     }
    }
   },
@@ -4033,5 +4076,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T20:10:45Z"
+ "updated_at": "2026-12-30T06:49:51Z"
 }
