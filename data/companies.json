@@ -1378,6 +1378,11 @@
     "site": "AlteryxCareers"
   },
   {
+    "name": "Altis",
+    "slug": "altis",
+    "ats": "ashby"
+  },
+  {
     "name": "Altium Packaging",
     "slug": "ccc",
     "ats": "workday",
@@ -7082,6 +7087,11 @@
     "name": "Confluent",
     "slug": "confluent",
     "ats": "ashby"
+  },
+  {
+    "name": "Confluent",
+    "slug": "confluent",
+    "ats": "breezy"
   },
   {
     "name": "ConnectDER",
@@ -16853,6 +16863,11 @@
   {
     "name": "Loop",
     "slug": "loop-careers",
+    "ats": "rippling"
+  },
+  {
+    "name": "Loop",
+    "slug": "loop",
     "ats": "rippling"
   },
   {
