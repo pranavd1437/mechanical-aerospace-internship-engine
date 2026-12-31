@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pranavd1437/mechanical-aerospace-internship-engine/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/pranavd1437/mechanical-aerospace-internship-engine/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fpranavd1437.github.io%2Fmechanical-aerospace-internship-engine%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%206%20hours-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)
 
-### 868 open roles (477 listed below) · 47 new this week
+### 865 open roles (475 listed below) · 39 new this week
 
-5,374 employers tracked · updated Dec 30, 2026 at 19:45 UTC
+5,374 employers tracked · updated Dec 31, 2026 at 06:50 UTC
 
-_608 have a cycle the employer stated · 260 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_606 have a cycle the employer stated · 259 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/)** · **[📡 RSS](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml)** · **[⚙️ JSON API](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/api/jobs.json)**
 
@@ -84,14 +84,12 @@ If it helps you, a star means a lot and tells me to keep going.
 
 ---
 
-## Summer 2027  (299 employer-stated)
+## Summer 2027  (297 employer-stated)
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Quantum Space | Propulsion Engineering Intern 🇺🇸 🆕 | Thermal, Fluids & Propulsion | Rockville, MD or Hawthorne, CA | Python, MATLAB, Simulink, SolidWorks | Dec 29, 2026 | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009) |
-| WSP | Mechanical Engineering Intern - Summer 2027 🆕 | Mechanical Design | San Diego, CA, United States | No skills listed | Dec 28, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613) |
-| WSP | Mechanical Engineering Intern - Summer 2027 🆕 | Mechanical Design | Boston, MA, United States | AutoCAD | Dec 28, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586) |
-| Howmet Aerospace | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) 🛂 🆕 | Controls & Mechatronics | Whitehall, MI, United States | SolidWorks, AutoCAD | Dec 28, 2026 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345) |
+| Howmet Aerospace | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) 🛂 | Controls & Mechatronics | Whitehall, MI, United States | SolidWorks, AutoCAD | Dec 28, 2026 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345) |
 | Sargent & Lundy | Structural Engineering Intern - Nuclear (Summer 2027) 🛂 🆕 | Structures & FEA | Charlotte, NC | ANSYS | Dec 23, 2026 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454) |
 | Sargent & Lundy | Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂 🆕 | Mechanical Design | Chattanooga, TN | No skills listed | Dec 23, 2026 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522) |
 | Sargent & Lundy | Structural Engineering Intern - Nuclear (Summer 2027) 🛂 🆕 | Structures & FEA | Chattanooga, TN | ANSYS | Dec 23, 2026 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573) |
@@ -416,11 +414,11 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
 | RESPEC | Student Engineering Intern - Mechanical 🆕 | Mechanical Design | Juneau, AK, United States | AutoCAD | Dec 30, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719) |
-| Legrand | Mechanical Engineer Intern 🆕 | Mechanical Design | Concord, NC, United States | SolidWorks, AutoCAD, CAD, GD&T | Dec 28, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382) |
-| Smiths Detection Group | Customer Reliability Engineer Intern (PT) 🆕 | Test & Validation | Port Arthur, TX, United States | CAD | Dec 28, 2026 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189) |
-| Cummins ✓ | Materials Science - Summer Internship Positions | Materials Engineering | Columbus, IN, United States | No skills listed | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444417) |
+| Legrand | Mechanical Engineer Intern | Mechanical Design | Concord, NC, United States | SolidWorks, AutoCAD, CAD, GD&T | Dec 28, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382) |
+| Smiths Detection Group | Customer Reliability Engineer Intern (PT) | Test & Validation | Port Arthur, TX, United States | CAD | Dec 28, 2026 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189) |
 | Cummins ✓ | Materials Science and Engineering - Co-Op Positions | Materials Engineering | Columbus, IN, United States | No skills listed | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444418) |
 | Cummins ✓ | Structural, Dynamic and Acoustic Systems - Co-Op Positions | Structures & FEA | Columbus, IN, United States | ANSYS | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433) |
+| Cummins ✓ | Thermal and Fluid Sciences Engineering Co-Op Positions | Thermal, Fluids & Propulsion | Columbus, IN, United States | MATLAB, Simulink, ANSYS, CFD | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444437) |
 | Microchip Technology ✓ | Intern-Engineering (Product Validation) | Test & Validation | AZ - Chandler | Python | Dec 21, 2026 | [Apply](https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | BGE | HOUSTON - Hydrology and Hydraulics, Internship | Thermal, Fluids & Propulsion | 10777 Westheimer Road +3 more | No skills listed | Dec 21, 2026 | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5517453008) |
 | BGE | HOUSTON - Hydrology and Hydraulics, Internship | Thermal, Fluids & Propulsion | 10777 Westheimer Road +3 more | No skills listed | Dec 21, 2026 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517452008) |
@@ -611,12 +609,14 @@ Stop refreshing career pages. 🎯 = the employer's **own posted date**, read fr
 _237 companies on the [full radar](https://pranavd1437.github.io/mechanical-aerospace-internship-engine/#radar). **230** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 36 roles that left the list in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 35 roles that left the list in the last 14 days</summary>
 
 _Why each one left is in the last column, because the two reasons carry different evidence. **Gone from feed** = two consecutive complete reads of the employer's board no longer returned it (strong, but not the employer telling us directly). **Out of scope** = still posted, but it no longer passes our filters — our call, not theirs. **Not recorded** = closed before we started tracking the reason._
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| WSP | Mechanical Engineering Intern - Summer 2027 | Summer 2027 | 2026-12-31 | gone from feed |
+| WSP | Mechanical Engineering Intern - Summer 2027 | Summer 2027 | 2026-12-31 | gone from feed |
 | Muon Space | Spacecraft Test Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-30 | gone from feed |
 | Hermeus | Structures Engineering Intern - Spring/Summer/Fall 2027 | Summer 2027 | 2026-12-30 | out of scope |
 | Radiance Technologies | Mechanical Engineer Intern | Summer 2027 | 2026-12-30 | gone from feed |
@@ -650,9 +650,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Re:Build Manufacturing | Wire Harness Design Engineer Co-Op (Spring-Summer 2027) | Summer 2027 | 2026-12-18 | gone from feed |
 | Fortive | Verification and Validation Intern | Summer 2027 | 2026-12-18 | gone from feed |
 | Zekelman Industries | Intern, Mechanical Engineer | Summer 2027 | 2026-12-18 | gone from feed |
-| Planet | Intern, Spacecraft Systems Engineering | Summer 2027 | 2026-12-17 | gone from feed |
-| Shield AI | June 2027 Co-op - Mission Systems Engineering - 5813 | Summer 2027 | 2026-12-16 | gone from feed |
-| Rocket Lab | Mechanical Engineering Intern Summer 2027 | Summer 2027 | 2026-12-16 | gone from feed |
 
 </details>
 
@@ -671,7 +668,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,559 of 5,579 registered boards returned successfully across 12 ATS platforms (92% of boards attempted, 63% of the full registry) · completed in 201.0s · 37 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,525 of 5,579 registered boards returned successfully across 12 ATS platforms (93% of boards attempted, 63% of the full registry) · completed in 177.7s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

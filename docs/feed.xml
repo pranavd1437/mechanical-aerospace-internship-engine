@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2026-12-30T19:45:36Z</updated>
+  <updated>2026-12-31T06:50:19Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:smartrecruiters:RESPECInc:744000169430719</id>
@@ -184,22 +184,6 @@
     <summary>Summer 2027 · Structures &amp; FEA · Wilmington, DE · ANSYS · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
-    <updated>2026-12-28T22:49:15Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · San Diego, CA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
-    <updated>2026-12-28T22:49:15Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Mechanical Design · Boston, MA, United States · AutoCAD</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:121345</id>
     <title>Howmet Aerospace: Intern &amp; Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) 🛂</title>
     <link href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345"/>
@@ -334,14 +318,6 @@
     <updated>2026-12-25T18:57:11Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · AZ - Chandler · Python · H-1B track record: ~143 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444417</id>
-    <title>Cummins: Materials Science - Summer Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444417"/>
-    <updated>2026-12-24T06:25:17Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Materials Engineering · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444418</id>
@@ -806,5 +782,29 @@
     <updated>2026-12-10T03:28:04Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Test &amp; Validation · Torrance, CA · Python, C++, MATLAB, Simulink, CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:cartech:/job/Latrobe-PA/Design-Engineer-Intern_27063</id>
+    <title>Carpenter Technology: Design Engineer Intern 🇺🇸</title>
+    <link href="https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Latrobe, PA · $22–$26/hr · CAD · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442</id>
+    <title>First Quality: Controls Engineering Intern</title>
+    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · US PA Lewistown</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:firstquality:/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377</id>
+    <title>First Quality: Quality Engineering Intern</title>
+    <link href="https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377"/>
+    <updated>2026-12-10T03:28:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · US PA Lewistown</summary>
   </entry>
 </feed>
