@@ -5,72 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2027-01-01T07:20:52Z</updated>
+  <updated>2027-01-01T20:04:07Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25650</id>
-    <title>Bloom Energy: Controls Engineering Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629</id>
-    <title>Bloom Energy: Controls Engineering Intern 🛂</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Controls &amp; Mechatronics · San Jose, California · $36–$50/hr · Python, MATLAB, PyTorch, TensorFlow, Pandas · sponsorship: no-sponsorship · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463</id>
-    <title>Bloom Energy: Structural Analysis (FEA) Intern, Modeling</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Structures &amp; FEA · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788</id>
-    <title>Bloom Energy: Manufacturing Engineering Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Newark, Delaware · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789</id>
-    <title>Bloom Energy: Manufacturing Engineering Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · Newark, Delaware · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647</id>
-    <title>Bloom Energy: Manufacturing Engineer Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Manufacturing &amp; Quality · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813</id>
-    <title>Bloom Energy: Mechanical Engineering Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:bloomenergy:/job/Fremont-California/System-Test-Engineering-Intern_JR-25945</id>
-    <title>Bloom Energy: System Test Engineering Intern</title>
-    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945"/>
-    <updated>2027-01-01T07:20:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Test &amp; Validation · Fremont, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020931</id>
     <title>Texas Instruments: Manufacturing Technician Intern (Lehi, UT) 🛂</title>
@@ -94,6 +30,70 @@
     <updated>2027-01-01T07:20:48Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Manufacturing &amp; Quality · South Portland, ME, United States · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/Fremont-California/System-Test-Engineering-Intern_JR-25945</id>
+    <title>Bloom Energy: System Test Engineering Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Test &amp; Validation · Fremont, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788</id>
+    <title>Bloom Energy: Manufacturing Engineering Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Newark, Delaware · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789</id>
+    <title>Bloom Energy: Manufacturing Engineering Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · Newark, Delaware · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629</id>
+    <title>Bloom Energy: Controls Engineering Intern 🛂</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · San Jose, California · $36–$50/hr · Python, MATLAB, PyTorch, TensorFlow, Pandas · sponsorship: no-sponsorship · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25650</id>
+    <title>Bloom Energy: Controls Engineering Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Controls &amp; Mechatronics · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647</id>
+    <title>Bloom Energy: Manufacturing Engineer Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Manufacturing &amp; Quality · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813</id>
+    <title>Bloom Energy: Mechanical Engineering Intern</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomenergy:/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463</id>
+    <title>Bloom Energy: Structural Analysis (FEA) Intern, Modeling</title>
+    <link href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463"/>
+    <updated>2027-01-01T07:20:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Structures &amp; FEA · San Jose, California · H-1B track record: ~49 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:RESPECInc:744000169430719</id>

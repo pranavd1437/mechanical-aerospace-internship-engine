@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T07:20:52Z",
+ "generated_at": "2027-01-01T20:04:08Z",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "h1b_window": "FY2022–2023",
- "count": 873,
+ "count": 871,
  "jobs": [
   {
    "id": "oracle:edbz.fa.us2.oraclecloud.com:25020931",
@@ -2696,33 +2696,6 @@
    "remote": false
   },
   {
-   "id": "workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
-   "company": "Bloom Energy",
-   "title": "Controls Engineering Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Controls & Mechatronics",
-   "location": "San Jose, California",
-   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
-   "posted_at": "2026-12-04T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2027-01-01T07:20:48Z",
-   "sponsorship": "no-sponsorship",
-   "salary": "$36–$50/hr",
-   "skills": [
-    "Python",
-    "MATLAB",
-    "PyTorch",
-    "TensorFlow",
-    "Pandas"
-   ],
-   "source": "workday",
-   "h1b_approvals": 49,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
    "company": "Bloom Energy",
    "title": "Manufacturing Engineering Intern",
@@ -2759,6 +2732,33 @@
    "sponsorship": "unknown",
    "salary": null,
    "skills": null,
+   "source": "workday",
+   "h1b_approvals": 49,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+   "company": "Bloom Energy",
+   "title": "Controls Engineering Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Controls & Mechatronics",
+   "location": "San Jose, California",
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+   "posted_at": "2026-12-04T00:00:00Z",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2027-01-01T07:20:48Z",
+   "sponsorship": "no-sponsorship",
+   "salary": "$36–$50/hr",
+   "skills": [
+    "Python",
+    "MATLAB",
+    "PyTorch",
+    "TensorFlow",
+    "Pandas"
+   ],
    "source": "workday",
    "h1b_approvals": 49,
    "program": "Internship",
@@ -16903,36 +16903,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:rocketlab:7987208003",
-   "company": "Rocket Lab",
-   "title": "Turbomachinery Intern Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Thermal, Fluids & Propulsion",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003",
-   "posted_at": "2026-09-09T19:45:13-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-09-10T05:00:54Z",
-   "sponsorship": "citizens-only",
-   "salary": null,
-   "skills": [
-    "Python",
-    "MATLAB",
-    "SolidWorks",
-    "Siemens NX",
-    "CATIA",
-    "CAD",
-    "GD&T",
-    "ANSYS"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "ashby:saronic:2b037fca-754c-4077-b224-eb35cf2b2b97",
    "company": "Saronic",
    "title": "Manufacturing Engineer Intern (Summer 2027)",
@@ -19691,29 +19661,6 @@
     "SolidWorks"
    ],
    "source": "ashby",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:freeformfuturecorp:7894117003",
-   "company": "Freeform",
-   "title": "Mechanical Engineering Intern (Summer 2027)",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Mechanical Design",
-   "location": "Los Angeles, CA (On-site)",
-   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
-   "posted_at": "2026-08-18T13:58:31-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-08-18T19:07:57Z",
-   "sponsorship": "unknown",
-   "salary": "$30/hr",
-   "skills": [
-    "Tolerance Analysis"
-   ],
-   "source": "greenhouse",
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false
