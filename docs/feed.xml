@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2027-01-01T20:04:07Z</updated>
+  <updated>2027-01-02T06:46:47Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
   <entry>
     <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020931</id>
@@ -408,14 +408,6 @@
     <summary>Not stated · Test &amp; Validation · AZ - Chandler · Python · H-1B track record: ~143 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444418</id>
-    <title>Cummins: Materials Science and Engineering - Co-Op Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444418"/>
-    <updated>2026-12-24T06:25:17Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Materials Engineering · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433</id>
     <title>Cummins: Structural, Dynamic and Acoustic Systems - Co-Op Positions</title>
     <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-10T23:07:22Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Bedford, MA · SolidWorks, CAD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lexingtonmedical:5508320008</id>
+    <title>Lexington Medical: Mechanical Engineering Co-Op</title>
+    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5508320008"/>
+    <updated>2026-12-10T23:07:22Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Mechanical Design · Bedford, MA · CAD, GD&amp;T</summary>
   </entry>
 </feed>
