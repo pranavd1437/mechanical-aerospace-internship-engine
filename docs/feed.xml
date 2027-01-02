@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://pranavd1437.github.io/mechanical-aerospace-internship-engine/feed.xml" rel="self"/>
   <link href="https://github.com/pranavd1437/mechanical-aerospace-internship-engine"/>
-  <updated>2027-01-02T06:46:47Z</updated>
+  <updated>2027-01-02T18:36:10Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/pranavd1437/mechanical-aerospace-internship-engine</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:elhe.fa.us8.oraclecloud.com:2367</id>
+    <title>Elhe: Mechanical Solutions for Extreme Environments Intern - Summer 2027 🛂</title>
+    <link href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2367"/>
+    <updated>2027-01-02T18:36:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Mechanical Design · Idaho Falls, ID, United States · $26.94/hr · Creo, CAD · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020931</id>
     <title>Texas Instruments: Manufacturing Technician Intern (Lehi, UT) 🛂</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-10T23:07:22Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Manufacturing &amp; Quality · Bedford, MA · SolidWorks, CAD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lexingtonmedical:5508320008</id>
-    <title>Lexington Medical: Mechanical Engineering Co-Op</title>
-    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5508320008"/>
-    <updated>2026-12-10T23:07:22Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Mechanical Design · Bedford, MA · CAD, GD&amp;T</summary>
   </entry>
 </feed>

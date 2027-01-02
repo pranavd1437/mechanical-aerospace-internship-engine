@@ -983,6 +983,18 @@
     }
    }
   },
+  "elhe": {
+   "name": "Elhe",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-18",
+     "role_ids": [
+      "oracle:elhe.fa.us8.oraclecloud.com:2367"
+     ],
+     "count": 1
+    }
+   }
+  },
   "emerson electric": {
    "name": "Emerson Electric",
    "cycles": {
@@ -4076,5 +4088,5 @@
    }
   }
  },
- "updated_at": "2027-01-02T06:46:44Z"
+ "updated_at": "2027-01-02T18:36:07Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:46:47Z",
+ "generated_at": "2027-01-02T18:36:10Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/pranavd1437/mechanical-aerospace-internship-engine",
  "companies": [
@@ -1768,6 +1768,20 @@
    "note": ""
   },
   {
+   "company": "Elhe",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-18",
+   "days_until": -45,
+   "status": "open",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2367",
+   "note": ""
+  },
+  {
    "company": "First Quality",
    "last_cycle_posted": "",
    "posted_on": "2026-11-18",
@@ -3322,5 +3336,5 @@
    "note": ""
   }
  ],
- "count": 237
+ "count": 238
 }
